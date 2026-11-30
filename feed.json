@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-29T15:32:12.063Z",
+  "generatedAt": "2026-11-30T16:48:31.755Z",
   "events": [
     {
       "id": "nami-cal-10002425-2026-12-02",
@@ -1079,21 +1079,6 @@
   ],
   "vaEvents": [
     {
-      "id": "va-gov-87640-2026-11-29",
-      "title": "Weekly Chapel Service",
-      "date": "2026-11-29",
-      "time": "10:15 AM – 11:15 AM CT",
-      "venue": "G.V. (Sonny) Montgomery Department of Veterans Affairs Medical Center, Chapel",
-      "street": "1500 East Woodrow Wilson Avenue",
-      "city": "Jackson",
-      "state": "MS",
-      "zip": "39216",
-      "lat": 32.34,
-      "lng": -90.16,
-      "summary": "Join us every Sunday at 10:15 AM in the Chapel for an uplifting service offering hope, encouragement, and inspiration to begin your week with peace.",
-      "url": "https://www.va.gov/jackson-health-care/events/87640"
-    },
-    {
       "id": "va-gov-75680-2026-11-30",
       "title": "Bunker Social",
       "date": "2026-11-30",
@@ -1453,7 +1438,7 @@
       "id": "va-gov-92773-2026-12-01",
       "title": "Song Ministry",
       "date": "2026-12-01",
-      "time": "12:00 PM – 1:00 PM ET",
+      "time": "12:00 PM – 12:30 PM ET",
       "venue": "Joseph Maxwell Cleland Atlanta VA Medical Center, Chapel",
       "street": "1670 Clairmont Road",
       "city": "Decatur",
@@ -1744,6 +1729,21 @@
       "lng": -76.47095,
       "summary": "Veterans living in Rosedale, White Marsh, Essex-Middle River, and surrounding areas can get convenient, easily accessible, world-class VA health care at the Eastern Baltimore County VA Outpatient Clinic. The Enrollment Day event gives Veterans who are not already signed up for…",
       "url": "https://discover.va.gov/events/va-health-care-enrollment-day/"
+    },
+    {
+      "id": "va-gov-93410-2026-12-02",
+      "title": "VA Whole Health Summit at McAllen VA",
+      "date": "2026-12-02",
+      "time": "9:30 AM – 2:00 PM CT",
+      "venue": "McAllen VA Clinic",
+      "street": "901 East Hackberry Avenue",
+      "city": "McAllen",
+      "state": "TX",
+      "zip": "78501",
+      "lat": 26.22,
+      "lng": -98.24,
+      "summary": "Focus on what matters to you. Come to McAllen VA on Dec. 2 from 9:30 a.m. to 2:00 p.m. and find resources about Whole Health services you've earned.",
+      "url": "https://www.va.gov/texas-valley-health-care/events/93410"
     },
     {
       "id": "va-gov-90530-2026-12-02",
@@ -2732,6 +2732,18 @@
       "url": "https://www.va.gov/poplar-bluff-health-care/events/93311"
     },
     {
+      "id": "va-gov-93404-2026-12-08",
+      "title": "Perry-Keystone Masonic Lodge Meeting",
+      "date": "2026-12-08",
+      "time": "6:30 PM – 8:00 PM ET",
+      "venue": "Masonic Temple",
+      "street": "32 West 8th Street",
+      "city": "Erie",
+      "state": "PA",
+      "summary": "Mr. Gennaro will present to Perry-Keystone Masonic Lodge members.",
+      "url": "https://www.va.gov/erie-health-care/events/93404"
+    },
+    {
       "id": "va-gov-52583-2026-12-08",
       "title": "Tuesday Yoga Class Schedule",
       "date": "2026-12-08",
@@ -2879,6 +2891,20 @@
       "lat": 43.02,
       "lng": -87.98,
       "url": "https://www.va.gov/milwaukee-health-care/events/93199"
+    },
+    {
+      "id": "va-4466",
+      "title": "South Range Veteran Town Hall",
+      "date": "2026-12-09",
+      "time": "5:00 PM – 6:30 PM ET",
+      "street": "44969 Baltic Avenue",
+      "city": "South Range",
+      "state": "MI",
+      "zip": "49963",
+      "lat": 47.06861,
+      "lng": -88.641,
+      "summary": "This Veteran Town Hall is an opportunity for Veterans, their families, caregivers, and community partners to connect directly with VA leadership and staff. The presentation is designed to provide important updates about VA services and benefits, address questions and concerns…",
+      "url": "https://discover.va.gov/events/south-range-veteran-town-hall/"
     },
     {
       "id": "va-gov-90599-2026-12-09",
@@ -3110,6 +3136,20 @@
       "url": "https://www.va.gov/cincinnati-health-care/events/93344"
     },
     {
+      "id": "va-4467",
+      "title": "Land O’Lakes Veteran Town Hall",
+      "date": "2026-12-10",
+      "time": "10:00 AM – 11:30 AM CT",
+      "street": "4493 County Road B",
+      "city": "Land O'Lakes",
+      "state": "WI",
+      "zip": "54540",
+      "lat": 46.15734,
+      "lng": -89.23218,
+      "summary": "This Veteran Town Hall is an opportunity for Veterans, their families, caregivers, and community partners to connect directly with VA leadership and staff. The presentation is designed to provide important updates about VA services and benefits, address questions and concerns…",
+      "url": "https://discover.va.gov/events/land-olakes-veteran-town-hall/"
+    },
+    {
       "id": "va-4453",
       "title": "Montrose Veterans Healthcare Expo",
       "date": "2026-12-10",
@@ -3276,6 +3316,21 @@
       "lat": 42.33,
       "lng": -83.7,
       "url": "https://www.va.gov/ann-arbor-health-care/events/93277"
+    },
+    {
+      "id": "va-4471",
+      "title": "Winter Wonderland Holiday Celebration",
+      "date": "2026-12-10",
+      "time": "1:00 PM – 3:00 PM ET",
+      "venue": "Battle Creek VA Medical Center",
+      "street": "5500 Armstrong Road",
+      "city": "Battle Creek",
+      "state": "MI",
+      "zip": "49037",
+      "lat": 42.34352,
+      "lng": -85.29142,
+      "summary": "Bringing holiday cheer to Veterans and family members at the Battle Creek VA Medical Center. Food, fellowship, fun and games await! Brought to you by Community Voluntary Service, and community partners.",
+      "url": "https://discover.va.gov/events/winter-wonderland-holiday-celebration/"
     },
     {
       "id": "va-gov-88827-2026-12-11",
@@ -3868,16 +3923,19 @@
       "url": "https://www.va.gov/houston-health-care/events/85363"
     },
     {
-      "id": "va-gov-93364-2026-12-15",
+      "id": "va-4468",
       "title": "Native American Veterans Outreach (Flagstaff Area)",
       "date": "2026-12-15",
       "time": "10:00 AM – 1:00 PM MT",
       "venue": "Arizona State Veteran Home",
-      "street": "2100 N. Gemini Rd",
+      "street": "2100 North Gemini Drive",
       "city": "Flagstaff",
       "state": "AZ",
-      "summary": "Veteran services event taking place at the the Arizona State Veteran Home in Flagstaff, AZ, on December 15, 2026.",
-      "url": "https://www.va.gov/northern-arizona-health-care/events/93364"
+      "zip": "86001",
+      "lat": 35.21279,
+      "lng": -111.62865,
+      "summary": "Join us from 10 a.m. to 1 p.m. on Tuesday, December 15, at the Arizona State Veteran Home, located at 2100 N. Gemini Rd, Flagstaff, AZ. This FREE event allows Veterans and their families to receive and stay connected to complimentary support services. Open to all Veterans in…",
+      "url": "https://discover.va.gov/events/native-american-veterans-outreach-flagstaff-area/"
     },
     {
       "id": "va-gov-84174-2026-12-15",
@@ -3991,6 +4049,20 @@
       "lng": -86.28031,
       "summary": "American Legion in South Heaven is hosting a lunch for Women Veterans. VA will be present to lead a focus group on women Veterans’ healthcare. Onsite Healthcare enrollment and disability claim assistance will also be available.",
       "url": "https://discover.va.gov/events/women-veterans-health-event-on-the-bluff-in-south-haven/"
+    },
+    {
+      "id": "va-4469",
+      "title": "Ben Lomond Highland Senior Center",
+      "date": "2026-12-16",
+      "time": "9:00 AM – 2:30 PM PT",
+      "street": "8500 California Highway 9",
+      "city": "Ben Lomond",
+      "state": "CA",
+      "zip": "95005",
+      "lat": 37.08025,
+      "lng": -122.08157,
+      "summary": "The Highlands Park Senior and Community Center Veterans Fair brings together Veterans, seniors, and community members for a day of accessible, in-person support, running from 9:30 AM to 2:30 PM. On-site resources include the VA Medical Team offering face-to-face medical visits…",
+      "url": "https://discover.va.gov/events/ben-lomond-highland-senior-center/"
     },
     {
       "id": "va-3498",
@@ -4622,6 +4694,18 @@
       "lat": 33.78,
       "lng": -118.12,
       "url": "https://www.va.gov/long-beach-health-care/events/91292"
+    },
+    {
+      "id": "va-gov-93407-2026-12-19",
+      "title": "Wreaths Across America",
+      "date": "2026-12-19",
+      "time": "11:00 AM – 12:00 PM MT",
+      "venue": "Prescott National Cemetery",
+      "street": "500 AZ-89",
+      "city": "Prescott",
+      "state": "AZ",
+      "summary": "Wreaths Across America takes place at the Prescott National Cemetery on December 19, 2026.",
+      "url": "https://www.va.gov/northern-arizona-health-care/events/93407"
     },
     {
       "id": "va-gov-87640-2026-12-20",
@@ -5608,7 +5692,7 @@
       "id": "va-gov-92773-2027-01-05",
       "title": "Song Ministry",
       "date": "2027-01-05",
-      "time": "12:00 PM – 1:00 PM ET",
+      "time": "12:00 PM – 12:30 PM ET",
       "venue": "Joseph Maxwell Cleland Atlanta VA Medical Center, Chapel",
       "street": "1670 Clairmont Road",
       "city": "Decatur",
@@ -5985,6 +6069,21 @@
       "url": "https://www.va.gov/cincinnati-health-care/events/93345"
     },
     {
+      "id": "va-4470",
+      "title": "Lansing VA Clinic Open House and Resource Fair",
+      "date": "2027-01-14",
+      "time": "11:00 AM – 2:00 PM ET",
+      "venue": "Lansing VA Clinic",
+      "street": "5656 South Cedar Street",
+      "city": "Lansing",
+      "state": "MI",
+      "zip": "48911",
+      "lat": 42.67475,
+      "lng": -84.54805,
+      "summary": "Highlighting our first-class facility and services available to Lansing-area Veterans. General presentation and Q&A followed by refreshments and open discussions with VA staff and community partners.",
+      "url": "https://discover.va.gov/events/lansing-va-clinic-open-house-and-resource-fair/"
+    },
+    {
       "id": "va-gov-85973-2027-01-14",
       "title": "My Wellness Project – Cheyenne",
       "date": "2027-01-14",
@@ -6268,6 +6367,17 @@
       "lng": -71.43277,
       "summary": "Start the new year connected with your VA. Veterans and their families are invited to attend VA Providence VetConnect on Wednesday, January 20, from 4–6 p.m. VA Providence leadership will share current health care system updates and answer questions directly from Veterans…",
       "url": "https://discover.va.gov/events/va-providence-vetconnect/"
+    },
+    {
+      "id": "va-gov-93406-2027-01-21",
+      "title": "Amarillo Veterans Town Hall",
+      "date": "2027-01-21",
+      "time": "5:30 PM – 7:00 PM CT",
+      "venue": "Amarillo College West Campus Lecture Hall",
+      "street": "6222 W 9th Ave",
+      "city": "Amarillo",
+      "state": "TX",
+      "url": "https://www.va.gov/amarillo-health-care/events/93406"
     },
     {
       "id": "va-gov-86303-2027-01-21",
@@ -6669,6 +6779,46 @@
       "url": "https://www.va.gov/palo-alto-health-care/events/92961"
     },
     {
+      "id": "va-gov-85364-2027-01-29",
+      "title": "Free Legal Clinic for Veterans & Family Members",
+      "date": "2027-01-29",
+      "time": "1:00 PM – 3:30 PM CT",
+      "venue": "Michael E. DeBakey Department of Veterans Affairs Medical Center, Building 108A – Steps from the main medical center entrance",
+      "street": "2002 Holcombe Boulevard",
+      "city": "Houston",
+      "state": "TX",
+      "zip": "77030",
+      "lat": 29.71,
+      "lng": -95.4,
+      "url": "https://www.va.gov/houston-health-care/events/85364"
+    },
+    {
+      "id": "va-gov-60751-2027-01-29",
+      "title": "Grief Group years 55 and over",
+      "date": "2027-01-29",
+      "time": "9:30 AM – 10:30 AM PT",
+      "venue": "North Las Vegas VA Medical Center, Mental Health Building",
+      "street": "6900 North Pecos Road",
+      "city": "North Las Vegas",
+      "state": "NV",
+      "zip": "89086",
+      "lat": 36.28,
+      "lng": -115.11,
+      "summary": "Grief Group for grieving Veterans ages 55 and over, Mental Health, VA Southern Nevada Healthcare System",
+      "url": "https://www.va.gov/southern-nevada-health-care/events/60751"
+    },
+    {
+      "id": "va-gov-56659-2027-01-29",
+      "title": "Veterans Coffee Break with Southside Strong",
+      "date": "2027-01-29",
+      "time": "9:00 AM – 11:00 AM CT",
+      "venue": "Blue Door Neighborhood Center (Pullman Location)",
+      "street": "756 E 111 St.",
+      "city": "Chicago",
+      "state": "IL",
+      "url": "https://www.va.gov/chicago-health-care/events/56659"
+    },
+    {
       "id": "va-4379",
       "title": "2027 Valentines for Veterans",
       "date": "2027-02-12",
@@ -6788,7 +6938,7 @@
       "url": "https://discover.va.gov/events/va-providence-summer-vetconnect/"
     }
   ],
-  "vaEventsUpdatedAt": "2026-11-29T15:32:12.063Z",
+  "vaEventsUpdatedAt": "2026-11-30T16:48:31.755Z",
   "vaEventsSource": "https://discover.va.gov/events/wp-json/wp/v2/events",
   "vaEventsSources": [
     "https://discover.va.gov/events/wp-json/wp/v2/events",
