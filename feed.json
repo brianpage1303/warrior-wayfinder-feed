@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-05T14:13:09.993Z",
+  "generatedAt": "2026-12-06T14:19:38.374Z",
   "events": [
     {
       "id": "vhv-cal-10000441-2026-12-10",
@@ -269,6 +269,21 @@
       "region": "greenville",
       "lat": 34.86,
       "lng": -82.3,
+      "isRecurring": true
+    },
+    {
+      "id": "nami-cal-10002431-2027-03-03",
+      "title": "Veteran’s Connection Support Group",
+      "orgId": "nami-greenville",
+      "orgName": "NAMI Greenville",
+      "date": "2027-03-03",
+      "time": "9:30 AM – 11:00 AM",
+      "location": "NAMI Greenville Office, 130 Industrial Drive Suite A, Greenville, SC 29607",
+      "description": "First and Third Wednesdays 9:30-11:00 AM Meets at the NAMI Greenville Office",
+      "url": "https://namigreenvillesc.org/event/veterans-connection-support-group-2/2027-03-03/",
+      "region": "greenville",
+      "lat": 34.83732,
+      "lng": -82.35013,
       "isRecurring": true
     },
     {
@@ -1049,76 +1064,6 @@
     }
   ],
   "vaEvents": [
-    {
-      "id": "va-gov-92992-2026-12-05",
-      "title": "Fredericksburg Health Care Center Job Fair",
-      "date": "2026-12-05",
-      "time": "10:00 AM – 2:00 PM ET",
-      "venue": "Fredericksburg 3 VA Clinic, 1st Floor",
-      "street": "10432 Patriot Highway",
-      "city": "Fredericksburg",
-      "state": "VA",
-      "zip": "22408",
-      "lat": 38.21,
-      "lng": -77.45,
-      "summary": "We're hiring for positions: Nurses, Physicians, Radiologic and Ultrasound Technologists, Nuclear Medicine Technologists, Mental Health Counselors, Social Workers, Occupational Therapists, Dental Professionals, VA Police Officers, Medical Support Assistants, Administrative…",
-      "url": "https://www.va.gov/richmond-health-care/events/92992"
-    },
-    {
-      "id": "va-gov-93394-2026-12-05",
-      "title": "Memorial Service of Honor",
-      "date": "2026-12-05",
-      "time": "10:00 AM – 11:00 AM CT",
-      "venue": "Lt. Col. Luke Weathers, Jr. VA Medical Center, Chapel",
-      "street": "116 North Pauline Street",
-      "city": "Memphis",
-      "state": "TN",
-      "zip": "38104",
-      "lat": 35.13,
-      "lng": -90,
-      "url": "https://www.va.gov/memphis-health-care/events/93394"
-    },
-    {
-      "id": "va-gov-93314-2026-12-05",
-      "title": "Operation S.T.A.N.D Together: Men's Wellness Event",
-      "date": "2026-12-05",
-      "time": "9:00 AM – 3:00 PM CT",
-      "venue": "La Gran Plaza De Fort Worth",
-      "street": "4200 South Fwy",
-      "city": "Forth Worth",
-      "state": "TX",
-      "summary": "Join VA North Texas Dec. 5 in Fort Worth for Operation S.T.A.N.D Together, a men's wellness event on fitness, mental health and community resources.",
-      "url": "https://www.va.gov/north-texas-health-care/events/93314"
-    },
-    {
-      "id": "va-4383",
-      "title": "PACT Act in Swansea: Connect With VA Health Care and Benefits",
-      "date": "2026-12-05",
-      "time": "10:00 AM – 1:00 PM ET",
-      "venue": "American Legion Post 303",
-      "street": "73 Ocean Grove Avenue",
-      "city": "Swansea",
-      "state": "MA",
-      "zip": "02777",
-      "lat": 41.72679,
-      "lng": -71.20248,
-      "summary": "Have questions about the PACT Act, VA health care enrollment or Veterans benefits? VA Providence Healthcare System is bringing VA Enrollment and Veterans Benefits Administration representatives to American Legion Post 303 in Swansea. The PACT Act expands VA health care and…",
-      "url": "https://discover.va.gov/events/pact-act-in-swansea-connect-with-va-health-care-and-benefits/"
-    },
-    {
-      "id": "va-gov-93471-2026-12-05",
-      "title": "PACT Act Outreach - Kearny Mesa",
-      "date": "2026-12-05",
-      "time": "10:00 AM – 2:00 PM PT",
-      "venue": "Kearny Mesa VA Clinic, Main Lobby",
-      "street": "8875 Aero Drive",
-      "city": "San Diego",
-      "state": "CA",
-      "zip": "92123",
-      "lat": 32.81,
-      "lng": -117.13,
-      "url": "https://www.va.gov/san-diego-health-care/events/93471"
-    },
     {
       "id": "va-gov-87640-2026-12-06",
       "title": "Weekly Chapel Service",
@@ -6318,6 +6263,117 @@
       "url": "https://www.va.gov/finger-lakes-health-care/events/84730"
     },
     {
+      "id": "va-gov-86303-2027-02-04",
+      "title": "Breastfeeding Support “Baby Café” (Floyd Lindstrom)",
+      "date": "2027-02-04",
+      "time": "11:00 AM – 12:00 PM MT",
+      "venue": "PFC Floyd K. Lindstrom Department of Veterans Affairs Clinic",
+      "street": "3141 Centennial Boulevard",
+      "city": "Colorado Springs",
+      "state": "CO",
+      "zip": "80907",
+      "lat": 38.88,
+      "lng": -104.82,
+      "url": "https://www.va.gov/eastern-colorado-health-care/events/86303"
+    },
+    {
+      "id": "va-gov-80774-2027-02-04",
+      "title": "Employee Education",
+      "date": "2027-02-04",
+      "time": "1:00 PM – 2:30 PM ET",
+      "venue": "James H. Quillen Department of Veterans Affairs Medical Center, Building 69, Third Floor, Room H303",
+      "street": "Corner of Lamont Street and Veterans Way",
+      "city": "Mountain Home",
+      "state": "TN",
+      "zip": "37684",
+      "lat": 36.45,
+      "lng": -81.82,
+      "summary": "Instructions to complete the hands-on skills training on the Voice Assisted Manikin CPR Carts.",
+      "url": "https://www.va.gov/mountain-home-health-care/events/80774"
+    },
+    {
+      "id": "va-gov-85973-2027-02-04",
+      "title": "My Wellness Project – Cheyenne",
+      "date": "2027-02-04",
+      "time": "9:15 AM – 10:15 AM MT",
+      "venue": "Laramie County Library",
+      "street": "2200 Pioneer Ave",
+      "city": "Cheyenne",
+      "state": "WY",
+      "summary": "Peer-led in-person meeting for Veterans who want to improve their health and daily habits",
+      "url": "https://www.va.gov/cheyenne-health-care/events/85973"
+    },
+    {
+      "id": "va-gov-48521-2027-02-04",
+      "title": "Tai Chi",
+      "date": "2027-02-04",
+      "time": "3:00 PM – 4:00 PM CT",
+      "venue": "Tuscaloosa VA Medical Center, BLDG 63 RM 6 (Resource Center)",
+      "street": "3701 Loop Road East",
+      "city": "Tuscaloosa",
+      "state": "AL",
+      "zip": "35404",
+      "lat": 33.22,
+      "lng": -87.48,
+      "summary": "TVAMC Tai Chi Veteran exercise",
+      "url": "https://www.va.gov/tuscaloosa-health-care/events/48521"
+    },
+    {
+      "id": "va-gov-52601-2027-02-04",
+      "title": "Thursday Yoga Class Schedule",
+      "date": "2027-02-04",
+      "time": "1:00 PM – 2:00 PM CT",
+      "venue": "Tuscaloosa VA Medical Center, TVAMC Sports Atrium, Building 137",
+      "street": "3701 Loop Road East",
+      "city": "Tuscaloosa",
+      "state": "AL",
+      "zip": "35404",
+      "lat": 33.22,
+      "lng": -87.48,
+      "summary": "Veteran yoga class",
+      "url": "https://www.va.gov/tuscaloosa-health-care/events/52601"
+    },
+    {
+      "id": "va-gov-91615-2027-02-04",
+      "title": "Toxic Exposure Classes",
+      "date": "2027-02-04",
+      "time": "1:00 PM – 3:00 PM ET",
+      "venue": "Franklin R. Sousley Campus, Bldg. 16, 1st Floor check in desk",
+      "street": "2250 Leestown Road",
+      "city": "Lexington",
+      "state": "KY",
+      "zip": "40511",
+      "lat": 38.14,
+      "lng": -84.46,
+      "summary": "PACT Act, Toxic Exposure",
+      "url": "https://www.va.gov/lexington-health-care/events/91615"
+    },
+    {
+      "id": "va-gov-84730-2027-02-04",
+      "title": "VA Finger Lakes and Gallery 32 Veteran Art Exhibit",
+      "date": "2027-02-04",
+      "time": "12:00 PM – 6:00 PM ET",
+      "venue": "Gallery 32",
+      "street": "32 Main Street",
+      "city": "Canandaigua",
+      "state": "NY",
+      "url": "https://www.va.gov/finger-lakes-health-care/events/84730"
+    },
+    {
+      "id": "va-gov-89432-2027-02-04",
+      "title": "Veteran Connection Cafe Canandaigua",
+      "date": "2027-02-04",
+      "time": "8:30 AM – 10:30 AM ET",
+      "venue": "Canandaigua VA Medical Center, Outpatient Clinic Lobby",
+      "street": "400 Fort Hill Avenue",
+      "city": "Canandaigua",
+      "state": "NY",
+      "zip": "14424",
+      "lat": 42.86,
+      "lng": -77.3,
+      "url": "https://www.va.gov/finger-lakes-health-care/events/89432"
+    },
+    {
       "id": "va-4379",
       "title": "2027 Valentines for Veterans",
       "date": "2027-02-12",
@@ -6481,7 +6537,7 @@
       "url": "https://discover.va.gov/events/va-providence-summer-vetconnect/"
     }
   ],
-  "vaEventsUpdatedAt": "2026-12-05T14:13:09.993Z",
+  "vaEventsUpdatedAt": "2026-12-06T14:19:38.374Z",
   "vaEventsSource": "https://discover.va.gov/events/wp-json/wp/v2/events",
   "vaEventsSources": [
     "https://discover.va.gov/events/wp-json/wp/v2/events",
