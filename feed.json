@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-06T14:19:38.374Z",
+  "generatedAt": "2026-12-07T16:52:13.777Z",
   "events": [
     {
       "id": "vhv-cal-10000441-2026-12-10",
@@ -1065,21 +1065,6 @@
   ],
   "vaEvents": [
     {
-      "id": "va-gov-87640-2026-12-06",
-      "title": "Weekly Chapel Service",
-      "date": "2026-12-06",
-      "time": "10:15 AM – 11:15 AM CT",
-      "venue": "G.V. (Sonny) Montgomery Department of Veterans Affairs Medical Center, Chapel",
-      "street": "1500 East Woodrow Wilson Avenue",
-      "city": "Jackson",
-      "state": "MS",
-      "zip": "39216",
-      "lat": 32.34,
-      "lng": -90.16,
-      "summary": "Join us every Sunday at 10:15 AM in the Chapel for an uplifting service offering hope, encouragement, and inspiration to begin your week with peace.",
-      "url": "https://www.va.gov/jackson-health-care/events/87640"
-    },
-    {
       "id": "va-gov-93262-2026-12-07",
       "title": "American Legion Auxiliary Christmas Gift Shop",
       "date": "2026-12-07",
@@ -2015,7 +2000,7 @@
     },
     {
       "id": "va-gov-93419-2026-12-10",
-      "title": "Hiring Fair - RNs, LPNs, and NAs",
+      "title": "Hiring Fair - RNs, LPNs, NAs, and Advanced Medical Support Assistants",
       "date": "2026-12-10",
       "time": "1:00 PM – 3:00 PM ET",
       "venue": "Chillicothe VA Medical Center, Building 9, Auditorium",
@@ -2590,6 +2575,20 @@
       "url": "https://www.va.gov/fayetteville-arkansas-health-care/events/88497"
     },
     {
+      "id": "va-gov-93553-2026-12-14",
+      "title": "VETERAN INFORMATION SESSION",
+      "date": "2026-12-14",
+      "time": "12:00 PM – 1:00 PM ET",
+      "venue": "Wilmington VA Medical Center, Building 5, Training Room",
+      "street": "1601 Kirkwood Highway",
+      "city": "Wilmington",
+      "state": "DE",
+      "zip": "19805",
+      "lat": 39.75,
+      "lng": -75.59,
+      "url": "https://www.va.gov/wilmington-health-care/events/93553"
+    },
+    {
       "id": "va-gov-93335-2026-12-14",
       "title": "Warrior Wellness: Light Up & Stay Lit",
       "date": "2026-12-14",
@@ -2832,21 +2831,6 @@
       "url": "https://www.va.gov/mountain-home-health-care/events/77152"
     },
     {
-      "id": "va-gov-93263-2026-12-15",
-      "title": "Enrollment and Eligibility Fair | Salt Lake City",
-      "date": "2026-12-15",
-      "time": "9:00 AM – 3:00 PM MT",
-      "venue": "George E. Wahlen Department of Veterans Affairs Medical Center, Main Lobby Building 14",
-      "street": "500 Foothill Boulevard",
-      "city": "Salt Lake City",
-      "state": "UT",
-      "zip": "84148",
-      "lat": 40.77,
-      "lng": -111.89,
-      "summary": "George E. Wahlen VA Medical Center Enrollment Event",
-      "url": "https://www.va.gov/salt-lake-city-health-care/events/93263"
-    },
-    {
       "id": "va-gov-93497-2026-12-15",
       "title": "Explore Employment Opportunities With Koopman Lumber",
       "date": "2026-12-15",
@@ -2987,6 +2971,20 @@
       "url": "https://www.va.gov/tuscaloosa-health-care/events/52583"
     },
     {
+      "id": "va-4501",
+      "title": "VA Enrollment & Eligibility Event",
+      "date": "2026-12-15",
+      "time": "9:00 AM – 3:00 PM MT",
+      "venue": "Lobby of George E. Wahlen, VA Medical Center",
+      "street": "500 South Foothill Drive",
+      "city": "Salt Lake City",
+      "state": "UT",
+      "zip": "84148",
+      "lat": 40.75607,
+      "lng": -111.83591,
+      "url": "https://discover.va.gov/events/va-enrollment-eligibility-event/"
+    },
+    {
       "id": "va-gov-88996-2026-12-15",
       "title": "VA Healthcare Orientation",
       "date": "2026-12-15",
@@ -3029,7 +3027,21 @@
       "url": "https://www.va.gov/wilmington-health-care/events/90902"
     },
     {
-      "id": "va-gov-93316-2026-12-15",
+      "id": "va-gov-93539-2026-12-15",
+      "title": "VETERAN INFORMATION SESSION",
+      "date": "2026-12-15",
+      "time": "12:00 PM – 1:00 PM ET",
+      "venue": "Atlantic County VA Clinic",
+      "street": "1201 New Road, Suite 120",
+      "city": "Linwood",
+      "state": "NJ",
+      "zip": "08221",
+      "lat": 39.34,
+      "lng": -74.56,
+      "url": "https://www.va.gov/wilmington-health-care/events/93539"
+    },
+    {
+      "id": "va-4498",
       "title": "Veteran Town Hall on New South Burlington Outpatient Clinic",
       "date": "2026-12-15",
       "time": "2:00 PM – 3:00 PM ET",
@@ -3037,8 +3049,11 @@
       "street": "180 Market Street",
       "city": "South Burlington",
       "state": "VT",
-      "summary": "The White River Junction Department of Veterans Affairs (VA) Healthcare System will host an in-person Veteran Town Hall on Tuesday, December 15, 2026, at 2:00 p.m. to discuss the upcoming outpatient clinic planned for South Burlington, Vermont.",
-      "url": "https://www.va.gov/white-river-junction-health-care/events/93316"
+      "zip": "05403",
+      "lat": 44.46581,
+      "lng": -73.17718,
+      "summary": "The White River Junction Department of Veterans Affairs (VA) Healthcare System will host an in-person Veteran Town Hall on Tuesday, December 15, 2026, at 2:00 p.m. to discuss the upcoming outpatient clinic planned for South Burlington, Vermont. The event will take place in the…",
+      "url": "https://discover.va.gov/events/veteran-town-hall-on-new-south-burlington-outpatient-clinic/"
     },
     {
       "id": "va-4432",
@@ -3291,6 +3306,20 @@
       "lat": 40.76,
       "lng": -86.06,
       "url": "https://www.va.gov/northern-indiana-health-care/events/90533"
+    },
+    {
+      "id": "va-gov-93550-2026-12-16",
+      "title": "VETERAN INFORMATION SESSION",
+      "date": "2026-12-16",
+      "time": "12:00 PM – 1:00 PM ET",
+      "venue": "Sussex County VA Clinic",
+      "street": "21748 Roth Avenue",
+      "city": "Georgetown",
+      "state": "DE",
+      "zip": "19947",
+      "lat": 38.67,
+      "lng": -75.4,
+      "url": "https://www.va.gov/wilmington-health-care/events/93550"
     },
     {
       "id": "va-gov-85329-2026-12-16",
@@ -3633,6 +3662,21 @@
       "lat": 35.2,
       "lng": -101.89,
       "url": "https://www.va.gov/amarillo-health-care/events/93332"
+    },
+    {
+      "id": "va-4502",
+      "title": "Bedford VA Health Care System Facility Town Hall",
+      "date": "2026-12-18",
+      "time": "1:00 PM – 2:00 PM ET",
+      "venue": "Bedford VAMC",
+      "street": "200 Springs Road",
+      "city": "Bedford",
+      "state": "MA",
+      "zip": "01730",
+      "lat": 42.50481,
+      "lng": -71.27333,
+      "summary": "The facility staff and f veterans within our will be participating in a quarterly town hall to address any potential concerns and highlight upcoming events within the facility. Immediate family to veterans have been notified and invited as well .",
+      "url": "https://discover.va.gov/events/bedford-va-health-care-system-facility-town-hall/"
     },
     {
       "id": "va-gov-85364-2026-12-18",
@@ -4097,6 +4141,20 @@
       "url": "https://www.va.gov/wilmington-health-care/events/90944"
     },
     {
+      "id": "va-gov-93547-2026-12-23",
+      "title": "VETERAN INFORMATION SESSION",
+      "date": "2026-12-23",
+      "time": "12:00 PM – 1:00 PM ET",
+      "venue": "Kent County VA Clinic",
+      "street": "655 South Bay Road, Suite 3C",
+      "city": "Dover",
+      "state": "DE",
+      "zip": "19901",
+      "lat": 39.18,
+      "lng": -75.47,
+      "url": "https://www.va.gov/wilmington-health-care/events/93547"
+    },
+    {
       "id": "va-gov-86303-2026-12-24",
       "title": "Breastfeeding Support “Baby Café” (Floyd Lindstrom)",
       "date": "2026-12-24",
@@ -4337,6 +4395,20 @@
       "lat": 39.49,
       "lng": -75,
       "url": "https://www.va.gov/wilmington-health-care/events/90913"
+    },
+    {
+      "id": "va-gov-93544-2026-12-28",
+      "title": "VETERAN INFORMATION SESSION",
+      "date": "2026-12-28",
+      "time": "12:00 PM – 1:00 PM ET",
+      "venue": "Cumberland County VA Clinic",
+      "street": "79 West Landis Avenue",
+      "city": "Vineland",
+      "state": "NJ",
+      "zip": "08360",
+      "lat": 39.49,
+      "lng": -75,
+      "url": "https://www.va.gov/wilmington-health-care/events/93544"
     },
     {
       "id": "va-gov-51007-2026-12-28",
@@ -4824,6 +4896,20 @@
       "url": "https://www.va.gov/tuscaloosa-health-care/events/52583"
     },
     {
+      "id": "va-gov-93542-2027-01-05",
+      "title": "VETERAN INFORMATION SESSION",
+      "date": "2027-01-05",
+      "time": "12:00 PM – 1:00 PM ET",
+      "venue": "Cape May County VA Clinic",
+      "street": "3801 Route 9 South, Suite 2",
+      "city": "Rio Grande",
+      "state": "NJ",
+      "zip": "08242",
+      "lat": 39.02,
+      "lng": -74.89,
+      "url": "https://www.va.gov/wilmington-health-care/events/93542"
+    },
+    {
       "id": "va-gov-86303-2027-01-07",
       "title": "Breastfeeding Support “Baby Café” (Floyd Lindstrom)",
       "date": "2027-01-07",
@@ -5047,6 +5133,20 @@
       "lng": -94.04,
       "summary": "In-person Yoga - no experience needed",
       "url": "https://www.va.gov/fayetteville-arkansas-health-care/events/88497"
+    },
+    {
+      "id": "va-gov-93554-2027-01-11",
+      "title": "VETERAN INFORMATION SESSION",
+      "date": "2027-01-11",
+      "time": "12:00 PM – 1:00 PM ET",
+      "venue": "Wilmington VA Medical Center",
+      "street": "1601 Kirkwood Highway",
+      "city": "Wilmington",
+      "state": "DE",
+      "zip": "19805",
+      "lat": 39.75,
+      "lng": -75.59,
+      "url": "https://www.va.gov/wilmington-health-care/events/93554"
     },
     {
       "id": "va-gov-77152-2027-01-12",
@@ -5527,6 +5627,20 @@
       "url": "https://www.va.gov/tuscaloosa-health-care/events/52583"
     },
     {
+      "id": "va-gov-93540-2027-01-19",
+      "title": "VETERAN INFORMATION SESSION",
+      "date": "2027-01-19",
+      "time": "12:00 PM – 1:00 PM ET",
+      "venue": "Atlantic County VA Clinic",
+      "street": "1201 New Road, Suite 120",
+      "city": "Linwood",
+      "state": "NJ",
+      "zip": "08221",
+      "lat": 39.34,
+      "lng": -74.56,
+      "url": "https://www.va.gov/wilmington-health-care/events/93540"
+    },
+    {
       "id": "va-gov-93483-2027-01-20",
       "title": "New Year, WHOLE You - Pueblo",
       "date": "2027-01-20",
@@ -5583,6 +5697,20 @@
       "lng": -71.43277,
       "summary": "Start the new year connected with your VA. Veterans and their families are invited to attend VA Providence VetConnect on Wednesday, January 20, from 4–6 p.m. VA Providence leadership will share current health care system updates and answer questions directly from Veterans…",
       "url": "https://discover.va.gov/events/va-providence-vetconnect/"
+    },
+    {
+      "id": "va-gov-93551-2027-01-20",
+      "title": "VETERAN INFORMATION SESSION",
+      "date": "2027-01-20",
+      "time": "12:00 PM – 1:00 PM ET",
+      "venue": "Sussex County VA Clinic",
+      "street": "21748 Roth Avenue",
+      "city": "Georgetown",
+      "state": "DE",
+      "zip": "19947",
+      "lat": 38.67,
+      "lng": -75.4,
+      "url": "https://www.va.gov/wilmington-health-care/events/93551"
     },
     {
       "id": "va-gov-93494-2027-01-20",
@@ -5869,6 +5997,20 @@
       "url": "https://www.va.gov/cincinnati-health-care/events/67872"
     },
     {
+      "id": "va-gov-93545-2027-01-25",
+      "title": "VETERAN INFORMATION SESSION",
+      "date": "2027-01-25",
+      "time": "12:00 PM – 1:00 PM ET",
+      "venue": "Cumberland County VA Clinic",
+      "street": "79 West Landis Avenue",
+      "city": "Vineland",
+      "state": "NJ",
+      "zip": "08360",
+      "lat": 39.49,
+      "lng": -75,
+      "url": "https://www.va.gov/wilmington-health-care/events/93545"
+    },
+    {
       "id": "va-gov-51007-2027-01-25",
       "title": "Veterans and Family Advisory Council",
       "date": "2027-01-25",
@@ -5983,6 +6125,20 @@
       "lng": -87.48,
       "summary": "Decompress and get a painting lesson!",
       "url": "https://www.va.gov/tuscaloosa-health-care/events/48451"
+    },
+    {
+      "id": "va-gov-93548-2027-01-27",
+      "title": "VETERAN INFORMATION SESSION",
+      "date": "2027-01-27",
+      "time": "12:00 PM – 1:00 PM ET",
+      "venue": "Kent County VA Clinic",
+      "street": "655 South Bay Road, Suite 3C",
+      "city": "Dover",
+      "state": "DE",
+      "zip": "19901",
+      "lat": 39.18,
+      "lng": -75.47,
+      "url": "https://www.va.gov/wilmington-health-care/events/93548"
     },
     {
       "id": "va-gov-86303-2027-01-28",
@@ -6237,6 +6393,20 @@
       "url": "https://www.va.gov/finger-lakes-health-care/events/84730"
     },
     {
+      "id": "va-gov-93543-2027-02-02",
+      "title": "VETERAN INFORMATION SESSION",
+      "date": "2027-02-02",
+      "time": "12:00 PM – 1:00 PM ET",
+      "venue": "Cape May County VA Clinic",
+      "street": "3801 Route 9 South, Suite 2",
+      "city": "Rio Grande",
+      "state": "NJ",
+      "zip": "08242",
+      "lat": 39.02,
+      "lng": -74.89,
+      "url": "https://www.va.gov/wilmington-health-care/events/93543"
+    },
+    {
       "id": "va-gov-80774-2027-02-03",
       "title": "Employee Education",
       "date": "2027-02-03",
@@ -6374,6 +6544,107 @@
       "url": "https://www.va.gov/finger-lakes-health-care/events/89432"
     },
     {
+      "id": "va-gov-53791-2027-02-05",
+      "title": "Disabled American Veterans (DAV) Chapter 84 Veterans Meeting Event",
+      "date": "2027-02-05",
+      "time": "5:30 PM – 8:30 PM CT",
+      "venue": "Chicago South Elks Club",
+      "street": "4428 W. Midlothian Turnpike",
+      "city": "Crestwood",
+      "state": "IL",
+      "url": "https://www.va.gov/chicago-health-care/events/53791"
+    },
+    {
+      "id": "va-gov-62367-2027-02-05",
+      "title": "Disabled American Veterans (DAV) Chapter 84 Veterans Meeting Event",
+      "date": "2027-02-05",
+      "time": "5:30 PM – 8:30 PM CT",
+      "venue": "Chicago South Elks Club",
+      "street": "4428 W. Midlothian Turnpike",
+      "city": "Crestwood",
+      "state": "IL",
+      "url": "https://www.va.gov/outreach-and-events/events/62367"
+    },
+    {
+      "id": "va-gov-47603-2027-02-05",
+      "title": "Free legal advice for low income U.S. Vets and their spouses",
+      "date": "2027-02-05",
+      "time": "1:30 PM – 3:30 PM CT",
+      "venue": "Dallas VA Medical Center, Dallas VA Medical Center Room 101, Learning Center, Building 74 Spinal Cord Injury Center",
+      "street": "4500 South Lancaster Road",
+      "city": "Dallas",
+      "state": "TX",
+      "zip": "75216",
+      "lat": 32.71,
+      "lng": -96.78,
+      "url": "https://www.va.gov/north-texas-health-care/events/47603"
+    },
+    {
+      "id": "va-gov-85364-2027-02-05",
+      "title": "Free Legal Clinic for Veterans & Family Members",
+      "date": "2027-02-05",
+      "time": "1:00 PM – 3:30 PM CT",
+      "venue": "Michael E. DeBakey Department of Veterans Affairs Medical Center, Building 108A – Steps from the main medical center entrance",
+      "street": "2002 Holcombe Boulevard",
+      "city": "Houston",
+      "state": "TX",
+      "zip": "77030",
+      "lat": 29.71,
+      "lng": -95.4,
+      "url": "https://www.va.gov/houston-health-care/events/85364"
+    },
+    {
+      "id": "va-gov-60751-2027-02-05",
+      "title": "Grief Group years 55 and over",
+      "date": "2027-02-05",
+      "time": "9:30 AM – 10:30 AM PT",
+      "venue": "North Las Vegas VA Medical Center, Mental Health Building",
+      "street": "6900 North Pecos Road",
+      "city": "North Las Vegas",
+      "state": "NV",
+      "zip": "89086",
+      "lat": 36.28,
+      "lng": -115.11,
+      "summary": "Grief Group for grieving Veterans ages 55 and over, Mental Health, VA Southern Nevada Healthcare System",
+      "url": "https://www.va.gov/southern-nevada-health-care/events/60751"
+    },
+    {
+      "id": "va-gov-84730-2027-02-05",
+      "title": "VA Finger Lakes and Gallery 32 Veteran Art Exhibit",
+      "date": "2027-02-05",
+      "time": "12:00 PM – 6:00 PM ET",
+      "venue": "Gallery 32",
+      "street": "32 Main Street",
+      "city": "Canandaigua",
+      "state": "NY",
+      "url": "https://www.va.gov/finger-lakes-health-care/events/84730"
+    },
+    {
+      "id": "va-gov-56659-2027-02-05",
+      "title": "Veterans Coffee Break with Southside Strong",
+      "date": "2027-02-05",
+      "time": "9:00 AM – 11:00 AM CT",
+      "venue": "Blue Door Neighborhood Center (Pullman Location)",
+      "street": "756 E 111 St.",
+      "city": "Chicago",
+      "state": "IL",
+      "url": "https://www.va.gov/chicago-health-care/events/56659"
+    },
+    {
+      "id": "va-gov-93391-2027-02-05",
+      "title": "Wear Red Day - February 5",
+      "date": "2027-02-05",
+      "time": "8:00 AM – 5:00 PM CT",
+      "venue": "Lt. Col. Luke Weathers, Jr. VA Medical Center, Theatre",
+      "street": "116 North Pauline Street",
+      "city": "Memphis",
+      "state": "TN",
+      "zip": "38104",
+      "lat": 35.13,
+      "lng": -90,
+      "url": "https://www.va.gov/memphis-health-care/events/93391"
+    },
+    {
       "id": "va-4379",
       "title": "2027 Valentines for Veterans",
       "date": "2027-02-12",
@@ -6507,6 +6778,21 @@
       "url": "https://discover.va.gov/events/wichita-falls-tx-community-engagement-event/"
     },
     {
+      "id": "va-4499",
+      "title": "VA Health Care and Benefits Event in Cranston",
+      "date": "2027-04-24",
+      "time": "10:00 AM – 1:00 PM ET",
+      "venue": "Scottish Rite Valley of Providence",
+      "street": "2115 Broad Street",
+      "city": "Cranston",
+      "state": "RI",
+      "zip": "02905",
+      "lat": 41.76772,
+      "lng": -71.3925,
+      "summary": "VA Health Care and Benefits Event in Cranston When: Saturday, April 24, 2027, from 10 a.m. to 1 p.m. Where: Scottish Rite Valley of Providence, 2115 Broad St., Cranston, RI 02905 Meet with the VA Providence Healthcare System Enrollment Team to learn how to apply for VA health…",
+      "url": "https://discover.va.gov/events/va-health-care-and-benefits-event-in-cranston/"
+    },
+    {
       "id": "va-4294",
       "title": "Hyannis VA Clinic VetConnect",
       "date": "2027-06-16",
@@ -6537,7 +6823,7 @@
       "url": "https://discover.va.gov/events/va-providence-summer-vetconnect/"
     }
   ],
-  "vaEventsUpdatedAt": "2026-12-06T14:19:38.374Z",
+  "vaEventsUpdatedAt": "2026-12-07T16:52:13.777Z",
   "vaEventsSource": "https://discover.va.gov/events/wp-json/wp/v2/events",
   "vaEventsSources": [
     "https://discover.va.gov/events/wp-json/wp/v2/events",
