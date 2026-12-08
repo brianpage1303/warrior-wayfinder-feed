@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-07T16:52:13.777Z",
+  "generatedAt": "2026-12-08T16:34:02.105Z",
   "events": [
     {
       "id": "vhv-cal-10000441-2026-12-10",
@@ -1065,148 +1065,6 @@
   ],
   "vaEvents": [
     {
-      "id": "va-gov-93262-2026-12-07",
-      "title": "American Legion Auxiliary Christmas Gift Shop",
-      "date": "2026-12-07",
-      "time": "9:00 AM – 3:00 PM MT",
-      "venue": "George E. Wahlen Department of Veterans Affairs Medical Center, Building 8 MPC",
-      "street": "500 Foothill Boulevard",
-      "city": "Salt Lake City",
-      "state": "UT",
-      "zip": "84148",
-      "lat": 40.77,
-      "lng": -111.89,
-      "summary": "Annual Gift Shop for Veterans in Financial Need",
-      "url": "https://www.va.gov/salt-lake-city-health-care/events/93262"
-    },
-    {
-      "id": "va-gov-75680-2026-12-07",
-      "title": "Bunker Social",
-      "date": "2026-12-07",
-      "time": "11:00 AM – 2:00 PM PT",
-      "venue": "West Los Angeles VA Medical Center, Bldg. 306, Peer Center Patio",
-      "street": "11301 Wilshire Boulevard",
-      "city": "Los Angeles",
-      "state": "CA",
-      "zip": "90073",
-      "lat": 34.06,
-      "lng": -118.46,
-      "url": "https://www.va.gov/greater-los-angeles-health-care/events/75680"
-    },
-    {
-      "id": "va-gov-88497-2026-12-07",
-      "title": "In-Person Veteran Yoga Class",
-      "date": "2026-12-07",
-      "time": "10:00 AM – 11:30 AM CT",
-      "venue": "Fayetteville VA Medical Center, Mental Health Building 44, Room 245",
-      "street": "1100 North College Avenue",
-      "city": "Fayetteville",
-      "state": "AR",
-      "zip": "72703",
-      "lat": 36.12,
-      "lng": -94.04,
-      "summary": "In-person Yoga - no experience needed",
-      "url": "https://www.va.gov/fayetteville-arkansas-health-care/events/88497"
-    },
-    {
-      "id": "va-gov-93446-2026-12-07",
-      "title": "Pearl Harbor Remembrance Day Ceremony & Resource Fair",
-      "date": "2026-12-07",
-      "time": "9:30 AM – 2:00 PM ET",
-      "venue": "Thomas H. Corey VA Medical Center, Atrium",
-      "street": "7305 North Military Trail",
-      "city": "West Palm Beach",
-      "state": "FL",
-      "zip": "33410",
-      "lat": 26.85,
-      "lng": -80.09,
-      "url": "https://www.va.gov/west-palm-beach-health-care/events/93446"
-    },
-    {
-      "id": "va-gov-63782-2026-12-07",
-      "title": "VA Health Care Orientation - New Patients (in-person & video connect)",
-      "date": "2026-12-07",
-      "time": "1:00 PM – 3:00 PM ET",
-      "venue": "Cincinnati VA Medical Center, Auditorium",
-      "street": "3200 Vine Street",
-      "city": "Cincinnati",
-      "state": "OH",
-      "zip": "45220",
-      "lat": 39.15,
-      "lng": -84.52,
-      "summary": "Cincinnati VA, Orientation, Veterans",
-      "url": "https://www.va.gov/cincinnati-health-care/events/63782"
-    },
-    {
-      "id": "va-gov-77774-2026-12-07",
-      "title": "VA Healthcare Orientation (in-person & virtual)",
-      "date": "2026-12-07",
-      "time": "1:00 PM – 3:00 PM ET",
-      "venue": "Cincinnati VA Medical Center, A-820",
-      "street": "3200 Vine Street",
-      "city": "Cincinnati",
-      "state": "OH",
-      "zip": "45220",
-      "lat": 39.15,
-      "lng": -84.52,
-      "summary": "Orientation, Cincinnati VA, Veterans, Whole Health",
-      "url": "https://www.va.gov/cincinnati-health-care/events/77774"
-    },
-    {
-      "id": "va-4473",
-      "title": "Veteran Resource fair",
-      "date": "2026-12-07",
-      "time": "10:00 AM – 2:00 PM CT",
-      "venue": "Westchester Village Hall",
-      "street": "10300 Roosevelt Road",
-      "city": "Westchester",
-      "state": "IL",
-      "zip": "60154",
-      "lat": 41.86371,
-      "lng": -87.88056,
-      "summary": "Hines VA Outreach Coordinator will be on site to assist with enrollments and answer VA related questions.",
-      "url": "https://discover.va.gov/events/veteran-resource-fair-9/"
-    },
-    {
-      "id": "va-4496",
-      "title": "Veterans Town Hall",
-      "date": "2026-12-07",
-      "time": "1:30 PM – 2:30 PM ET",
-      "street": "1010 Delafield Road",
-      "city": "Pittsburgh",
-      "state": "PA",
-      "zip": "15215",
-      "lat": 40.49422,
-      "lng": -79.88849,
-      "summary": "Join us for our next Veterans Town Hall on Monday, Dec. 7, From 1:30-2:30 p.m. VA Pittsburgh Healthcare System (VAPHS) will host a Veterans Town Hall on its H.J. Heinz III campus and online via MS Teams. Veterans, their families, caregivers and survivors are invited to get…",
-      "url": "https://discover.va.gov/events/veterans-town-hall-8/"
-    },
-    {
-      "id": "va-gov-92871-2026-12-07",
-      "title": "Warrior Women: Sisters in Arms-Denver",
-      "date": "2026-12-07",
-      "time": "10:30 AM – 11:30 AM MT",
-      "venue": "American Legion Post 1",
-      "street": "5400 E. Yale Ave.",
-      "city": "Denver",
-      "state": "CO",
-      "url": "https://www.va.gov/eastern-colorado-health-care/events/92871"
-    },
-    {
-      "id": "va-gov-85230-2026-12-07",
-      "title": "Women Veterans' Social at the Peer Center",
-      "date": "2026-12-07",
-      "time": "5:00 PM – 6:30 PM PT",
-      "venue": "West Los Angeles VA Medical Center, Peer Center, Building 306",
-      "street": "11301 Wilshire Boulevard",
-      "city": "Los Angeles",
-      "state": "CA",
-      "zip": "90073",
-      "lat": 34.06,
-      "lng": -118.46,
-      "url": "https://www.va.gov/greater-los-angeles-health-care/events/85230"
-    },
-    {
       "id": "va-gov-85708-2026-12-08",
       "title": "Aging Successfully: A Multi-Week Group Experience",
       "date": "2026-12-08",
@@ -1294,18 +1152,6 @@
       "url": "https://www.va.gov/greater-los-angeles-health-care/events/86397"
     },
     {
-      "id": "va-gov-90370-2026-12-08",
-      "title": "Conway VetTogether: Veteran Coffee Social",
-      "date": "2026-12-08",
-      "time": "10:00 AM – 11:15 AM ET",
-      "venue": "Gibson Center",
-      "street": "14 Grove Street",
-      "city": "Conway",
-      "state": "NH",
-      "summary": "Come for the coffee, stay for the connections!",
-      "url": "https://www.va.gov/manchester-health-care/events/90370"
-    },
-    {
       "id": "va-gov-72029-2026-12-08",
       "title": "Creative Arts Class",
       "date": "2026-12-08",
@@ -1376,17 +1222,6 @@
       "lng": -88.26174,
       "summary": "This Veteran Town Hall is an opportunity for Veterans, their families, caregivers, and community partners to connect directly with VA leadership and staff. The presentation is designed to provide important updates about VA services and benefits, address questions and concerns…",
       "url": "https://discover.va.gov/events/florence-veteran-town-hall/"
-    },
-    {
-      "id": "va-gov-92778-2026-12-08",
-      "title": "Food Bank",
-      "date": "2026-12-08",
-      "time": "9:00 AM – 11:00 AM ET",
-      "venue": "Brecknock Park",
-      "street": "80 Old Camden Rd.",
-      "city": "Camden",
-      "state": "DE",
-      "url": "https://www.va.gov/wilmington-health-care/events/92778"
     },
     {
       "id": "va-gov-89339-2026-12-08",
@@ -2509,6 +2344,21 @@
       "url": "https://www.va.gov/milwaukee-health-care/events/93465"
     },
     {
+      "id": "va-gov-93535-2026-12-13",
+      "title": "Operation Military Smiles Toy Shop",
+      "date": "2026-12-13",
+      "time": "11:30 AM – 1:30 PM ET",
+      "venue": "Brockton VA Medical Center, Bldg. 22 1st Floor",
+      "street": "940 Belmont Street",
+      "city": "Brockton",
+      "state": "MA",
+      "zip": "02301",
+      "lat": 42.08,
+      "lng": -71.04,
+      "summary": "Toy Drive; VA Brockton Toy Drive; Operation Military Smiles",
+      "url": "https://www.va.gov/boston-health-care/events/93535"
+    },
+    {
       "id": "va-gov-87640-2026-12-13",
       "title": "Weekly Chapel Service",
       "date": "2026-12-13",
@@ -2601,6 +2451,20 @@
       "lat": 35.23,
       "lng": -80.9,
       "url": "https://www.va.gov/salisbury-health-care/events/93335"
+    },
+    {
+      "id": "va-gov-93561-2026-12-14",
+      "title": "Whole Health Yoga for Wellbeing",
+      "date": "2026-12-14",
+      "time": "1:00 PM – 2:00 PM ET",
+      "venue": "Battle Creek VA Medical Center, Building 14, Room 019",
+      "street": "5500 Armstrong Road",
+      "city": "Battle Creek",
+      "state": "MI",
+      "zip": "49037",
+      "lat": 42.33,
+      "lng": -85.25,
+      "url": "https://www.va.gov/battle-creek-health-care/events/93561"
     },
     {
       "id": "va-gov-85230-2026-12-14",
@@ -2900,6 +2764,20 @@
       "lng": -111.62865,
       "summary": "Join us from 10 a.m. to 1 p.m. on Tuesday, December 15, at the Arizona State Veteran Home, located at 2100 N. Gemini Rd, Flagstaff, AZ. This FREE event allows Veterans and their families to receive and stay connected to complimentary support services. Open to all Veterans in…",
       "url": "https://discover.va.gov/events/native-american-veterans-outreach-flagstaff-area/"
+    },
+    {
+      "id": "va-4503",
+      "title": "ODVA/VHA Wagoner",
+      "date": "2026-12-15",
+      "time": "2:00 PM – 6:00 PM CT",
+      "street": "102 North Jefferson Avenue",
+      "city": "Wagoner",
+      "state": "OK",
+      "zip": "74467",
+      "lat": 35.9603,
+      "lng": -95.37064,
+      "summary": "PACT Act/ODVA Outreach event",
+      "url": "https://discover.va.gov/events/odva-vha-wagoner/"
     },
     {
       "id": "va-gov-84174-2026-12-15",
@@ -3736,6 +3614,20 @@
       "url": "https://www.va.gov/minneapolis-health-care/events/93339"
     },
     {
+      "id": "va-gov-93570-2026-12-18",
+      "title": "Orlando VA Healthcare System Celebrates 80 Years of VA Health Care",
+      "date": "2026-12-18",
+      "time": "11:00 AM – 1:00 PM ET",
+      "venue": "Orlando VA Medical Center, 1st Floor Atrium",
+      "street": "13800 Veterans Way",
+      "city": "Orlando",
+      "state": "FL",
+      "zip": "32827",
+      "lat": 28.43,
+      "lng": -81.32,
+      "url": "https://www.va.gov/orlando-health-care/events/93570"
+    },
+    {
       "id": "va-gov-89430-2026-12-18",
       "title": "Veteran Connection Cafe Rochester",
       "date": "2026-12-18",
@@ -3887,6 +3779,20 @@
       "lng": -115.09445,
       "summary": "VA Southern Nevada Nutrition Service partners with Three Square Food Bank to hosts emergency food pick-up events at the North Las Vegas VA Medical Center. The event is open to the public but participation has increased from 5% – 41% over six distribution events since September…",
       "url": "https://discover.va.gov/events/three-square-food-pick-up-event/"
+    },
+    {
+      "id": "va-gov-93561-2026-12-21",
+      "title": "Whole Health Yoga for Wellbeing",
+      "date": "2026-12-21",
+      "time": "1:00 PM – 2:00 PM ET",
+      "venue": "Battle Creek VA Medical Center, Building 14, Room 019",
+      "street": "5500 Armstrong Road",
+      "city": "Battle Creek",
+      "state": "MI",
+      "zip": "49037",
+      "lat": 42.33,
+      "lng": -85.25,
+      "url": "https://www.va.gov/battle-creek-health-care/events/93561"
     },
     {
       "id": "va-gov-85230-2026-12-21",
@@ -4426,6 +4332,20 @@
       "url": "https://www.va.gov/fayetteville-arkansas-health-care/events/51007"
     },
     {
+      "id": "va-gov-93561-2026-12-28",
+      "title": "Whole Health Yoga for Wellbeing",
+      "date": "2026-12-28",
+      "time": "1:00 PM – 2:00 PM ET",
+      "venue": "Battle Creek VA Medical Center, Building 14, Room 019",
+      "street": "5500 Armstrong Road",
+      "city": "Battle Creek",
+      "state": "MI",
+      "zip": "49037",
+      "lat": 42.33,
+      "lng": -85.25,
+      "url": "https://www.va.gov/battle-creek-health-care/events/93561"
+    },
+    {
       "id": "va-gov-85230-2026-12-28",
       "title": "Women Veterans' Social at the Peer Center",
       "date": "2026-12-28",
@@ -4810,6 +4730,20 @@
       "url": "https://www.va.gov/fayetteville-arkansas-health-care/events/88497"
     },
     {
+      "id": "va-gov-93561-2027-01-04",
+      "title": "Whole Health Yoga for Wellbeing",
+      "date": "2027-01-04",
+      "time": "1:00 PM – 2:00 PM ET",
+      "venue": "Battle Creek VA Medical Center, Building 14, Room 019",
+      "street": "5500 Armstrong Road",
+      "city": "Battle Creek",
+      "state": "MI",
+      "zip": "49037",
+      "lat": 42.33,
+      "lng": -85.25,
+      "url": "https://www.va.gov/battle-creek-health-care/events/93561"
+    },
+    {
       "id": "va-gov-59443-2027-01-05",
       "title": "Connect the Vets - 1st Tuesday",
       "date": "2027-01-05",
@@ -5147,6 +5081,20 @@
       "lat": 39.75,
       "lng": -75.59,
       "url": "https://www.va.gov/wilmington-health-care/events/93554"
+    },
+    {
+      "id": "va-gov-93561-2027-01-11",
+      "title": "Whole Health Yoga for Wellbeing",
+      "date": "2027-01-11",
+      "time": "1:00 PM – 2:00 PM ET",
+      "venue": "Battle Creek VA Medical Center, Building 14, Room 019",
+      "street": "5500 Armstrong Road",
+      "city": "Battle Creek",
+      "state": "MI",
+      "zip": "49037",
+      "lat": 42.33,
+      "lng": -85.25,
+      "url": "https://www.va.gov/battle-creek-health-care/events/93561"
     },
     {
       "id": "va-gov-77152-2027-01-12",
@@ -6645,6 +6593,17 @@
       "url": "https://www.va.gov/memphis-health-care/events/93391"
     },
     {
+      "id": "va-gov-84730-2027-02-06",
+      "title": "VA Finger Lakes and Gallery 32 Veteran Art Exhibit",
+      "date": "2027-02-06",
+      "time": "12:00 PM – 6:00 PM ET",
+      "venue": "Gallery 32",
+      "street": "32 Main Street",
+      "city": "Canandaigua",
+      "state": "NY",
+      "url": "https://www.va.gov/finger-lakes-health-care/events/84730"
+    },
+    {
       "id": "va-4379",
       "title": "2027 Valentines for Veterans",
       "date": "2027-02-12",
@@ -6823,7 +6782,7 @@
       "url": "https://discover.va.gov/events/va-providence-summer-vetconnect/"
     }
   ],
-  "vaEventsUpdatedAt": "2026-12-07T16:52:13.777Z",
+  "vaEventsUpdatedAt": "2026-12-08T16:34:02.105Z",
   "vaEventsSource": "https://discover.va.gov/events/wp-json/wp/v2/events",
   "vaEventsSources": [
     "https://discover.va.gov/events/wp-json/wp/v2/events",
