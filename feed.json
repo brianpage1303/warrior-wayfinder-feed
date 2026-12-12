@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-11T21:52:50.639Z",
+  "generatedAt": "2026-12-12T20:37:49.876Z",
   "events": [
     {
       "id": "clemson-cal-26930-2026-12-16",
@@ -1064,92 +1064,6 @@
     }
   ],
   "vaEvents": [
-    {
-      "id": "va-gov-90972-2026-12-11",
-      "title": "Ohana Market and Information Fair",
-      "date": "2026-12-11",
-      "time": "8:00 AM – 12:00 PM HT",
-      "venue": "Daniel Kahikina Akaka VA Clinic, Main Lobby",
-      "street": "91-1051 Franklin D. Roosevelt Avenue",
-      "city": "Kapolei",
-      "state": "HI",
-      "zip": "96707",
-      "lat": 21.36,
-      "lng": -158.08,
-      "summary": "Information Fair, Food Distribution",
-      "url": "https://www.va.gov/pacific-islands-health-care/events/90972"
-    },
-    {
-      "id": "va-4460",
-      "title": "Richton Park and Jesse Brown Voc Rehab Job Club",
-      "date": "2026-12-11",
-      "time": "10:00 AM – 1:00 PM CT",
-      "venue": "Richton Park Vet Center 4511 Sauk Trail, Richton Park, IL 60471",
-      "street": "4511 Sauk Trail",
-      "city": "Richton Park",
-      "state": "IL",
-      "zip": "60471",
-      "lat": 41.48434,
-      "lng": -87.70808,
-      "summary": "Richton Park Vet Center has collaborated with the Jesse Brown VAMC Voc Rehab by introducing the Veteran Job Club. Jesse Brown VAMC Vocational Rehabilitation Service will assist veterans with job-related goals and are seeking short term assistance. The Vet Center will talk about…",
-      "url": "https://discover.va.gov/events/richton-park-and-jesse-brown-voc-rehab-job-club/"
-    },
-    {
-      "id": "va-4483",
-      "title": "Sisters in Service-Meet Up",
-      "date": "2026-12-11",
-      "time": "10:00 AM – 12:00 PM MT",
-      "venue": "Elks Lodge 187",
-      "street": "2278 Trawood Drive",
-      "city": "El Paso",
-      "state": "TX",
-      "zip": "79935",
-      "lat": 31.76463,
-      "lng": -106.32111,
-      "summary": "Sisters in Service” Monthly Meetups foster a supportive and empowering community for women veterans through meaningful connections, trust, and shared experiences. These gatherings strengthen engagement with El Paso VA Healthcare System resources and care to promote mental…",
-      "url": "https://discover.va.gov/events/sisters-in-service-meet-up/"
-    },
-    {
-      "id": "va-4462",
-      "title": "VACCC Education and Claims/Benefits",
-      "date": "2026-12-11",
-      "time": "8:30 AM – 3:00 PM CT",
-      "venue": "Richton Park Vet Center",
-      "street": "4511 Sauk Trail",
-      "city": "Richton Park",
-      "state": "IL",
-      "zip": "60471",
-      "lat": 41.48392,
-      "lng": -87.72613,
-      "summary": "Richton Park Vet Center has partnered with VACCC. VACCC will educate and assist veterans in claims and benefits process. The Vet Center will talk and provide Vet Center resources to the veterans.",
-      "url": "https://discover.va.gov/events/vaccc-education-and-claims-benefits/"
-    },
-    {
-      "id": "va-gov-93626-2026-12-11",
-      "title": "Veteran Social - Denver",
-      "date": "2026-12-11",
-      "time": "2:30 PM – 4:30 PM MT",
-      "venue": "Logan Coffee House",
-      "street": "7111 E. Lowry Blvd.",
-      "city": "Denver",
-      "state": "CO",
-      "url": "https://www.va.gov/eastern-colorado-health-care/events/93626"
-    },
-    {
-      "id": "va-4451",
-      "title": "Veterans Stand Down and Resource Fair",
-      "date": "2026-12-11",
-      "time": "9:00 AM – 2:00 PM ET",
-      "venue": "American Legion Post 71",
-      "street": "333 East Spring Grove Avenue",
-      "city": "North Augusta",
-      "state": "SC",
-      "zip": "29841",
-      "lat": 33.49426,
-      "lng": -81.96663,
-      "summary": "Hosting a Veterans Stand Down and Resource Fair",
-      "url": "https://discover.va.gov/events/veterans-stand-down-and-resource-fair/"
-    },
     {
       "id": "va-4441",
       "title": "RCS D3 410 Chicago Vet Center, ARMY NAVY GAME",
@@ -2433,6 +2347,21 @@
       "url": "https://www.va.gov/cheyenne-health-care/events/85973"
     },
     {
+      "id": "va-gov-93647-2026-12-17",
+      "title": "Nursing & Medical Support Assistant Resume Drop-Off Fair",
+      "date": "2026-12-17",
+      "time": "11:00 AM – 4:00 PM PT",
+      "venue": "Richard A. Pittman VA Clinic",
+      "street": "6505 South Manthey Road",
+      "city": "French Camp",
+      "state": "CA",
+      "zip": "95231",
+      "lat": 37.87,
+      "lng": -121.29,
+      "summary": "Explore rewarding career opportunities with VA Northern California Health Care System at our Nursing & Medical Support Assistant Resume Drop-Off Fair, December 17–18, at the Richard A. Pittman VA Clinic in French Camp. Full-time and intermittent nursing positions and full-time…",
+      "url": "https://www.va.gov/northern-california-health-care/events/93647"
+    },
+    {
       "id": "va-gov-48521-2026-12-17",
       "title": "Tai Chi",
       "date": "2026-12-17",
@@ -2618,6 +2547,20 @@
       "lat": 44.91,
       "lng": -93.24,
       "url": "https://www.va.gov/minneapolis-health-care/events/93339"
+    },
+    {
+      "id": "va-gov-93648-2026-12-18",
+      "title": "Nursing & Medical Support Assistant Resume Drop-Off Fair",
+      "date": "2026-12-18",
+      "time": "9:00 AM – 1:00 PM PT",
+      "venue": "Richard A. Pittman VA Clinic",
+      "street": "6505 South Manthey Road",
+      "city": "French Camp",
+      "state": "CA",
+      "zip": "95231",
+      "lat": 37.87,
+      "lng": -121.29,
+      "url": "https://www.va.gov/northern-california-health-care/events/93648"
     },
     {
       "id": "va-gov-93570-2026-12-18",
@@ -5880,6 +5823,62 @@
       "url": "https://www.va.gov/washington-dc-health-care/events/74301"
     },
     {
+      "id": "va-gov-46638-2027-02-10",
+      "title": "Linwood Mobile Food Pantry",
+      "date": "2027-02-10",
+      "time": "1:00 PM – 3:00 PM CT",
+      "venue": "Kansas City VA Medical Center, South of the main hospital",
+      "street": "4801 Linwood Boulevard",
+      "city": "Kansas City",
+      "state": "MO",
+      "zip": "64128",
+      "lat": 39.07,
+      "lng": -94.53,
+      "summary": "The Linwood Mobile Food Pantry will take place on the second Wednesday of the month, from 1 p.m. to 3 p.m. Please drive to the west side of the COVID tent (South of the main hospital) & follow directions from the volunteers.",
+      "url": "https://www.va.gov/kansas-city-health-care/events/46638"
+    },
+    {
+      "id": "va-gov-48451-2027-02-10",
+      "title": "Relax and Paint",
+      "date": "2027-02-10",
+      "time": "2:00 PM – 3:00 PM CT",
+      "venue": "Tuscaloosa VA Medical Center, BLDG 63, RM 6 (Resource Center)",
+      "street": "3701 Loop Road East",
+      "city": "Tuscaloosa",
+      "state": "AL",
+      "zip": "35404",
+      "lat": 33.22,
+      "lng": -87.48,
+      "summary": "Decompress and get a painting lesson!",
+      "url": "https://www.va.gov/tuscaloosa-health-care/events/48451"
+    },
+    {
+      "id": "va-gov-84730-2027-02-10",
+      "title": "VA Finger Lakes and Gallery 32 Veteran Art Exhibit",
+      "date": "2027-02-10",
+      "time": "12:00 PM – 6:00 PM ET",
+      "venue": "Gallery 32",
+      "street": "32 Main Street",
+      "city": "Canandaigua",
+      "state": "NY",
+      "url": "https://www.va.gov/finger-lakes-health-care/events/84730"
+    },
+    {
+      "id": "va-gov-75783-2027-02-10",
+      "title": "Veteran Orientation",
+      "date": "2027-02-10",
+      "time": "10:00 AM – 12:30 PM PT",
+      "venue": "Jennifer Moreno Department of Veterans Affairs Medical Center, Building 1, Multipurpose Room",
+      "street": "3350 La Jolla Village Drive",
+      "city": "San Diego",
+      "state": "CA",
+      "zip": "92161",
+      "lat": 32.87,
+      "lng": -117.23,
+      "summary": "Need help navigating and finding information about your VA health care and benefits?",
+      "url": "https://www.va.gov/san-diego-health-care/events/75783"
+    },
+    {
       "id": "va-4379",
       "title": "2027 Valentines for Veterans",
       "date": "2027-02-12",
@@ -6073,7 +6072,7 @@
       "url": "https://discover.va.gov/events/va-providence-summer-vetconnect/"
     }
   ],
-  "vaEventsUpdatedAt": "2026-12-11T21:52:50.639Z",
+  "vaEventsUpdatedAt": "2026-12-12T20:37:49.876Z",
   "vaEventsSource": "https://discover.va.gov/events/wp-json/wp/v2/events",
   "vaEventsSources": [
     "https://discover.va.gov/events/wp-json/wp/v2/events",
