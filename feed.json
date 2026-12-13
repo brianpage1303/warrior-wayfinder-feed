@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-12T20:37:49.876Z",
+  "generatedAt": "2026-12-13T19:52:13.702Z",
   "events": [
     {
       "id": "clemson-cal-26930-2026-12-16",
@@ -1065,51 +1065,6 @@
   ],
   "vaEvents": [
     {
-      "id": "va-4441",
-      "title": "RCS D3 410 Chicago Vet Center, ARMY NAVY GAME",
-      "date": "2026-12-12",
-      "time": "2:00 PM – 5:00 PM CT",
-      "venue": "Chicago Vet Center",
-      "street": "8658 South Sacramento Avenue",
-      "city": "Chicago",
-      "state": "IL",
-      "zip": "60652",
-      "lat": 41.73555,
-      "lng": -87.69813,
-      "summary": "The Chicago Vet Center will be hosting an ARMY NAVY Game watch party to continue to build camaraderie in our Veteran Community.",
-      "url": "https://discover.va.gov/events/rcs-d3-410-chicago-vet-center-army-navy-game/"
-    },
-    {
-      "id": "va-4504",
-      "title": "Strength Over Suicide 2026",
-      "date": "2026-12-12",
-      "time": "9:00 AM – 3:00 PM ET",
-      "venue": "Detroit Muscle Gym in Plymouth",
-      "street": "736 Junction Street",
-      "city": "Plymouth",
-      "state": "MI",
-      "zip": "48170",
-      "lat": 42.38065,
-      "lng": -83.46956,
-      "summary": "Join us for Strength Over Suicide 2026 on Saturday, December 12, 2026, at Detroit Muscle Gym in Plymouth, Michigan. Strength Over Suicide is more than a strength competition. It’s a community event dedicated to promoting mental health awareness, suicide prevention, and…",
-      "url": "https://discover.va.gov/events/strength-over-suicide-2026/"
-    },
-    {
-      "id": "va-4465",
-      "title": "Veteran Stand Down",
-      "date": "2026-12-12",
-      "time": "9:00 AM – 2:00 PM PT",
-      "venue": "American Legion Mathew B. Juan Post 35",
-      "street": "2240 West Chandler Boulevard",
-      "city": "Chandler",
-      "state": "AZ",
-      "zip": "85224",
-      "lat": 33.30691,
-      "lng": -111.88027,
-      "summary": "Phoenix VA will participate in a Veteran Stand Down hosted by American Legion Post 35, to provide services for Veterans.",
-      "url": "https://discover.va.gov/events/veteran-stand-down-3/"
-    },
-    {
       "id": "va-gov-93399-2026-12-13",
       "title": "Alvin C. York 139th Birthday Tribute",
       "date": "2026-12-13",
@@ -1152,21 +1107,6 @@
       "lng": -71.04,
       "summary": "Toy Drive; VA Brockton Toy Drive; Operation Military Smiles",
       "url": "https://www.va.gov/boston-health-care/events/93535"
-    },
-    {
-      "id": "va-gov-87640-2026-12-13",
-      "title": "Weekly Chapel Service",
-      "date": "2026-12-13",
-      "time": "10:15 AM – 11:15 AM CT",
-      "venue": "G.V. (Sonny) Montgomery Department of Veterans Affairs Medical Center, Chapel",
-      "street": "1500 East Woodrow Wilson Avenue",
-      "city": "Jackson",
-      "state": "MS",
-      "zip": "39216",
-      "lat": 32.34,
-      "lng": -90.16,
-      "summary": "Join us every Sunday at 10:15 AM in the Chapel for an uplifting service offering hope, encouragement, and inspiration to begin your week with peace.",
-      "url": "https://www.va.gov/jackson-health-care/events/87640"
     },
     {
       "id": "va-gov-75680-2026-12-14",
@@ -5879,6 +5819,99 @@
       "url": "https://www.va.gov/san-diego-health-care/events/75783"
     },
     {
+      "id": "va-gov-92679-2027-02-11",
+      "title": "2nd Annual Mellon Heritage Veterans Outreach and Wellness Campus Health Fair",
+      "date": "2027-02-11",
+      "time": "10:00 AM – 2:00 PM ET",
+      "venue": "Mellon Heritage Veterans Outreach and Wellness Campus, The Ridge Center",
+      "street": "2142 Freeport Road",
+      "city": "North East",
+      "state": "PA",
+      "summary": "Join us at the health fair!",
+      "url": "https://www.va.gov/erie-health-care/events/92679"
+    },
+    {
+      "id": "va-gov-86303-2027-02-11",
+      "title": "Breastfeeding Support “Baby Café” (Floyd Lindstrom)",
+      "date": "2027-02-11",
+      "time": "11:00 AM – 12:00 PM MT",
+      "venue": "PFC Floyd K. Lindstrom Department of Veterans Affairs Clinic",
+      "street": "3141 Centennial Boulevard",
+      "city": "Colorado Springs",
+      "state": "CO",
+      "zip": "80907",
+      "lat": 38.88,
+      "lng": -104.82,
+      "url": "https://www.va.gov/eastern-colorado-health-care/events/86303"
+    },
+    {
+      "id": "va-gov-93392-2027-02-11",
+      "title": "Go Red for Women: Heart Health Awareness Event",
+      "date": "2027-02-11",
+      "time": "10:00 AM – 3:00 PM CT",
+      "venue": "Lt. Col. Luke Weathers, Jr. VA Medical Center, Theatre",
+      "street": "116 North Pauline Street",
+      "city": "Memphis",
+      "state": "TN",
+      "zip": "38104",
+      "lat": 35.13,
+      "lng": -90,
+      "url": "https://www.va.gov/memphis-health-care/events/93392"
+    },
+    {
+      "id": "va-gov-85973-2027-02-11",
+      "title": "My Wellness Project – Cheyenne",
+      "date": "2027-02-11",
+      "time": "9:15 AM – 10:15 AM MT",
+      "venue": "Laramie County Library",
+      "street": "2200 Pioneer Ave",
+      "city": "Cheyenne",
+      "state": "WY",
+      "summary": "Peer-led in-person meeting for Veterans who want to improve their health and daily habits",
+      "url": "https://www.va.gov/cheyenne-health-care/events/85973"
+    },
+    {
+      "id": "va-gov-48521-2027-02-11",
+      "title": "Tai Chi",
+      "date": "2027-02-11",
+      "time": "3:00 PM – 4:00 PM CT",
+      "venue": "Tuscaloosa VA Medical Center, BLDG 63 RM 6 (Resource Center)",
+      "street": "3701 Loop Road East",
+      "city": "Tuscaloosa",
+      "state": "AL",
+      "zip": "35404",
+      "lat": 33.22,
+      "lng": -87.48,
+      "summary": "TVAMC Tai Chi Veteran exercise",
+      "url": "https://www.va.gov/tuscaloosa-health-care/events/48521"
+    },
+    {
+      "id": "va-gov-52601-2027-02-11",
+      "title": "Thursday Yoga Class Schedule",
+      "date": "2027-02-11",
+      "time": "1:00 PM – 2:00 PM CT",
+      "venue": "Tuscaloosa VA Medical Center, TVAMC Sports Atrium, Building 137",
+      "street": "3701 Loop Road East",
+      "city": "Tuscaloosa",
+      "state": "AL",
+      "zip": "35404",
+      "lat": 33.22,
+      "lng": -87.48,
+      "summary": "Veteran yoga class",
+      "url": "https://www.va.gov/tuscaloosa-health-care/events/52601"
+    },
+    {
+      "id": "va-gov-84730-2027-02-11",
+      "title": "VA Finger Lakes and Gallery 32 Veteran Art Exhibit",
+      "date": "2027-02-11",
+      "time": "12:00 PM – 6:00 PM ET",
+      "venue": "Gallery 32",
+      "street": "32 Main Street",
+      "city": "Canandaigua",
+      "state": "NY",
+      "url": "https://www.va.gov/finger-lakes-health-care/events/84730"
+    },
+    {
       "id": "va-4379",
       "title": "2027 Valentines for Veterans",
       "date": "2027-02-12",
@@ -6072,7 +6105,7 @@
       "url": "https://discover.va.gov/events/va-providence-summer-vetconnect/"
     }
   ],
-  "vaEventsUpdatedAt": "2026-12-12T20:37:49.876Z",
+  "vaEventsUpdatedAt": "2026-12-13T19:52:13.702Z",
   "vaEventsSource": "https://discover.va.gov/events/wp-json/wp/v2/events",
   "vaEventsSources": [
     "https://discover.va.gov/events/wp-json/wp/v2/events",
