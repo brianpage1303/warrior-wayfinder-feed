@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-16T01:02:10.757Z",
+  "generatedAt": "2026-12-16T15:55:02.081Z",
   "events": [
     {
       "id": "clemson-cal-26930-2026-12-16",
@@ -1064,94 +1064,6 @@
     }
   ],
   "vaEvents": [
-    {
-      "id": "va-4457",
-      "title": "CAVHS Women Veterans Public Forum",
-      "date": "2026-12-15",
-      "time": "6:00 PM – 7:00 PM CT",
-      "venue": "McClellan Veterans Hospital, 4300 W. 7th St., 7th Floor, Rm 7E-101,Little Rock, AR",
-      "street": "4300 West 7th Street",
-      "city": "Little Rock",
-      "state": "AR",
-      "zip": "72205",
-      "lat": 34.74645,
-      "lng": -92.32061,
-      "summary": "Join the following women Veterans in a small group setting to discuss concerns, questions, and share your opinion on how your journey through VA Healthcare has been. The Women Veterans Health Program will be present with a select group of support services. This is a welcoming…",
-      "url": "https://discover.va.gov/events/cavhs-women-veterans-public-forum-3/"
-    },
-    {
-      "id": "va-4468",
-      "title": "Native American Veterans Outreach (Flagstaff Area)",
-      "date": "2026-12-15",
-      "time": "10:00 AM – 1:00 PM MT",
-      "venue": "Arizona State Veteran Home",
-      "street": "2100 North Gemini Drive",
-      "city": "Flagstaff",
-      "state": "AZ",
-      "zip": "86001",
-      "lat": 35.21279,
-      "lng": -111.62865,
-      "summary": "Join us from 10 a.m. to 1 p.m. on Tuesday, December 15, at the Arizona State Veteran Home, located at 2100 N. Gemini Rd, Flagstaff, AZ. This FREE event allows Veterans and their families to receive and stay connected to complimentary support services. Open to all Veterans in…",
-      "url": "https://discover.va.gov/events/native-american-veterans-outreach-flagstaff-area/"
-    },
-    {
-      "id": "va-4503",
-      "title": "ODVA/VHA Wagoner",
-      "date": "2026-12-15",
-      "time": "2:00 PM – 6:00 PM CT",
-      "street": "102 North Jefferson Avenue",
-      "city": "Wagoner",
-      "state": "OK",
-      "zip": "74467",
-      "lat": 35.9603,
-      "lng": -95.37064,
-      "summary": "PACT Act/ODVA Outreach event",
-      "url": "https://discover.va.gov/events/odva-vha-wagoner/"
-    },
-    {
-      "id": "va-4501",
-      "title": "VA Enrollment & Eligibility Event",
-      "date": "2026-12-15",
-      "time": "9:00 AM – 3:00 PM MT",
-      "venue": "Lobby of George E. Wahlen, VA Medical Center",
-      "street": "500 South Foothill Drive",
-      "city": "Salt Lake City",
-      "state": "UT",
-      "zip": "84148",
-      "lat": 40.75607,
-      "lng": -111.83591,
-      "url": "https://discover.va.gov/events/va-enrollment-eligibility-event/"
-    },
-    {
-      "id": "va-4498",
-      "title": "Veteran Town Hall on New South Burlington Outpatient Clinic",
-      "date": "2026-12-15",
-      "time": "2:00 PM – 3:00 PM ET",
-      "venue": "South Burlington Public Library Auditorium",
-      "street": "180 Market Street",
-      "city": "South Burlington",
-      "state": "VT",
-      "zip": "05403",
-      "lat": 44.46581,
-      "lng": -73.17718,
-      "summary": "The White River Junction Department of Veterans Affairs (VA) Healthcare System will host an in-person Veteran Town Hall on Tuesday, December 15, 2026, at 2:00 p.m. to discuss the upcoming outpatient clinic planned for South Burlington, Vermont. The event will take place in the…",
-      "url": "https://discover.va.gov/events/veteran-town-hall-on-new-south-burlington-outpatient-clinic/"
-    },
-    {
-      "id": "va-4432",
-      "title": "Women Veteran’s Health Event on the Bluff in South Haven",
-      "date": "2026-12-15",
-      "time": "12:30 PM – 3:00 PM ET",
-      "venue": "American Legion Post 49",
-      "street": "129 Michigan Avenue",
-      "city": "South Haven",
-      "state": "MI",
-      "zip": "49090",
-      "lat": 42.40172,
-      "lng": -86.28031,
-      "summary": "American Legion in South Heaven is hosting a lunch for Women Veterans. VA will be present to lead a focus group on women Veterans’ healthcare. Onsite Healthcare enrollment and disability claim assistance will also be available.",
-      "url": "https://discover.va.gov/events/women-veterans-health-event-on-the-bluff-in-south-haven/"
-    },
     {
       "id": "va-4469",
       "title": "Ben Lomond Highland Senior Center",
@@ -3745,6 +3657,20 @@
       "url": "https://www.va.gov/kansas-city-health-care/events/46638"
     },
     {
+      "id": "va-gov-93703-2027-01-13",
+      "title": "Monthly Resource Fair",
+      "date": "2027-01-13",
+      "time": "10:00 AM – 2:00 PM CT",
+      "venue": "Clement J. Zablocki Veterans' Administration Medical Center, South Entrance",
+      "street": "5000 West National Avenue",
+      "city": "Milwaukee",
+      "state": "WI",
+      "zip": "53295",
+      "lat": 43.02,
+      "lng": -87.98,
+      "url": "https://www.va.gov/milwaukee-health-care/events/93703"
+    },
+    {
       "id": "va-gov-93482-2027-01-13",
       "title": "New Year, WHOLE You - Colorado Springs",
       "date": "2027-01-13",
@@ -5415,6 +5341,20 @@
       "url": "https://www.va.gov/houston-health-care/events/93659"
     },
     {
+      "id": "va-gov-93703-2027-02-10",
+      "title": "Monthly Resource Fair",
+      "date": "2027-02-10",
+      "time": "10:00 AM – 2:00 PM CT",
+      "venue": "Clement J. Zablocki Veterans' Administration Medical Center, South Entrance",
+      "street": "5000 West National Avenue",
+      "city": "Milwaukee",
+      "state": "WI",
+      "zip": "53295",
+      "lat": 43.02,
+      "lng": -87.98,
+      "url": "https://www.va.gov/milwaukee-health-care/events/93703"
+    },
+    {
       "id": "va-gov-48451-2027-02-10",
       "title": "Relax and Paint",
       "date": "2027-02-10",
@@ -5681,6 +5621,17 @@
       "url": "https://www.va.gov/finger-lakes-health-care/events/84730"
     },
     {
+      "id": "va-gov-84730-2027-02-14",
+      "title": "VA Finger Lakes and Gallery 32 Veteran Art Exhibit",
+      "date": "2027-02-14",
+      "time": "12:00 PM – 4:00 PM ET",
+      "venue": "Gallery 32",
+      "street": "32 Main Street",
+      "city": "Canandaigua",
+      "state": "NY",
+      "url": "https://www.va.gov/finger-lakes-health-care/events/84730"
+    },
+    {
       "id": "va-4458",
       "title": "Alva, OK Community Engagement Event",
       "date": "2027-02-17",
@@ -5845,7 +5796,7 @@
       "url": "https://discover.va.gov/events/va-providence-summer-vetconnect/"
     }
   ],
-  "vaEventsUpdatedAt": "2026-12-16T01:02:10.757Z",
+  "vaEventsUpdatedAt": "2026-12-16T15:55:02.081Z",
   "vaEventsSource": "https://discover.va.gov/events/wp-json/wp/v2/events",
   "vaEventsSources": [
     "https://discover.va.gov/events/wp-json/wp/v2/events",
