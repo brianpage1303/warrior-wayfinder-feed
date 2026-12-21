@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-20T10:44:27.245Z",
+  "generatedAt": "2026-12-21T12:52:16.581Z",
   "events": [
     {
       "id": "vhv-cal-10000300-2026-12-24",
@@ -1035,21 +1035,6 @@
     }
   ],
   "vaEvents": [
-    {
-      "id": "va-gov-87640-2026-12-20",
-      "title": "Weekly Chapel Service",
-      "date": "2026-12-20",
-      "time": "10:15 AM – 11:15 AM CT",
-      "venue": "G.V. (Sonny) Montgomery Department of Veterans Affairs Medical Center, Chapel",
-      "street": "1500 East Woodrow Wilson Avenue",
-      "city": "Jackson",
-      "state": "MS",
-      "zip": "39216",
-      "lat": 32.34,
-      "lng": -90.16,
-      "summary": "Join us every Sunday at 10:15 AM in the Chapel for an uplifting service offering hope, encouragement, and inspiration to begin your week with peace.",
-      "url": "https://www.va.gov/jackson-health-care/events/87640"
-    },
     {
       "id": "va-gov-75680-2026-12-21",
       "title": "Bunker Social",
@@ -5288,6 +5273,74 @@
       "url": "https://discover.va.gov/events/veteran-job-club-2/"
     },
     {
+      "id": "va-gov-93771-2027-02-19",
+      "title": "Café (Community Activities Fun Education)",
+      "date": "2027-02-19",
+      "time": "1:00 PM CT",
+      "venue": "Minneapolis VA Medical Center, 4T-112",
+      "street": "One Veterans Drive",
+      "city": "Minneapolis",
+      "state": "MN",
+      "zip": "55417",
+      "lat": 44.91,
+      "lng": -93.24,
+      "url": "https://www.va.gov/minneapolis-health-care/events/93771"
+    },
+    {
+      "id": "va-gov-85364-2027-02-19",
+      "title": "Free Legal Clinic for Veterans & Family Members",
+      "date": "2027-02-19",
+      "time": "1:00 PM – 3:30 PM CT",
+      "venue": "Michael E. DeBakey Department of Veterans Affairs Medical Center, Building 108A – Steps from the main medical center entrance",
+      "street": "2002 Holcombe Boulevard",
+      "city": "Houston",
+      "state": "TX",
+      "zip": "77030",
+      "lat": 29.71,
+      "lng": -95.4,
+      "url": "https://www.va.gov/houston-health-care/events/85364"
+    },
+    {
+      "id": "va-gov-60751-2027-02-19",
+      "title": "Grief Group years 55 and over",
+      "date": "2027-02-19",
+      "time": "9:30 AM – 10:30 AM PT",
+      "venue": "North Las Vegas VA Medical Center, Mental Health Building",
+      "street": "6900 North Pecos Road",
+      "city": "North Las Vegas",
+      "state": "NV",
+      "zip": "89086",
+      "lat": 36.28,
+      "lng": -115.11,
+      "summary": "Grief Group for grieving Veterans ages 55 and over, Mental Health, VA Southern Nevada Healthcare System",
+      "url": "https://www.va.gov/southern-nevada-health-care/events/60751"
+    },
+    {
+      "id": "va-gov-89430-2027-02-19",
+      "title": "Veteran Connection Cafe Rochester",
+      "date": "2027-02-19",
+      "time": "8:30 AM – 10:30 AM ET",
+      "venue": "Rochester Calkins VA Clinic, Susan B. Anthony Conference Room",
+      "street": "260 Calkins Road",
+      "city": "Rochester",
+      "state": "NY",
+      "zip": "14623",
+      "lat": 43.09,
+      "lng": -77.64,
+      "url": "https://www.va.gov/finger-lakes-health-care/events/89430"
+    },
+    {
+      "id": "va-gov-56659-2027-02-19",
+      "title": "Veterans Coffee Break with Southside Strong",
+      "date": "2027-02-19",
+      "time": "9:00 AM – 11:00 AM CT",
+      "venue": "Blue Door Neighborhood Center (Pullman Location)",
+      "street": "756 E 111 St.",
+      "city": "Chicago",
+      "state": "IL",
+      "url": "https://www.va.gov/chicago-health-care/events/56659"
+    },
+    {
       "id": "va-4463",
       "title": "Pitkin County Veteran Healthcare & Benefits Expo",
       "date": "2027-02-24",
@@ -5436,7 +5489,7 @@
       "url": "https://discover.va.gov/events/va-providence-summer-vetconnect/"
     }
   ],
-  "vaEventsUpdatedAt": "2026-12-20T10:44:27.245Z",
+  "vaEventsUpdatedAt": "2026-12-21T12:52:16.581Z",
   "vaEventsSource": "https://discover.va.gov/events/wp-json/wp/v2/events",
   "vaEventsSources": [
     "https://discover.va.gov/events/wp-json/wp/v2/events",
