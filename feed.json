@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-21T12:52:16.581Z",
+  "generatedAt": "2026-12-22T12:35:18.644Z",
   "events": [
     {
       "id": "vhv-cal-10000300-2026-12-24",
@@ -1035,78 +1035,6 @@
     }
   ],
   "vaEvents": [
-    {
-      "id": "va-gov-75680-2026-12-21",
-      "title": "Bunker Social",
-      "date": "2026-12-21",
-      "time": "11:00 AM – 2:00 PM PT",
-      "venue": "West Los Angeles VA Medical Center, Bldg. 306, Peer Center Patio",
-      "street": "11301 Wilshire Boulevard",
-      "city": "Los Angeles",
-      "state": "CA",
-      "zip": "90073",
-      "lat": 34.06,
-      "lng": -118.46,
-      "url": "https://www.va.gov/greater-los-angeles-health-care/events/75680"
-    },
-    {
-      "id": "va-gov-88497-2026-12-21",
-      "title": "In-Person Veteran Yoga Class",
-      "date": "2026-12-21",
-      "time": "10:00 AM – 11:30 AM CT",
-      "venue": "Fayetteville VA Medical Center, Mental Health Building 44, Room 245",
-      "street": "1100 North College Avenue",
-      "city": "Fayetteville",
-      "state": "AR",
-      "zip": "72703",
-      "lat": 36.12,
-      "lng": -94.04,
-      "summary": "In-person Yoga - no experience needed",
-      "url": "https://www.va.gov/fayetteville-arkansas-health-care/events/88497"
-    },
-    {
-      "id": "va-4492",
-      "title": "Three Square Food Pick-Up Event",
-      "date": "2026-12-21",
-      "time": "9:00 AM – 1:00 PM PT",
-      "venue": "North Las Vegas VA Medical Center",
-      "street": "6900 North Pecos Road",
-      "city": "North Las Vegas",
-      "state": "NV",
-      "zip": "89086",
-      "lat": 36.28533,
-      "lng": -115.09445,
-      "summary": "VA Southern Nevada Nutrition Service partners with Three Square Food Bank to hosts emergency food pick-up events at the North Las Vegas VA Medical Center. The event is open to the public but participation has increased from 5% – 41% over six distribution events since September…",
-      "url": "https://discover.va.gov/events/three-square-food-pick-up-event/"
-    },
-    {
-      "id": "va-gov-93561-2026-12-21",
-      "title": "Whole Health Yoga for Wellbeing",
-      "date": "2026-12-21",
-      "time": "1:00 PM – 2:00 PM ET",
-      "venue": "Battle Creek VA Medical Center, Building 14, Room 019",
-      "street": "5500 Armstrong Road",
-      "city": "Battle Creek",
-      "state": "MI",
-      "zip": "49037",
-      "lat": 42.33,
-      "lng": -85.25,
-      "url": "https://www.va.gov/battle-creek-health-care/events/93561"
-    },
-    {
-      "id": "va-gov-85230-2026-12-21",
-      "title": "Women Veterans' Social at the Peer Center",
-      "date": "2026-12-21",
-      "time": "5:00 PM – 6:30 PM PT",
-      "venue": "West Los Angeles VA Medical Center, Peer Center, Building 306",
-      "street": "11301 Wilshire Boulevard",
-      "city": "Los Angeles",
-      "state": "CA",
-      "zip": "90073",
-      "lat": 34.06,
-      "lng": -118.46,
-      "url": "https://www.va.gov/greater-los-angeles-health-care/events/85230"
-    },
     {
       "id": "va-gov-93183-2026-12-22",
       "title": "A Safe Space for Veterans Under 40",
@@ -2249,6 +2177,17 @@
       "url": "https://www.va.gov/wilmington-health-care/events/93542"
     },
     {
+      "id": "va-gov-93807-2027-01-06",
+      "title": "Adaptive Sports Connection - Veterans Winter Sports",
+      "date": "2027-01-06",
+      "time": "10:00 AM – 12:00 PM ET",
+      "venue": "Snow Trails",
+      "street": "3100 Possum Run Road",
+      "city": "Mansfield",
+      "state": "OH",
+      "url": "https://www.va.gov/central-ohio-health-care/events/93807"
+    },
+    {
       "id": "va-4521",
       "title": "Bosque Farms Community Center Veteran Outreach",
       "date": "2027-01-06",
@@ -2640,6 +2579,20 @@
       "url": "https://www.va.gov/alexandria-health-care/events/93526"
     },
     {
+      "id": "va-gov-93798-2027-01-12",
+      "title": "Healthy Teaching Kitchen: Back to the Basics",
+      "date": "2027-01-12",
+      "time": "10:30 AM – 11:30 AM ET",
+      "venue": "Providence VA Medical Center, Main Building, 4th Floor, Nutrition",
+      "street": "830 Chalkstone Avenue",
+      "city": "Providence",
+      "state": "RI",
+      "zip": "02908",
+      "lat": 41.84,
+      "lng": -71.44,
+      "url": "https://www.va.gov/providence-health-care/events/93798"
+    },
+    {
       "id": "va-gov-93340-2027-01-12",
       "title": "Intro to Whole Health at Norwood Wellness Center",
       "date": "2027-01-12",
@@ -2723,6 +2676,17 @@
       "lat": 38.93,
       "lng": -77.01,
       "url": "https://www.va.gov/washington-dc-health-care/events/74301"
+    },
+    {
+      "id": "va-gov-93807-2027-01-13",
+      "title": "Adaptive Sports Connection - Veterans Winter Sports",
+      "date": "2027-01-13",
+      "time": "10:00 AM – 12:00 PM ET",
+      "venue": "Snow Trails",
+      "street": "3100 Possum Run Road",
+      "city": "Mansfield",
+      "state": "OH",
+      "url": "https://www.va.gov/central-ohio-health-care/events/93807"
     },
     {
       "id": "va-gov-46638-2027-01-13",
@@ -3041,6 +3005,20 @@
       "url": "https://www.va.gov/southern-nevada-health-care/events/60751"
     },
     {
+      "id": "va-gov-93796-2027-01-15",
+      "title": "Healthy Teaching Kitchen: Advanced Back to the Basics",
+      "date": "2027-01-15",
+      "time": "1:00 PM – 2:00 PM ET",
+      "venue": "Providence VA Medical Center, Main Building, 4th Floor, Nutrition",
+      "street": "830 Chalkstone Avenue",
+      "city": "Providence",
+      "state": "RI",
+      "zip": "02908",
+      "lat": 41.84,
+      "lng": -71.44,
+      "url": "https://www.va.gov/providence-health-care/events/93796"
+    },
+    {
       "id": "va-gov-89430-2027-01-15",
       "title": "Veteran Connection Cafe Rochester",
       "date": "2027-01-15",
@@ -3181,6 +3159,20 @@
       "url": "https://www.va.gov/mountain-home-health-care/events/77152"
     },
     {
+      "id": "va-gov-93791-2027-01-19",
+      "title": "Healthy Teaching Kitchen: Back to the Basics",
+      "date": "2027-01-19",
+      "time": "10:30 AM – 11:30 AM ET",
+      "venue": "Providence VA Medical Center, Main Building, 4th Floor, Nutrition",
+      "street": "830 Chalkstone Avenue",
+      "city": "Providence",
+      "state": "RI",
+      "zip": "02908",
+      "lat": 41.84,
+      "lng": -71.44,
+      "url": "https://www.va.gov/providence-health-care/events/93791"
+    },
+    {
       "id": "va-gov-93340-2027-01-19",
       "title": "Intro to Whole Health at Norwood Wellness Center",
       "date": "2027-01-19",
@@ -3275,6 +3267,17 @@
       "lat": 39.34,
       "lng": -74.56,
       "url": "https://www.va.gov/wilmington-health-care/events/93540"
+    },
+    {
+      "id": "va-gov-93807-2027-01-20",
+      "title": "Adaptive Sports Connection - Veterans Winter Sports",
+      "date": "2027-01-20",
+      "time": "10:00 AM – 12:00 PM ET",
+      "venue": "Snow Trails",
+      "street": "3100 Possum Run Road",
+      "city": "Mansfield",
+      "state": "OH",
+      "url": "https://www.va.gov/central-ohio-health-care/events/93807"
     },
     {
       "id": "va-gov-93483-2027-01-20",
@@ -3595,6 +3598,20 @@
       "url": "https://www.va.gov/southern-nevada-health-care/events/60751"
     },
     {
+      "id": "va-gov-93797-2027-01-22",
+      "title": "Healthy Teaching Kitchen: Advanced Back to the Basics",
+      "date": "2027-01-22",
+      "time": "1:00 PM – 2:00 PM ET",
+      "venue": "Providence VA Medical Center, Main Building, 4th Floor, Nutrition",
+      "street": "830 Chalkstone Avenue",
+      "city": "Providence",
+      "state": "RI",
+      "zip": "02908",
+      "lat": 41.84,
+      "lng": -71.44,
+      "url": "https://www.va.gov/providence-health-care/events/93797"
+    },
+    {
       "id": "va-gov-93496-2027-01-22",
       "title": "Veteran Services Event (Yavapai-Apache Nation)",
       "date": "2027-01-22",
@@ -3746,6 +3763,20 @@
       "url": "https://www.va.gov/mountain-home-health-care/events/77152"
     },
     {
+      "id": "va-gov-93799-2027-01-26",
+      "title": "Healthy Teaching Kitchen: Back to the Basics",
+      "date": "2027-01-26",
+      "time": "10:30 AM – 11:30 AM ET",
+      "venue": "Providence VA Medical Center, Main Building, 4th Floor, Nutrition",
+      "street": "830 Chalkstone Avenue",
+      "city": "Providence",
+      "state": "RI",
+      "zip": "02908",
+      "lat": 41.84,
+      "lng": -71.44,
+      "url": "https://www.va.gov/providence-health-care/events/93799"
+    },
+    {
       "id": "va-gov-93340-2027-01-26",
       "title": "Intro to Whole Health at Norwood Wellness Center",
       "date": "2027-01-26",
@@ -3801,6 +3832,17 @@
       "lat": 33.22,
       "lng": -87.48,
       "url": "https://www.va.gov/tuscaloosa-health-care/events/52583"
+    },
+    {
+      "id": "va-gov-93807-2027-01-27",
+      "title": "Adaptive Sports Connection - Veterans Winter Sports",
+      "date": "2027-01-27",
+      "time": "10:00 AM – 12:00 PM ET",
+      "venue": "Snow Trails",
+      "street": "3100 Possum Run Road",
+      "city": "Mansfield",
+      "state": "OH",
+      "url": "https://www.va.gov/central-ohio-health-care/events/93807"
     },
     {
       "id": "va-gov-48451-2027-01-27",
@@ -4031,6 +4073,20 @@
       "url": "https://www.va.gov/southern-nevada-health-care/events/60751"
     },
     {
+      "id": "va-gov-93795-2027-01-29",
+      "title": "Healthy Teaching Kitchen: Advanced Back to the Basics",
+      "date": "2027-01-29",
+      "time": "1:00 PM – 2:00 PM ET",
+      "venue": "Providence VA Medical Center, Main Building, 4th Floor, Nutrition",
+      "street": "830 Chalkstone Avenue",
+      "city": "Providence",
+      "state": "RI",
+      "zip": "02908",
+      "lat": 41.84,
+      "lng": -71.44,
+      "url": "https://www.va.gov/providence-health-care/events/93795"
+    },
+    {
       "id": "va-gov-56659-2027-01-29",
       "title": "Veterans Coffee Break with Southside Strong",
       "date": "2027-01-29",
@@ -4127,6 +4183,20 @@
       "url": "https://www.va.gov/mountain-home-health-care/events/77152"
     },
     {
+      "id": "va-gov-93794-2027-02-02",
+      "title": "Healthy Teaching Kitchen: Back to the Basics",
+      "date": "2027-02-02",
+      "time": "10:30 AM – 11:30 AM ET",
+      "venue": "Providence VA Medical Center, Main Building, 4th Floor, Nutrition",
+      "street": "830 Chalkstone Avenue",
+      "city": "Providence",
+      "state": "RI",
+      "zip": "02908",
+      "lat": 41.84,
+      "lng": -71.44,
+      "url": "https://www.va.gov/providence-health-care/events/93794"
+    },
+    {
       "id": "va-gov-85363-2027-02-02",
       "title": "Legal Assistance for Veterans and Dependents",
       "date": "2027-02-02",
@@ -4192,6 +4262,17 @@
       "lat": 39.02,
       "lng": -74.89,
       "url": "https://www.va.gov/wilmington-health-care/events/93543"
+    },
+    {
+      "id": "va-gov-93807-2027-02-03",
+      "title": "Adaptive Sports Connection - Veterans Winter Sports",
+      "date": "2027-02-03",
+      "time": "10:00 AM – 12:00 PM ET",
+      "venue": "Snow Trails",
+      "street": "3100 Possum Run Road",
+      "city": "Mansfield",
+      "state": "OH",
+      "url": "https://www.va.gov/central-ohio-health-care/events/93807"
     },
     {
       "id": "va-gov-80774-2027-02-03",
@@ -4422,6 +4503,20 @@
       "url": "https://www.va.gov/southern-nevada-health-care/events/60751"
     },
     {
+      "id": "va-gov-93792-2027-02-05",
+      "title": "Healthy Teaching Kitchen: Advanced Back to the Basics",
+      "date": "2027-02-05",
+      "time": "1:00 PM – 2:00 PM ET",
+      "venue": "Providence VA Medical Center, Main Building, 4th Floor, Nutrition",
+      "street": "830 Chalkstone Avenue",
+      "city": "Providence",
+      "state": "RI",
+      "zip": "02908",
+      "lat": 41.84,
+      "lng": -71.44,
+      "url": "https://www.va.gov/providence-health-care/events/93792"
+    },
+    {
       "id": "va-gov-84730-2027-02-05",
       "title": "VA Finger Lakes and Gallery 32 Veteran Art Exhibit",
       "date": "2027-02-05",
@@ -4472,14 +4567,11 @@
       "id": "va-gov-93769-2027-02-06",
       "title": "Suicide Prevention Town Hall",
       "date": "2027-02-06",
-      "time": "9:00 AM – 1:00 PM ET",
-      "venue": "Charles George Department of Veterans Affairs Medical Center, AB Tech-Ferguson Auditorium",
-      "street": "1100 Tunnel Road",
+      "time": "8:30 AM – 12:30 PM ET",
+      "venue": "AB Tech-Ferguson Auditorium",
+      "street": "19 Tech Drive",
       "city": "Asheville",
       "state": "NC",
-      "zip": "28805",
-      "lat": 35.61,
-      "lng": -82.48,
       "url": "https://www.va.gov/asheville-health-care/events/93769"
     },
     {
@@ -4572,6 +4664,20 @@
       "url": "https://www.va.gov/houston-health-care/events/89339"
     },
     {
+      "id": "va-gov-93793-2027-02-09",
+      "title": "Healthy Teaching Kitchen: Back to the Basics",
+      "date": "2027-02-09",
+      "time": "10:30 AM – 11:30 AM ET",
+      "venue": "Providence VA Medical Center, Main Building, 4th Floor, Nutrition",
+      "street": "830 Chalkstone Avenue",
+      "city": "Providence",
+      "state": "RI",
+      "zip": "02908",
+      "lat": 41.84,
+      "lng": -71.44,
+      "url": "https://www.va.gov/providence-health-care/events/93793"
+    },
+    {
       "id": "va-gov-85363-2027-02-09",
       "title": "Legal Assistance for Veterans and Dependents",
       "date": "2027-02-09",
@@ -4623,6 +4729,17 @@
       "lat": 38.93,
       "lng": -77.01,
       "url": "https://www.va.gov/washington-dc-health-care/events/74301"
+    },
+    {
+      "id": "va-gov-93807-2027-02-10",
+      "title": "Adaptive Sports Connection - Veterans Winter Sports",
+      "date": "2027-02-10",
+      "time": "10:00 AM – 12:00 PM ET",
+      "venue": "Snow Trails",
+      "street": "3100 Possum Run Road",
+      "city": "Mansfield",
+      "state": "OH",
+      "url": "https://www.va.gov/central-ohio-health-care/events/93807"
     },
     {
       "id": "va-gov-46638-2027-02-10",
@@ -4857,6 +4974,20 @@
       "url": "https://www.va.gov/southern-nevada-health-care/events/60751"
     },
     {
+      "id": "va-gov-93789-2027-02-12",
+      "title": "Healthy Teaching Kitchen: Advanced Back to the Basics",
+      "date": "2027-02-12",
+      "time": "1:00 PM – 2:00 PM ET",
+      "venue": "Providence VA Medical Center, Main Building, 4th Floor, Nutrition",
+      "street": "830 Chalkstone Avenue",
+      "city": "Providence",
+      "state": "RI",
+      "zip": "02908",
+      "lat": 41.84,
+      "lng": -71.44,
+      "url": "https://www.va.gov/providence-health-care/events/93789"
+    },
+    {
       "id": "va-4511",
       "title": "Moab Veteran Healthcare Expo",
       "date": "2027-02-12",
@@ -5040,6 +5171,20 @@
       "url": "https://www.va.gov/mountain-home-health-care/events/77152"
     },
     {
+      "id": "va-gov-93790-2027-02-16",
+      "title": "Healthy Teaching Kitchen: Back to the Basics",
+      "date": "2027-02-16",
+      "time": "10:30 AM – 11:30 AM ET",
+      "venue": "Providence VA Medical Center, Main Building, 4th Floor, Nutrition",
+      "street": "830 Chalkstone Avenue",
+      "city": "Providence",
+      "state": "RI",
+      "zip": "02908",
+      "lat": 41.84,
+      "lng": -71.44,
+      "url": "https://www.va.gov/providence-health-care/events/93790"
+    },
+    {
       "id": "va-gov-85363-2027-02-16",
       "title": "Legal Assistance for Veterans and Dependents",
       "date": "2027-02-16",
@@ -5102,6 +5247,17 @@
       "lat": 39.34,
       "lng": -74.56,
       "url": "https://www.va.gov/wilmington-health-care/events/93541"
+    },
+    {
+      "id": "va-gov-93807-2027-02-17",
+      "title": "Adaptive Sports Connection - Veterans Winter Sports",
+      "date": "2027-02-17",
+      "time": "10:00 AM – 12:00 PM ET",
+      "venue": "Snow Trails",
+      "street": "3100 Possum Run Road",
+      "city": "Mansfield",
+      "state": "OH",
+      "url": "https://www.va.gov/central-ohio-health-care/events/93807"
     },
     {
       "id": "va-4458",
@@ -5316,6 +5472,20 @@
       "url": "https://www.va.gov/southern-nevada-health-care/events/60751"
     },
     {
+      "id": "va-gov-93788-2027-02-19",
+      "title": "Healthy Teaching Kitchen: Advanced Back to the Basics",
+      "date": "2027-02-19",
+      "time": "1:00 PM – 2:00 PM ET",
+      "venue": "Providence VA Medical Center, Main Building, 4th Floor, Nutrition",
+      "street": "830 Chalkstone Avenue",
+      "city": "Providence",
+      "state": "RI",
+      "zip": "02908",
+      "lat": 41.84,
+      "lng": -71.44,
+      "url": "https://www.va.gov/providence-health-care/events/93788"
+    },
+    {
       "id": "va-gov-89430-2027-02-19",
       "title": "Veteran Connection Cafe Rochester",
       "date": "2027-02-19",
@@ -5339,6 +5509,17 @@
       "city": "Chicago",
       "state": "IL",
       "url": "https://www.va.gov/chicago-health-care/events/56659"
+    },
+    {
+      "id": "va-gov-93585-2027-02-20",
+      "title": "Veteran Resource Fair",
+      "date": "2027-02-20",
+      "time": "8:00 AM – 12:00 PM ET",
+      "venue": "Muncie Senior Center",
+      "street": "2517 W. 8th St.",
+      "city": "Muncie",
+      "state": "IN",
+      "url": "https://www.va.gov/northern-indiana-health-care/events/93585"
     },
     {
       "id": "va-4463",
@@ -5489,7 +5670,7 @@
       "url": "https://discover.va.gov/events/va-providence-summer-vetconnect/"
     }
   ],
-  "vaEventsUpdatedAt": "2026-12-21T12:52:16.581Z",
+  "vaEventsUpdatedAt": "2026-12-22T12:35:18.644Z",
   "vaEventsSource": "https://discover.va.gov/events/wp-json/wp/v2/events",
   "vaEventsSources": [
     "https://discover.va.gov/events/wp-json/wp/v2/events",
