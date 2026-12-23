@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-22T12:35:18.644Z",
+  "generatedAt": "2026-12-23T12:11:17.981Z",
   "events": [
     {
       "id": "vhv-cal-10000300-2026-12-24",
@@ -31,6 +31,20 @@
       "lat": 34.86,
       "lng": -82.3,
       "isRecurring": true
+    },
+    {
+      "id": "clemson-cal-27258-2027-01-05",
+      "title": "Military Onboarding Spring 2027",
+      "orgId": "clemson-university",
+      "orgName": "Clemson University",
+      "date": "2027-01-05",
+      "time": "10:00 AM – 12:00 PM",
+      "location": "Vickery Hall, Clemson University, Clemson, SC 29634",
+      "description": "A veteran and military-connected student orientation for new students OR returning students who want more information about M&VE programming and resources.",
+      "url": "https://events.clemson.edu/studentaffairs/event/27258-military-onboarding-spring-2027",
+      "region": "pickens",
+      "lat": 34.68,
+      "lng": -82.84
     },
     {
       "id": "nami-cal-10002427-2027-01-06",
@@ -1035,180 +1049,6 @@
     }
   ],
   "vaEvents": [
-    {
-      "id": "va-gov-93183-2026-12-22",
-      "title": "A Safe Space for Veterans Under 40",
-      "date": "2026-12-22",
-      "time": "1:00 PM – 2:00 PM ET",
-      "venue": "Chalmers P. Wylie Veterans Outpatient Clinic, Virtual sessions, link and details provided when you register",
-      "street": "420 North James Road",
-      "city": "Columbus",
-      "state": "OH",
-      "zip": "43219",
-      "lat": 40.01,
-      "lng": -82.92,
-      "url": "https://www.va.gov/central-ohio-health-care/events/93183"
-    },
-    {
-      "id": "va-gov-85708-2026-12-22",
-      "title": "Aging Successfully: A Multi-Week Group Experience",
-      "date": "2026-12-22",
-      "time": "1:00 PM – 2:00 PM PT",
-      "venue": "Major General William H. Gourley VA-DoD Outpatient Clinic, Second floor, group room 4",
-      "street": "201 9th Street",
-      "city": "Marina",
-      "state": "CA",
-      "zip": "93933",
-      "lat": 36.68,
-      "lng": -121.78,
-      "summary": "Join Our “Aging Successfully” Multi-Series Group",
-      "url": "https://www.va.gov/palo-alto-health-care/events/85708"
-    },
-    {
-      "id": "va-gov-93258-2026-12-22",
-      "title": "Bingo",
-      "date": "2026-12-22",
-      "time": "1:00 PM – 2:00 PM PT",
-      "venue": "West Los Angeles VA Medical Center, Wadsworth Theater",
-      "street": "11301 Wilshire Boulevard",
-      "city": "Los Angeles",
-      "state": "CA",
-      "zip": "90073",
-      "lat": 34.06,
-      "lng": -118.46,
-      "url": "https://www.va.gov/greater-los-angeles-health-care/events/93258"
-    },
-    {
-      "id": "va-gov-86397-2026-12-22",
-      "title": "CalFresh Enrollment Clinic",
-      "date": "2026-12-22",
-      "time": "7:00 AM – 3:30 PM PT",
-      "venue": "West Los Angeles VA Medical Center, Bldg. 500, Room 1613",
-      "street": "11301 Wilshire Boulevard",
-      "city": "Los Angeles",
-      "state": "CA",
-      "zip": "90073",
-      "lat": 34.06,
-      "lng": -118.46,
-      "url": "https://www.va.gov/greater-los-angeles-health-care/events/86397"
-    },
-    {
-      "id": "va-gov-72029-2026-12-22",
-      "title": "Creative Arts Class",
-      "date": "2026-12-22",
-      "time": "1:30 PM – 3:30 PM CT",
-      "venue": "Birmingham East VA Clinic, Room 1305 (Day Room)",
-      "street": "7901 Crestwood Boulevard",
-      "city": "Irondale",
-      "state": "AL",
-      "zip": "35210",
-      "lat": 33.54,
-      "lng": -86.67,
-      "summary": "Birmingham VA East Creative Arts Class",
-      "url": "https://www.va.gov/birmingham-health-care/events/72029"
-    },
-    {
-      "id": "va-gov-77152-2026-12-22",
-      "title": "Diabetes Self-Management Education and Support (DSMES)",
-      "date": "2026-12-22",
-      "time": "10:00 AM – 12:00 PM ET",
-      "venue": "James H. Quillen Department of Veterans Affairs Medical Center, Building 160, Second Floor, Room N234",
-      "street": "Corner of Lamont Street and Veterans Way",
-      "city": "Mountain Home",
-      "state": "TN",
-      "zip": "37684",
-      "lat": 36.45,
-      "lng": -81.82,
-      "summary": "This group class is offered most Tuesday mornings at Mountain Home. Ask your primary care provider for a referral to the diabetes team!",
-      "url": "https://www.va.gov/mountain-home-health-care/events/77152"
-    },
-    {
-      "id": "va-gov-86732-2026-12-22",
-      "title": "In-Person Caregiver Support Group",
-      "date": "2026-12-22",
-      "time": "2:30 PM – 3:30 PM CT",
-      "venue": "Sioux Falls Vet Center",
-      "street": "5020 S. Broadband Lane, Suite 100",
-      "city": "Sioux Falls",
-      "state": "SD",
-      "zip": "57108",
-      "lat": 43.48,
-      "lng": -96.7,
-      "summary": "The Caregiver Support Group is designed to facilitate and support Caregivers connecting with others who feel stressed, overwhelmed or alone in their role.",
-      "url": "https://www.va.gov/sioux-falls-health-care/events/86732"
-    },
-    {
-      "id": "va-gov-93340-2026-12-22",
-      "title": "Intro to Whole Health at Norwood Wellness Center",
-      "date": "2026-12-22",
-      "time": "10:00 AM – 12:00 PM ET",
-      "venue": "Norwood VA Clinic",
-      "street": "4600 Smith Road, Central Station, Suite A6",
-      "city": "Norwood",
-      "state": "OH",
-      "zip": "45212",
-      "lat": 39.16,
-      "lng": -84.45,
-      "url": "https://www.va.gov/cincinnati-health-care/events/93340"
-    },
-    {
-      "id": "va-gov-85363-2026-12-22",
-      "title": "Legal Assistance for Veterans and Dependents",
-      "date": "2026-12-22",
-      "time": "8:00 AM – 2:00 PM CT",
-      "venue": "Michael E. DeBakey Department of Veterans Affairs Medical Center, Building 108A, first floor",
-      "street": "2002 Holcombe Boulevard",
-      "city": "Houston",
-      "state": "TX",
-      "zip": "77030",
-      "lat": 29.71,
-      "lng": -95.4,
-      "url": "https://www.va.gov/houston-health-care/events/85363"
-    },
-    {
-      "id": "va-gov-85165-2026-12-22",
-      "title": "Red Cross Blood Drive",
-      "date": "2026-12-22",
-      "time": "9:00 AM – 3:00 PM CT",
-      "venue": "Robert J. Dole Department of Veterans Affairs Medical and Regional Office Center, Building 4, Room 111 (Auditorium)",
-      "street": "5500 East Kellogg Drive",
-      "city": "Wichita",
-      "state": "KS",
-      "zip": "67218",
-      "lat": 37.67,
-      "lng": -97.28,
-      "summary": "Roll Up Your Sleeve - The need is constant. The gratification is instant. Give blood.",
-      "url": "https://www.va.gov/wichita-health-care/events/85165"
-    },
-    {
-      "id": "va-gov-52583-2026-12-22",
-      "title": "Tuesday Yoga Class Schedule",
-      "date": "2026-12-22",
-      "time": "11:00 AM – 12:00 PM CT",
-      "venue": "Tuscaloosa VA Medical Center, TVAMC Sports Atrium, Building 137",
-      "street": "3701 Loop Road East",
-      "city": "Tuscaloosa",
-      "state": "AL",
-      "zip": "35404",
-      "lat": 33.22,
-      "lng": -87.48,
-      "url": "https://www.va.gov/tuscaloosa-health-care/events/52583"
-    },
-    {
-      "id": "va-gov-93449-2026-12-22",
-      "title": "VA Memphis Blood Drive – December 22, 2026",
-      "date": "2026-12-22",
-      "time": "12:30 PM – 3:30 PM CT",
-      "venue": "Lt. Col. Luke Weathers, Jr. VA Medical Center, Theatre",
-      "street": "116 North Pauline Street",
-      "city": "Memphis",
-      "state": "TN",
-      "zip": "38104",
-      "lat": 35.13,
-      "lng": -90,
-      "summary": "VA Memphis Blood Drive",
-      "url": "https://www.va.gov/memphis-health-care/events/93449"
-    },
     {
       "id": "va-gov-89835-2026-12-23",
       "title": "Emotional Resilience Group",
@@ -2415,6 +2255,21 @@
       "url": "https://www.va.gov/southern-nevada-health-care/events/60751"
     },
     {
+      "id": "va-gov-93834-2027-01-08",
+      "title": "Military to VA (M2VA) Transition Brief",
+      "date": "2027-01-08",
+      "time": "8:30 AM – 11:30 AM HT",
+      "venue": "Daniel Kahikina Akaka VA Clinic",
+      "street": "91-1051 Franklin D. Roosevelt Avenue",
+      "city": "Kapolei",
+      "state": "HI",
+      "zip": "96707",
+      "lat": 21.36,
+      "lng": -158.08,
+      "summary": "VA Health Care, VA Claim Process, M2VA Transition Brief",
+      "url": "https://www.va.gov/pacific-islands-health-care/events/93834"
+    },
+    {
       "id": "va-gov-93214-2027-01-08",
       "title": "Motherload and Mood Group - Momming is Hard Work!",
       "date": "2027-01-08",
@@ -2687,6 +2542,20 @@
       "city": "Mansfield",
       "state": "OH",
       "url": "https://www.va.gov/central-ohio-health-care/events/93807"
+    },
+    {
+      "id": "va-gov-93822-2027-01-13",
+      "title": "Healthy Water, Healthy Communities",
+      "date": "2027-01-13",
+      "time": "8:00 AM – 12:00 PM ET",
+      "venue": "Lieutenant Colonel Charles S. Kettles VA Medical Center, Welcome Center",
+      "street": "2215 Fuller Road",
+      "city": "Ann Arbor",
+      "state": "MI",
+      "zip": "48105",
+      "lat": 42.33,
+      "lng": -83.7,
+      "url": "https://www.va.gov/ann-arbor-health-care/events/93822"
     },
     {
       "id": "va-gov-46638-2027-01-13",
@@ -4988,6 +4857,21 @@
       "url": "https://www.va.gov/providence-health-care/events/93789"
     },
     {
+      "id": "va-gov-93834-2027-02-12",
+      "title": "Military to VA (M2VA) Transition Brief",
+      "date": "2027-02-12",
+      "time": "8:30 AM – 11:30 AM HT",
+      "venue": "Daniel Kahikina Akaka VA Clinic",
+      "street": "91-1051 Franklin D. Roosevelt Avenue",
+      "city": "Kapolei",
+      "state": "HI",
+      "zip": "96707",
+      "lat": 21.36,
+      "lng": -158.08,
+      "summary": "VA Health Care, VA Claim Process, M2VA Transition Brief",
+      "url": "https://www.va.gov/pacific-islands-health-care/events/93834"
+    },
+    {
       "id": "va-4511",
       "title": "Moab Veteran Healthcare Expo",
       "date": "2027-02-12",
@@ -5432,7 +5316,7 @@
       "id": "va-gov-93771-2027-02-19",
       "title": "Café (Community Activities Fun Education)",
       "date": "2027-02-19",
-      "time": "1:00 PM CT",
+      "time": "1:00 PM – 2:00 PM CT",
       "venue": "Minneapolis VA Medical Center, 4T-112",
       "street": "One Veterans Drive",
       "city": "Minneapolis",
@@ -5520,6 +5404,18 @@
       "city": "Muncie",
       "state": "IN",
       "url": "https://www.va.gov/northern-indiana-health-care/events/93585"
+    },
+    {
+      "id": "va-gov-93666-2027-02-21",
+      "title": "Erie Otters Game",
+      "date": "2027-02-21",
+      "time": "4:00 PM – 7:00 PM ET",
+      "venue": "Erie Insurance Arena",
+      "street": "809 French Street",
+      "city": "Erie",
+      "state": "PA",
+      "summary": "Join us at the Erie Otters game!",
+      "url": "https://www.va.gov/erie-health-care/events/93666"
     },
     {
       "id": "va-4463",
@@ -5670,7 +5566,7 @@
       "url": "https://discover.va.gov/events/va-providence-summer-vetconnect/"
     }
   ],
-  "vaEventsUpdatedAt": "2026-12-22T12:35:18.644Z",
+  "vaEventsUpdatedAt": "2026-12-23T12:11:17.981Z",
   "vaEventsSource": "https://discover.va.gov/events/wp-json/wp/v2/events",
   "vaEventsSources": [
     "https://discover.va.gov/events/wp-json/wp/v2/events",
