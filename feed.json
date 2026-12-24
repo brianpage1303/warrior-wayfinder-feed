@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-23T12:11:17.981Z",
+  "generatedAt": "2026-12-24T12:19:57.577Z",
   "events": [
     {
       "id": "vhv-cal-10000300-2026-12-24",
@@ -1049,72 +1049,6 @@
     }
   ],
   "vaEvents": [
-    {
-      "id": "va-gov-89835-2026-12-23",
-      "title": "Emotional Resilience Group",
-      "date": "2026-12-23",
-      "time": "1:00 PM – 2:00 PM ET",
-      "venue": "James H. Quillen Department of Veterans Affairs Medical Center, Building 160, Room N304",
-      "street": "Corner of Lamont Street and Veterans Way",
-      "city": "Mountain Home",
-      "state": "TN",
-      "zip": "37684",
-      "lat": 36.45,
-      "lng": -81.82,
-      "summary": "A four-week program designed to strengthen one's ability to recover and remain steady during emotionally challenging circumstances. Topics include Distress Tolerance, Thought Patterns, and Forgiveness & Compassion.",
-      "url": "https://www.va.gov/mountain-home-health-care/events/89835"
-    },
-    {
-      "id": "va-gov-88717-2026-12-23",
-      "title": "Honest Open Proud",
-      "date": "2026-12-23",
-      "time": "11:00 AM – 12:00 PM PT",
-      "venue": "Valor Crossing",
-      "street": "7500 St Patrick Way Apt# 225",
-      "city": "Dublin",
-      "state": "CA",
-      "summary": "Peer Support Specialist \"HOP\" group in partnership with suicide prevention",
-      "url": "https://www.va.gov/palo-alto-health-care/events/88717"
-    },
-    {
-      "id": "va-gov-80764-2026-12-23",
-      "title": "Mobile medical outreach for Veterans - Santa Cruz",
-      "date": "2026-12-23",
-      "time": "9:30 AM – 2:30 PM PT",
-      "venue": "Santa Cruz Veterans Memorial Building",
-      "street": "846 Front St",
-      "city": "Santa Cruz",
-      "state": "CA",
-      "url": "https://www.va.gov/palo-alto-health-care/events/80764"
-    },
-    {
-      "id": "va-gov-90944-2026-12-23",
-      "title": "VETERAN INFORMATION SESSION",
-      "date": "2026-12-23",
-      "time": "12:00 PM – 1:00 PM ET",
-      "venue": "Kent County VA Clinic",
-      "street": "655 South Bay Road, Suite 3C",
-      "city": "Dover",
-      "state": "DE",
-      "zip": "19901",
-      "lat": 39.18,
-      "lng": -75.47,
-      "url": "https://www.va.gov/wilmington-health-care/events/90944"
-    },
-    {
-      "id": "va-gov-93547-2026-12-23",
-      "title": "VETERAN INFORMATION SESSION",
-      "date": "2026-12-23",
-      "time": "12:00 PM – 1:00 PM ET",
-      "venue": "Kent County VA Clinic",
-      "street": "655 South Bay Road, Suite 3C",
-      "city": "Dover",
-      "state": "DE",
-      "zip": "19901",
-      "lat": 39.18,
-      "lng": -75.47,
-      "url": "https://www.va.gov/wilmington-health-care/events/93547"
-    },
     {
       "id": "va-gov-86303-2026-12-24",
       "title": "Breastfeeding Support “Baby Café” (Floyd Lindstrom)",
@@ -3885,6 +3819,20 @@
       "url": "https://www.va.gov/tuscaloosa-health-care/events/52601"
     },
     {
+      "id": "va-gov-93847-2027-01-28",
+      "title": "Veteran Town Hall - Main Facility",
+      "date": "2027-01-28",
+      "time": "5:00 PM – 6:00 PM ET",
+      "venue": "Louis A. Johnson Veterans' Administration Medical Center, 1st, Chapel",
+      "street": "1 Medical Center Drive",
+      "city": "Clarksburg",
+      "state": "WV",
+      "zip": "26301",
+      "lat": 39.29,
+      "lng": -80.37,
+      "url": "https://www.va.gov/clarksburg-health-care/events/93847"
+    },
+    {
       "id": "va-gov-92961-2027-01-28",
       "title": "VIST Support Group - San Jose",
       "date": "2027-01-28",
@@ -4211,6 +4159,20 @@
       "lat": 40.01,
       "lng": -82.92,
       "url": "https://www.va.gov/central-ohio-health-care/events/93672"
+    },
+    {
+      "id": "va-gov-93841-2027-02-04",
+      "title": "Make Waves, Give Life: Go Red Blood Drive",
+      "date": "2027-02-04",
+      "time": "9:00 AM – 4:00 PM ET",
+      "venue": "Providence VA Medical Center, Main Building, 5th Floor Classrooms",
+      "street": "830 Chalkstone Avenue",
+      "city": "Providence",
+      "state": "RI",
+      "zip": "02908",
+      "lat": 41.84,
+      "lng": -71.44,
+      "url": "https://www.va.gov/providence-health-care/events/93841"
     },
     {
       "id": "va-gov-85973-2027-02-04",
@@ -5418,6 +5380,63 @@
       "url": "https://www.va.gov/erie-health-care/events/93666"
     },
     {
+      "id": "va-gov-88497-2027-02-22",
+      "title": "In-Person Veteran Yoga Class",
+      "date": "2027-02-22",
+      "time": "10:00 AM – 11:30 AM CT",
+      "venue": "Fayetteville VA Medical Center, Mental Health Building 44, Room 245",
+      "street": "1100 North College Avenue",
+      "city": "Fayetteville",
+      "state": "AR",
+      "zip": "72703",
+      "lat": 36.12,
+      "lng": -94.04,
+      "summary": "In-person Yoga - no experience needed",
+      "url": "https://www.va.gov/fayetteville-arkansas-health-care/events/88497"
+    },
+    {
+      "id": "va-gov-93693-2027-02-22",
+      "title": "Recreation Therapy Adaptive Sports Clinic | St. George",
+      "date": "2027-02-22",
+      "endDate": "2027-02-23",
+      "time": "9:00 AM – 3:00 PM MT",
+      "venue": "Exact Address will be given after sign-up",
+      "street": "TBA",
+      "city": "St. George",
+      "state": "UT",
+      "summary": "Adaptive Sports Clinic",
+      "url": "https://www.va.gov/salt-lake-city-health-care/events/93693"
+    },
+    {
+      "id": "va-gov-93546-2027-02-22",
+      "title": "VETERAN INFORMATION SESSION",
+      "date": "2027-02-22",
+      "time": "12:00 PM – 1:00 PM ET",
+      "venue": "Cumberland County VA Clinic",
+      "street": "79 West Landis Avenue",
+      "city": "Vineland",
+      "state": "NJ",
+      "zip": "08360",
+      "lat": 39.49,
+      "lng": -75,
+      "url": "https://www.va.gov/wilmington-health-care/events/93546"
+    },
+    {
+      "id": "va-gov-51007-2027-02-22",
+      "title": "Veterans and Family Advisory Council",
+      "date": "2027-02-22",
+      "time": "1:00 PM – 2:00 PM CT",
+      "venue": "Fayetteville VA Medical Center, P&LMS Conference Room, Rm #3202-02, Building 2",
+      "street": "1100 North College Avenue",
+      "city": "Fayetteville",
+      "state": "AR",
+      "zip": "72703",
+      "lat": 36.12,
+      "lng": -94.04,
+      "summary": "All Veterans are welcome to join VFAC; learn about VHSO and have a voice about their VA care",
+      "url": "https://www.va.gov/fayetteville-arkansas-health-care/events/51007"
+    },
+    {
       "id": "va-4463",
       "title": "Pitkin County Veteran Healthcare & Benefits Expo",
       "date": "2027-02-24",
@@ -5566,7 +5585,7 @@
       "url": "https://discover.va.gov/events/va-providence-summer-vetconnect/"
     }
   ],
-  "vaEventsUpdatedAt": "2026-12-23T12:11:17.981Z",
+  "vaEventsUpdatedAt": "2026-12-24T12:19:57.577Z",
   "vaEventsSource": "https://discover.va.gov/events/wp-json/wp/v2/events",
   "vaEventsSources": [
     "https://discover.va.gov/events/wp-json/wp/v2/events",
