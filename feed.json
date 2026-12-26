@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-25T12:04:41.738Z",
+  "generatedAt": "2026-12-26T11:36:38.708Z",
   "events": [
     {
       "id": "vhv-cal-10000338-2026-12-31",
@@ -1049,76 +1049,6 @@
     }
   ],
   "vaEvents": [
-    {
-      "id": "va-gov-85364-2026-12-25",
-      "title": "Free Legal Clinic for Veterans & Family Members",
-      "date": "2026-12-25",
-      "time": "1:00 PM – 3:30 PM CT",
-      "venue": "Michael E. DeBakey Department of Veterans Affairs Medical Center, Building 108A – Steps from the main medical center entrance",
-      "street": "2002 Holcombe Boulevard",
-      "city": "Houston",
-      "state": "TX",
-      "zip": "77030",
-      "lat": 29.71,
-      "lng": -95.4,
-      "url": "https://www.va.gov/houston-health-care/events/85364"
-    },
-    {
-      "id": "va-gov-60751-2026-12-25",
-      "title": "Grief Group years 55 and over",
-      "date": "2026-12-25",
-      "time": "9:30 AM – 10:30 AM PT",
-      "venue": "North Las Vegas VA Medical Center, Mental Health Building",
-      "street": "6900 North Pecos Road",
-      "city": "North Las Vegas",
-      "state": "NV",
-      "zip": "89086",
-      "lat": 36.28,
-      "lng": -115.11,
-      "summary": "Grief Group for grieving Veterans ages 55 and over, Mental Health, VA Southern Nevada Healthcare System",
-      "url": "https://www.va.gov/southern-nevada-health-care/events/60751"
-    },
-    {
-      "id": "va-gov-93584-2026-12-25",
-      "title": "VASNHS Chaplains Offer Holiday Services and Support",
-      "date": "2026-12-25",
-      "time": "9:00 AM – 10:00 AM PT",
-      "venue": "North Las Vegas VA Medical Center, First Floor, Chaplains Office",
-      "street": "6900 North Pecos Road",
-      "city": "North Las Vegas",
-      "state": "NV",
-      "zip": "89086",
-      "lat": 36.28,
-      "lng": -115.11,
-      "summary": "Holiday Events with VA Chaplains for the holidays.",
-      "url": "https://www.va.gov/southern-nevada-health-care/events/93584"
-    },
-    {
-      "id": "va-gov-88496-2026-12-25",
-      "title": "Veteran Yoga",
-      "date": "2026-12-25",
-      "time": "10:00 AM – 11:00 AM CT",
-      "venue": "Fayetteville VA Medical Center, Mental Health Building 44, Room 245",
-      "street": "1100 North College Avenue",
-      "city": "Fayetteville",
-      "state": "AR",
-      "zip": "72703",
-      "lat": 36.12,
-      "lng": -94.04,
-      "summary": "In-person Yoga - no experience needed",
-      "url": "https://www.va.gov/fayetteville-arkansas-health-care/events/88496"
-    },
-    {
-      "id": "va-gov-56659-2026-12-25",
-      "title": "Veterans Coffee Break with Southside Strong",
-      "date": "2026-12-25",
-      "time": "9:00 AM – 11:00 AM CT",
-      "venue": "Blue Door Neighborhood Center (Pullman Location)",
-      "street": "756 E 111 St.",
-      "city": "Chicago",
-      "state": "IL",
-      "url": "https://www.va.gov/chicago-health-care/events/56659"
-    },
     {
       "id": "va-gov-87640-2026-12-27",
       "title": "Weekly Chapel Service",
@@ -5404,6 +5334,32 @@
       "url": "https://www.va.gov/tuscaloosa-health-care/events/52583"
     },
     {
+      "id": "va-gov-93807-2027-02-24",
+      "title": "Adaptive Sports Connection - Veterans Winter Sports",
+      "date": "2027-02-24",
+      "time": "10:00 AM – 12:00 PM ET",
+      "venue": "Snow Trails",
+      "street": "3100 Possum Run Road",
+      "city": "Mansfield",
+      "state": "OH",
+      "url": "https://www.va.gov/central-ohio-health-care/events/93807"
+    },
+    {
+      "id": "va-gov-92784-2027-02-24",
+      "title": "National Veterans Creative Arts Competition",
+      "date": "2027-02-24",
+      "time": "9:00 AM – 3:00 PM ET",
+      "venue": "Canandaigua VA Medical Center, Auditorium, Bldg. 5",
+      "street": "400 Fort Hill Avenue",
+      "city": "Canandaigua",
+      "state": "NY",
+      "zip": "14424",
+      "lat": 42.86,
+      "lng": -77.3,
+      "summary": "Nat'l. Vets Creative Arts Competition",
+      "url": "https://www.va.gov/finger-lakes-health-care/events/92784"
+    },
+    {
       "id": "va-4463",
       "title": "Pitkin County Veteran Healthcare & Benefits Expo",
       "date": "2027-02-24",
@@ -5417,6 +5373,65 @@
       "lng": -107.21034,
       "summary": "The purpose of this outreach event is for VA Western Colorado Health Care System to educate and provide resources to Veterans about various aspects of VA Health Care enrollment, the PACT Act, our facility, and the programs and services offered by the VA. The primary objective…",
       "url": "https://discover.va.gov/events/pitkin-county-veteran-healthcare-benefits-expo/"
+    },
+    {
+      "id": "va-gov-48451-2027-02-24",
+      "title": "Relax and Paint",
+      "date": "2027-02-24",
+      "time": "2:00 PM – 3:00 PM CT",
+      "venue": "Tuscaloosa VA Medical Center, BLDG 63, RM 6 (Resource Center)",
+      "street": "3701 Loop Road East",
+      "city": "Tuscaloosa",
+      "state": "AL",
+      "zip": "35404",
+      "lat": 33.22,
+      "lng": -87.48,
+      "summary": "Decompress and get a painting lesson!",
+      "url": "https://www.va.gov/tuscaloosa-health-care/events/48451"
+    },
+    {
+      "id": "va-gov-93685-2027-02-24",
+      "title": "VA Health Care Orientation – American Lake Location",
+      "date": "2027-02-24",
+      "time": "1:00 PM – 3:00 PM PT",
+      "venue": "American Lake VA Medical Center, Building 9, Auditorium",
+      "street": "9600 Veterans Drive Southwest",
+      "city": "Tacoma",
+      "state": "WA",
+      "zip": "98493",
+      "lat": 47.16,
+      "lng": -122.56,
+      "summary": "A class that explains the VA - 2 hour class",
+      "url": "https://www.va.gov/puget-sound-health-care/events/93685"
+    },
+    {
+      "id": "va-gov-93684-2027-02-24",
+      "title": "VA Health Care Orientation – Seattle Location",
+      "date": "2027-02-24",
+      "time": "1:00 PM – 3:00 PM PT",
+      "venue": "Seattle VA Medical Center, Building 101, 1st Floor Classroom",
+      "street": "1660 South Columbian Way",
+      "city": "Seattle",
+      "state": "WA",
+      "zip": "98108",
+      "lat": 47.54,
+      "lng": -122.31,
+      "summary": "A class that explains the VA - 2 hour class",
+      "url": "https://www.va.gov/puget-sound-health-care/events/93684"
+    },
+    {
+      "id": "va-gov-93549-2027-02-24",
+      "title": "VETERAN INFORMATION SESSION",
+      "date": "2027-02-24",
+      "time": "12:00 PM – 1:00 PM ET",
+      "venue": "Kent County VA Clinic",
+      "street": "655 South Bay Road, Suite 3C",
+      "city": "Dover",
+      "state": "DE",
+      "zip": "19901",
+      "lat": 39.18,
+      "lng": -75.47,
+      "url": "https://www.va.gov/wilmington-health-care/events/93549"
     },
     {
       "id": "va-4340",
@@ -5552,7 +5567,7 @@
       "url": "https://discover.va.gov/events/va-providence-summer-vetconnect/"
     }
   ],
-  "vaEventsUpdatedAt": "2026-12-25T12:04:41.738Z",
+  "vaEventsUpdatedAt": "2026-12-26T11:36:38.708Z",
   "vaEventsSource": "https://discover.va.gov/events/wp-json/wp/v2/events",
   "vaEventsSources": [
     "https://discover.va.gov/events/wp-json/wp/v2/events",
