@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-28T14:05:33.615Z",
+  "generatedAt": "2026-12-29T13:27:19.216Z",
   "events": [
     {
       "id": "vhv-cal-10000338-2026-12-31",
@@ -1049,120 +1049,6 @@
     }
   ],
   "vaEvents": [
-    {
-      "id": "va-gov-93575-2026-12-28",
-      "title": "Budget Conscious Cooking Classes",
-      "date": "2026-12-28",
-      "time": "9:30 AM – 10:30 AM ET",
-      "venue": "Manchester VA Medical Center, Training and Education Room",
-      "street": "718 Smyth Road",
-      "city": "Manchester",
-      "state": "NH",
-      "zip": "03104",
-      "lat": 43.01,
-      "lng": -71.44,
-      "url": "https://www.va.gov/manchester-health-care/events/93575"
-    },
-    {
-      "id": "va-gov-88497-2026-12-28",
-      "title": "In-Person Veteran Yoga Class",
-      "date": "2026-12-28",
-      "time": "10:00 AM – 11:30 AM CT",
-      "venue": "Fayetteville VA Medical Center, Mental Health Building 44, Room 245",
-      "street": "1100 North College Avenue",
-      "city": "Fayetteville",
-      "state": "AR",
-      "zip": "72703",
-      "lat": 36.12,
-      "lng": -94.04,
-      "summary": "In-person Yoga - no experience needed",
-      "url": "https://www.va.gov/fayetteville-arkansas-health-care/events/88497"
-    },
-    {
-      "id": "va-gov-93317-2026-12-28",
-      "title": "Tomah VA Blood Drive",
-      "date": "2026-12-28",
-      "time": "9:00 AM – 1:30 PM CT",
-      "venue": "Tomah VA Medical Center, Building 455/Veterans Hall",
-      "street": "500 East Veterans Street",
-      "city": "Tomah",
-      "state": "WI",
-      "zip": "54660",
-      "lat": 43.99,
-      "lng": -90.51,
-      "url": "https://www.va.gov/tomah-health-care/events/93317"
-    },
-    {
-      "id": "va-gov-90913-2026-12-28",
-      "title": "VETERAN INFORMATION SESSION",
-      "date": "2026-12-28",
-      "time": "12:00 PM – 1:00 PM ET",
-      "venue": "Cumberland County VA Clinic",
-      "street": "79 West Landis Avenue",
-      "city": "Vineland",
-      "state": "NJ",
-      "zip": "08360",
-      "lat": 39.49,
-      "lng": -75,
-      "url": "https://www.va.gov/wilmington-health-care/events/90913"
-    },
-    {
-      "id": "va-gov-93544-2026-12-28",
-      "title": "VETERAN INFORMATION SESSION",
-      "date": "2026-12-28",
-      "time": "12:00 PM – 1:00 PM ET",
-      "venue": "Cumberland County VA Clinic",
-      "street": "79 West Landis Avenue",
-      "city": "Vineland",
-      "state": "NJ",
-      "zip": "08360",
-      "lat": 39.49,
-      "lng": -75,
-      "url": "https://www.va.gov/wilmington-health-care/events/93544"
-    },
-    {
-      "id": "va-gov-51007-2026-12-28",
-      "title": "Veterans and Family Advisory Council",
-      "date": "2026-12-28",
-      "time": "1:00 PM – 2:00 PM CT",
-      "venue": "Fayetteville VA Medical Center, P&LMS Conference Room, Rm #3202-02, Building 2",
-      "street": "1100 North College Avenue",
-      "city": "Fayetteville",
-      "state": "AR",
-      "zip": "72703",
-      "lat": 36.12,
-      "lng": -94.04,
-      "summary": "All Veterans are welcome to join VFAC; learn about VHSO and have a voice about their VA care",
-      "url": "https://www.va.gov/fayetteville-arkansas-health-care/events/51007"
-    },
-    {
-      "id": "va-gov-93561-2026-12-28",
-      "title": "Whole Health Yoga for Wellbeing",
-      "date": "2026-12-28",
-      "time": "1:00 PM – 2:00 PM ET",
-      "venue": "Battle Creek VA Medical Center, Building 14, Room 019",
-      "street": "5500 Armstrong Road",
-      "city": "Battle Creek",
-      "state": "MI",
-      "zip": "49037",
-      "lat": 42.33,
-      "lng": -85.25,
-      "url": "https://www.va.gov/battle-creek-health-care/events/93561"
-    },
-    {
-      "id": "va-gov-85230-2026-12-28",
-      "title": "Women Veterans' Social at the Peer Center",
-      "date": "2026-12-28",
-      "time": "5:00 PM – 6:30 PM PT",
-      "venue": "West Los Angeles VA Medical Center, Peer Center, Building 306",
-      "street": "11301 Wilshire Boulevard",
-      "city": "Los Angeles",
-      "state": "CA",
-      "zip": "90073",
-      "lat": 34.06,
-      "lng": -118.46,
-      "url": "https://www.va.gov/greater-los-angeles-health-care/events/85230"
-    },
     {
       "id": "va-gov-85708-2026-12-29",
       "title": "Aging Successfully: A Multi-Week Group Experience",
@@ -2435,6 +2321,20 @@
       "lng": -84.54805,
       "summary": "Highlighting our first-class facility and services available to Lansing-area Veterans. General presentation and Q&A followed by refreshments and open discussions with VA staff and community partners.",
       "url": "https://discover.va.gov/events/lansing-va-clinic-open-house-and-resource-fair/"
+    },
+    {
+      "id": "va-gov-93859-2027-01-14",
+      "title": "MACV’s Vetlaw: Free legal clinic for low-income Veterans",
+      "date": "2027-01-14",
+      "time": "9:00 AM – 2:00 PM CT",
+      "venue": "Minneapolis VA Medical Center, Auditorium (1S-126)",
+      "street": "One Veterans Drive",
+      "city": "Minneapolis",
+      "state": "MN",
+      "zip": "55417",
+      "lat": 44.91,
+      "lng": -93.24,
+      "url": "https://www.va.gov/minneapolis-health-care/events/93859"
     },
     {
       "id": "va-gov-85973-2027-01-14",
@@ -3945,6 +3845,20 @@
       "lat": 40.01,
       "lng": -82.92,
       "url": "https://www.va.gov/central-ohio-health-care/events/93672"
+    },
+    {
+      "id": "va-gov-93869-2027-02-04",
+      "title": "Free Tax Preparation for Veterans",
+      "date": "2027-02-04",
+      "time": "9:00 AM – 10:00 AM ET",
+      "venue": "Wilmington VA Medical Center, Building 5, Training Room",
+      "street": "1601 Kirkwood Highway",
+      "city": "Wilmington",
+      "state": "DE",
+      "zip": "19805",
+      "lat": 39.75,
+      "lng": -75.59,
+      "url": "https://www.va.gov/wilmington-health-care/events/93869"
     },
     {
       "id": "va-gov-93841-2027-02-04",
@@ -5476,6 +5390,17 @@
       "url": "https://www.va.gov/cheyenne-health-care/events/85973"
     },
     {
+      "id": "va-gov-93871-2027-02-25",
+      "title": "Salem County Town Hall",
+      "date": "2027-02-25",
+      "time": "5:00 PM – 6:30 PM ET",
+      "venue": "Salem Community College",
+      "street": "460 Hollywood Ave",
+      "city": "Carneys Point",
+      "state": "NJ",
+      "url": "https://www.va.gov/wilmington-health-care/events/93871"
+    },
+    {
       "id": "va-gov-48521-2027-02-25",
       "title": "Tai Chi",
       "date": "2027-02-25",
@@ -5634,6 +5559,18 @@
       "url": "https://www.va.gov/long-beach-health-care/events/93757"
     },
     {
+      "id": "va-gov-93667-2027-02-27",
+      "title": "Erie Otters Game",
+      "date": "2027-02-27",
+      "time": "6:00 PM – 9:00 PM ET",
+      "venue": "Erie Insurance Arena",
+      "street": "809 French Street",
+      "city": "Erie",
+      "state": "PA",
+      "summary": "Join us at the Erie Otters Game!",
+      "url": "https://www.va.gov/erie-health-care/events/93667"
+    },
+    {
       "id": "va-4340",
       "title": "Middletown VA Clinic VetConnect",
       "date": "2027-03-17",
@@ -5767,7 +5704,7 @@
       "url": "https://discover.va.gov/events/va-providence-summer-vetconnect/"
     }
   ],
-  "vaEventsUpdatedAt": "2026-12-28T14:05:33.615Z",
+  "vaEventsUpdatedAt": "2026-12-29T13:27:19.216Z",
   "vaEventsSource": "https://discover.va.gov/events/wp-json/wp/v2/events",
   "vaEventsSources": [
     "https://discover.va.gov/events/wp-json/wp/v2/events",
