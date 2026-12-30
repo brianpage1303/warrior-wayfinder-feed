@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-29T13:27:19.216Z",
+  "generatedAt": "2026-12-30T12:44:03.192Z",
   "events": [
     {
       "id": "vhv-cal-10000338-2026-12-31",
@@ -1050,133 +1050,6 @@
   ],
   "vaEvents": [
     {
-      "id": "va-gov-85708-2026-12-29",
-      "title": "Aging Successfully: A Multi-Week Group Experience",
-      "date": "2026-12-29",
-      "time": "1:00 PM – 2:00 PM PT",
-      "venue": "Major General William H. Gourley VA-DoD Outpatient Clinic, Second floor, group room 4",
-      "street": "201 9th Street",
-      "city": "Marina",
-      "state": "CA",
-      "zip": "93933",
-      "lat": 36.68,
-      "lng": -121.78,
-      "summary": "Join Our “Aging Successfully” Multi-Series Group",
-      "url": "https://www.va.gov/palo-alto-health-care/events/85708"
-    },
-    {
-      "id": "va-gov-93259-2026-12-29",
-      "title": "Bingo",
-      "date": "2026-12-29",
-      "time": "1:00 PM – 2:00 PM PT",
-      "venue": "West Los Angeles VA Medical Center, Bldg. 500, Room 1281",
-      "street": "11301 Wilshire Boulevard",
-      "city": "Los Angeles",
-      "state": "CA",
-      "zip": "90073",
-      "lat": 34.06,
-      "lng": -118.46,
-      "url": "https://www.va.gov/greater-los-angeles-health-care/events/93259"
-    },
-    {
-      "id": "va-gov-86397-2026-12-29",
-      "title": "CalFresh Enrollment Clinic",
-      "date": "2026-12-29",
-      "time": "7:00 AM – 3:30 PM PT",
-      "venue": "West Los Angeles VA Medical Center, Bldg. 500, Room 1613",
-      "street": "11301 Wilshire Boulevard",
-      "city": "Los Angeles",
-      "state": "CA",
-      "zip": "90073",
-      "lat": 34.06,
-      "lng": -118.46,
-      "url": "https://www.va.gov/greater-los-angeles-health-care/events/86397"
-    },
-    {
-      "id": "va-gov-93740-2026-12-29",
-      "title": "Conway VetTogether: Veteran Coffee Social",
-      "date": "2026-12-29",
-      "time": "10:00 AM – 11:15 AM ET",
-      "venue": "Gibson Center",
-      "street": "14 Grove St.",
-      "city": "Conway",
-      "state": "NH",
-      "summary": "Come for the coffee, stay for the connections!",
-      "url": "https://www.va.gov/manchester-health-care/events/93740"
-    },
-    {
-      "id": "va-gov-72029-2026-12-29",
-      "title": "Creative Arts Class",
-      "date": "2026-12-29",
-      "time": "1:30 PM – 3:30 PM CT",
-      "venue": "Birmingham East VA Clinic, Room 1305 (Day Room)",
-      "street": "7901 Crestwood Boulevard",
-      "city": "Irondale",
-      "state": "AL",
-      "zip": "35210",
-      "lat": 33.54,
-      "lng": -86.67,
-      "summary": "Birmingham VA East Creative Arts Class",
-      "url": "https://www.va.gov/birmingham-health-care/events/72029"
-    },
-    {
-      "id": "va-gov-77152-2026-12-29",
-      "title": "Diabetes Self-Management Education and Support (DSMES)",
-      "date": "2026-12-29",
-      "time": "10:00 AM – 12:00 PM ET",
-      "venue": "James H. Quillen Department of Veterans Affairs Medical Center, Building 160, Second Floor, Room N234",
-      "street": "Corner of Lamont Street and Veterans Way",
-      "city": "Mountain Home",
-      "state": "TN",
-      "zip": "37684",
-      "lat": 36.45,
-      "lng": -81.82,
-      "summary": "This group class is offered most Tuesday mornings at Mountain Home. Ask your primary care provider for a referral to the diabetes team!",
-      "url": "https://www.va.gov/mountain-home-health-care/events/77152"
-    },
-    {
-      "id": "va-gov-93340-2026-12-29",
-      "title": "Intro to Whole Health at Norwood Wellness Center",
-      "date": "2026-12-29",
-      "time": "10:00 AM – 12:00 PM ET",
-      "venue": "Norwood VA Clinic",
-      "street": "4600 Smith Road, Central Station, Suite A6",
-      "city": "Norwood",
-      "state": "OH",
-      "zip": "45212",
-      "lat": 39.16,
-      "lng": -84.45,
-      "url": "https://www.va.gov/cincinnati-health-care/events/93340"
-    },
-    {
-      "id": "va-gov-85363-2026-12-29",
-      "title": "Legal Assistance for Veterans and Dependents",
-      "date": "2026-12-29",
-      "time": "8:00 AM – 2:00 PM CT",
-      "venue": "Michael E. DeBakey Department of Veterans Affairs Medical Center, Building 108A, first floor",
-      "street": "2002 Holcombe Boulevard",
-      "city": "Houston",
-      "state": "TX",
-      "zip": "77030",
-      "lat": 29.71,
-      "lng": -95.4,
-      "url": "https://www.va.gov/houston-health-care/events/85363"
-    },
-    {
-      "id": "va-gov-52583-2026-12-29",
-      "title": "Tuesday Yoga Class Schedule",
-      "date": "2026-12-29",
-      "time": "11:00 AM – 12:00 PM CT",
-      "venue": "Tuscaloosa VA Medical Center, TVAMC Sports Atrium, Building 137",
-      "street": "3701 Loop Road East",
-      "city": "Tuscaloosa",
-      "state": "AL",
-      "zip": "35404",
-      "lat": 33.22,
-      "lng": -87.48,
-      "url": "https://www.va.gov/tuscaloosa-health-care/events/52583"
-    },
-    {
       "id": "va-gov-89835-2026-12-30",
       "title": "Emotional Resilience Group",
       "date": "2026-12-30",
@@ -1648,6 +1521,20 @@
       "url": "https://discover.va.gov/events/bosque-farms-community-center-veteran-outreach-7/"
     },
     {
+      "id": "va-gov-93900-2027-01-06",
+      "title": "Wednesday Veteran Weekly Produce Giveaway",
+      "date": "2027-01-06",
+      "time": "12:00 PM – 1:00 PM PT",
+      "venue": "West Los Angeles VA Medical Center, Wadsworth Theater",
+      "street": "11301 Wilshire Boulevard",
+      "city": "Los Angeles",
+      "state": "CA",
+      "zip": "90073",
+      "lat": 34.06,
+      "lng": -118.46,
+      "url": "https://www.va.gov/greater-los-angeles-health-care/events/93900"
+    },
+    {
       "id": "va-4519",
       "title": "Bear Canyon Senior Center Veterans Outreach Event",
       "date": "2027-01-07",
@@ -1660,6 +1547,20 @@
       "lng": -106.53064,
       "summary": "We invite all Veterans, their families and caregivers to learn more about VA Health Care, Veterans Benefits, other VA Resources, and sign Veterans to our healthcare system.",
       "url": "https://discover.va.gov/events/bear-canyon-senior-center-veterans-outreach-event/"
+    },
+    {
+      "id": "va-gov-93893-2027-01-07",
+      "title": "Bingo",
+      "date": "2027-01-07",
+      "time": "1:00 PM – 2:00 PM PT",
+      "venue": "West Los Angeles VA Medical Center, Bldg. 500, Room 1281",
+      "street": "11301 Wilshire Boulevard",
+      "city": "Los Angeles",
+      "state": "CA",
+      "zip": "90073",
+      "lat": 34.06,
+      "lng": -118.46,
+      "url": "https://www.va.gov/greater-los-angeles-health-care/events/93893"
     },
     {
       "id": "va-gov-86303-2027-01-07",
@@ -1818,6 +1719,21 @@
       "url": "https://discover.va.gov/events/women-veteran-town-hall-3/"
     },
     {
+      "id": "va-gov-93878-2027-01-07",
+      "title": "Women Veterans Program Focus Group",
+      "date": "2027-01-07",
+      "time": "12:00 PM – 1:00 PM ET",
+      "venue": "Dayton VA Medical Center, B305, Multipurpose Room",
+      "street": "4100 West Third Street",
+      "city": "Dayton",
+      "state": "OH",
+      "zip": "45428",
+      "lat": 39.74,
+      "lng": -84.26,
+      "summary": "Calling all women Veterans! The Women Veterans Program is hosting a focus group in the new year.",
+      "url": "https://www.va.gov/dayton-health-care/events/93878"
+    },
+    {
       "id": "va-gov-93786-2027-01-08",
       "title": "2027 Local Veterans Creative Arts Showcase – Call for Entries",
       "date": "2027-01-08",
@@ -1846,6 +1762,20 @@
       "url": "https://www.va.gov/houston-health-care/events/85364"
     },
     {
+      "id": "va-gov-93899-2027-01-08",
+      "title": "Friday Veteran Produce Giveaway",
+      "date": "2027-01-08",
+      "time": "11:00 AM – 1:00 PM PT",
+      "venue": "West Los Angeles VA Medical Center, Wadsworth Theater",
+      "street": "11301 Wilshire Boulevard",
+      "city": "Los Angeles",
+      "state": "CA",
+      "zip": "90073",
+      "lat": 34.06,
+      "lng": -118.46,
+      "url": "https://www.va.gov/greater-los-angeles-health-care/events/93899"
+    },
+    {
       "id": "va-gov-60751-2027-01-08",
       "title": "Grief Group years 55 and over",
       "date": "2027-01-08",
@@ -1861,19 +1791,19 @@
       "url": "https://www.va.gov/southern-nevada-health-care/events/60751"
     },
     {
-      "id": "va-gov-93834-2027-01-08",
-      "title": "Military to VA (M2VA) Transition Brief",
+      "id": "va-4527",
+      "title": "Military to VA (MVA) Transition Brief",
       "date": "2027-01-08",
       "time": "8:30 AM – 11:30 AM HT",
-      "venue": "Daniel Kahikina Akaka VA Clinic",
-      "street": "91-1051 Franklin D. Roosevelt Avenue",
+      "venue": "Daniel K. Akaka VA Clinic",
+      "street": "91-1051 Franklin Delano Roosevelt Avenue",
       "city": "Kapolei",
       "state": "HI",
       "zip": "96707",
-      "lat": 21.36,
-      "lng": -158.08,
-      "summary": "VA Health Care, VA Claim Process, M2VA Transition Brief",
-      "url": "https://www.va.gov/pacific-islands-health-care/events/93834"
+      "lat": 21.32438,
+      "lng": -158.08599,
+      "summary": "Open to Veterans, Active Duty Service Members, National Guard members, and Reservists. Learn about: VA Health Care Services VA Mental Health Services VA Programs and Resources VA Claims Process",
+      "url": "https://discover.va.gov/events/military-to-va-mva-transition-brief/"
     },
     {
       "id": "va-gov-93214-2027-01-08",
@@ -1973,6 +1903,20 @@
       "url": "https://www.va.gov/battle-creek-health-care/events/93561"
     },
     {
+      "id": "va-gov-93894-2027-01-12",
+      "title": "Bingo",
+      "date": "2027-01-12",
+      "time": "1:00 PM – 2:00 PM PT",
+      "venue": "West Los Angeles VA Medical Center, Wadsworth Theater",
+      "street": "11301 Wilshire Boulevard",
+      "city": "Los Angeles",
+      "state": "CA",
+      "zip": "90073",
+      "lat": 34.06,
+      "lng": -118.46,
+      "url": "https://www.va.gov/greater-los-angeles-health-care/events/93894"
+    },
+    {
       "id": "va-4507",
       "title": "Connected Care / Telehealth Saginaw Lobby Event",
       "date": "2027-01-12",
@@ -2054,6 +1998,20 @@
       "url": "https://www.va.gov/providence-health-care/events/93798"
     },
     {
+      "id": "va-4532",
+      "title": "Highland Senior Center Veterans Outreach Event",
+      "date": "2027-01-12",
+      "time": "9:00 AM – 1:00 PM MT",
+      "street": "131 Monroe Street Northeast",
+      "city": "Albuquerque",
+      "state": "NM",
+      "zip": "87108",
+      "lat": 35.07983,
+      "lng": -106.59189,
+      "summary": "We invite all Veterans, their families and caregivers to learn more about VA Health Care, Veterans Benefits, other VA Resources, and sign Veterans to our healthcare system.",
+      "url": "https://discover.va.gov/events/highland-senior-center-veterans-outreach-event-2/"
+    },
+    {
       "id": "va-gov-93340-2027-01-12",
       "title": "Intro to Whole Health at Norwood Wellness Center",
       "date": "2027-01-12",
@@ -2111,6 +2069,21 @@
       "url": "https://www.va.gov/eastern-colorado-health-care/events/93481"
     },
     {
+      "id": "va-gov-93880-2027-01-12",
+      "title": "Printmaking: Veteran Art Workshop",
+      "date": "2027-01-12",
+      "time": "9:00 AM – 12:00 PM ET",
+      "venue": "Coatesville VA Medical Center",
+      "street": "1400 Black Horse Hill Road",
+      "city": "Coatesville",
+      "state": "PA",
+      "zip": "19320",
+      "lat": 39.96,
+      "lng": -75.83,
+      "summary": "Learn the basics of printmaking.",
+      "url": "https://www.va.gov/coatesville-health-care/events/93880"
+    },
+    {
       "id": "va-gov-52583-2027-01-12",
       "title": "Tuesday Yoga Class Schedule",
       "date": "2027-01-12",
@@ -2162,6 +2135,21 @@
       "lat": 42.33,
       "lng": -83.7,
       "url": "https://www.va.gov/ann-arbor-health-care/events/93822"
+    },
+    {
+      "id": "va-gov-93879-2027-01-13",
+      "title": "Introduction to Whole Health",
+      "date": "2027-01-13",
+      "time": "1:00 PM – 3:00 PM ET",
+      "venue": "Coatesville VA Medical Center, Building 4, Room B03",
+      "street": "1400 Black Horse Hill Road",
+      "city": "Coatesville",
+      "state": "PA",
+      "zip": "19320",
+      "lat": 39.96,
+      "lng": -75.83,
+      "summary": "Looking for a different way to approach your health care?",
+      "url": "https://www.va.gov/coatesville-health-care/events/93879"
     },
     {
       "id": "va-gov-46638-2027-01-13",
@@ -2248,6 +2236,34 @@
       "lng": -117.23,
       "summary": "Need help navigating and finding information about your VA health care and benefits?",
       "url": "https://www.va.gov/san-diego-health-care/events/75783"
+    },
+    {
+      "id": "va-gov-93900-2027-01-13",
+      "title": "Wednesday Veteran Weekly Produce Giveaway",
+      "date": "2027-01-13",
+      "time": "12:00 PM – 1:00 PM PT",
+      "venue": "West Los Angeles VA Medical Center, Wadsworth Theater",
+      "street": "11301 Wilshire Boulevard",
+      "city": "Los Angeles",
+      "state": "CA",
+      "zip": "90073",
+      "lat": 34.06,
+      "lng": -118.46,
+      "url": "https://www.va.gov/greater-los-angeles-health-care/events/93900"
+    },
+    {
+      "id": "va-gov-93895-2027-01-14",
+      "title": "Bingo",
+      "date": "2027-01-14",
+      "time": "1:00 PM – 2:00 PM PT",
+      "venue": "West Los Angeles VA Medical Center, Wadsworth Theater",
+      "street": "11301 Wilshire Boulevard",
+      "city": "Los Angeles",
+      "state": "CA",
+      "zip": "90073",
+      "lat": 34.06,
+      "lng": -118.46,
+      "url": "https://www.va.gov/greater-los-angeles-health-care/events/93895"
     },
     {
       "id": "va-gov-86303-2027-01-14",
@@ -2479,6 +2495,20 @@
       "url": "https://www.va.gov/houston-health-care/events/85364"
     },
     {
+      "id": "va-gov-93899-2027-01-15",
+      "title": "Friday Veteran Produce Giveaway",
+      "date": "2027-01-15",
+      "time": "11:00 AM – 1:00 PM PT",
+      "venue": "West Los Angeles VA Medical Center, Wadsworth Theater",
+      "street": "11301 Wilshire Boulevard",
+      "city": "Los Angeles",
+      "state": "CA",
+      "zip": "90073",
+      "lat": 34.06,
+      "lng": -118.46,
+      "url": "https://www.va.gov/greater-los-angeles-health-care/events/93899"
+    },
+    {
       "id": "va-gov-60751-2027-01-15",
       "title": "Grief Group years 55 and over",
       "date": "2027-01-15",
@@ -2506,6 +2536,20 @@
       "lat": 41.84,
       "lng": -71.44,
       "url": "https://www.va.gov/providence-health-care/events/93796"
+    },
+    {
+      "id": "va-gov-93896-2027-01-15",
+      "title": "MLK Day of Service",
+      "date": "2027-01-15",
+      "time": "11:00 AM – 1:00 PM PT",
+      "venue": "West Los Angeles VA Medical Center, LOT 7",
+      "street": "11301 Wilshire Boulevard",
+      "city": "Los Angeles",
+      "state": "CA",
+      "zip": "90073",
+      "lat": 34.06,
+      "lng": -118.46,
+      "url": "https://www.va.gov/greater-los-angeles-health-care/events/93896"
     },
     {
       "id": "va-gov-89430-2027-01-15",
@@ -2590,6 +2634,20 @@
       "lat": 39.34,
       "lng": -74.56,
       "url": "https://www.va.gov/wilmington-health-care/events/90743"
+    },
+    {
+      "id": "va-gov-93897-2027-01-19",
+      "title": "Bingo",
+      "date": "2027-01-19",
+      "time": "1:00 PM – 2:00 PM PT",
+      "venue": "West Los Angeles VA Medical Center, Bldg. 500, Room 1281",
+      "street": "11301 Wilshire Boulevard",
+      "city": "Los Angeles",
+      "state": "CA",
+      "zip": "90073",
+      "lat": 34.06,
+      "lng": -118.46,
+      "url": "https://www.va.gov/greater-los-angeles-health-care/events/93897"
     },
     {
       "id": "va-gov-93577-2027-01-19",
@@ -2867,6 +2925,34 @@
       "url": "https://www.va.gov/northern-arizona-health-care/events/93494"
     },
     {
+      "id": "va-4530",
+      "title": "Veterans Virtual Town Hall Dole VA",
+      "date": "2027-01-20",
+      "time": "11:00 AM – 12:00 PM CT",
+      "street": "5500 East Kellogg Drive",
+      "city": "Wichita",
+      "state": "KS",
+      "zip": "67218",
+      "lat": 37.6814,
+      "lng": -97.27458,
+      "summary": "Our next virtual town hall is on the books for January 20, 2027. Join us for information targeted to Veterans, their families, caregivers, and survivors, but is open to all. Our town halls take place using Microsoft Teams, but you can also dial in toll free and listen…",
+      "url": "https://discover.va.gov/events/veterans-virtual-town-hall-dole-va/"
+    },
+    {
+      "id": "va-gov-93900-2027-01-20",
+      "title": "Wednesday Veteran Weekly Produce Giveaway",
+      "date": "2027-01-20",
+      "time": "12:00 PM – 1:00 PM PT",
+      "venue": "West Los Angeles VA Medical Center, Wadsworth Theater",
+      "street": "11301 Wilshire Boulevard",
+      "city": "Los Angeles",
+      "state": "CA",
+      "zip": "90073",
+      "lat": 34.06,
+      "lng": -118.46,
+      "url": "https://www.va.gov/greater-los-angeles-health-care/events/93900"
+    },
+    {
       "id": "va-gov-93406-2027-01-21",
       "title": "Amarillo Veterans Town Hall",
       "date": "2027-01-21",
@@ -2876,6 +2962,20 @@
       "city": "Amarillo",
       "state": "TX",
       "url": "https://www.va.gov/amarillo-health-care/events/93406"
+    },
+    {
+      "id": "va-gov-93898-2027-01-21",
+      "title": "Bingo",
+      "date": "2027-01-21",
+      "time": "1:00 PM – 2:00 PM PT",
+      "venue": "West Los Angeles VA Medical Center, Bldg. 500, Room 1281",
+      "street": "11301 Wilshire Boulevard",
+      "city": "Los Angeles",
+      "state": "CA",
+      "zip": "90073",
+      "lat": 34.06,
+      "lng": -118.46,
+      "url": "https://www.va.gov/greater-los-angeles-health-care/events/93898"
     },
     {
       "id": "va-gov-86303-2027-01-21",
@@ -2948,6 +3048,21 @@
       "lat": 29.77,
       "lng": -95.51,
       "url": "https://www.va.gov/houston-health-care/events/93658"
+    },
+    {
+      "id": "va-4533",
+      "title": "Montrose Veteran Stand Down",
+      "date": "2027-01-21",
+      "time": "10:00 AM – 2:00 PM MT",
+      "venue": "4 Hillcrest Plaza Way",
+      "street": "Welcome Home Alliance for Veterans",
+      "city": "Montrose",
+      "state": "CO",
+      "zip": "81401",
+      "lat": 38.48854,
+      "lng": -107.85844,
+      "summary": "The purpose of this outreach event is for VA Western Colorado Health Care System to educate and provide resources to Veterans about various aspects of VA Health Care enrollment, the PACT Act, our facility, and the programs and services offered by the VA. The primary objective…",
+      "url": "https://discover.va.gov/events/montrose-veteran-stand-down/"
     },
     {
       "id": "va-gov-85973-2027-01-21",
@@ -3072,6 +3187,20 @@
       "url": "https://www.va.gov/houston-health-care/events/85364"
     },
     {
+      "id": "va-gov-93899-2027-01-22",
+      "title": "Friday Veteran Produce Giveaway",
+      "date": "2027-01-22",
+      "time": "11:00 AM – 1:00 PM PT",
+      "venue": "West Los Angeles VA Medical Center, Wadsworth Theater",
+      "street": "11301 Wilshire Boulevard",
+      "city": "Los Angeles",
+      "state": "CA",
+      "zip": "90073",
+      "lat": 34.06,
+      "lng": -118.46,
+      "url": "https://www.va.gov/greater-los-angeles-health-care/events/93899"
+    },
+    {
       "id": "va-gov-60751-2027-01-22",
       "title": "Grief Group years 55 and over",
       "date": "2027-01-22",
@@ -3124,6 +3253,32 @@
       "url": "https://www.va.gov/chicago-health-care/events/56659"
     },
     {
+      "id": "va-gov-93882-2027-01-22",
+      "title": "Women Veterans Tea party: Steeped in Strength",
+      "date": "2027-01-22",
+      "time": "12:30 PM – 3:00 PM ET",
+      "venue": "Orlando VA Medical Center, 4th Floor, Main Auditorium",
+      "street": "13800 Veterans Way",
+      "city": "Orlando",
+      "state": "FL",
+      "zip": "32827",
+      "lat": 28.43,
+      "lng": -81.32,
+      "url": "https://www.va.gov/orlando-health-care/events/93882"
+    },
+    {
+      "id": "va-gov-93889-2027-01-23",
+      "title": "Guam Community Call and Veterans Town Hall Meeting",
+      "date": "2027-01-23",
+      "time": "12:00 PM – 6:00 PM ChT",
+      "venue": "Micronesia Mall",
+      "street": "1088 West Marine Corps Drive",
+      "city": "Dededo",
+      "state": "GU",
+      "summary": "Healthcare Enrollment, VA ID Cards, Town Hall Meeting",
+      "url": "https://www.va.gov/pacific-islands-health-care/events/93889"
+    },
+    {
       "id": "va-4488",
       "title": "Operation Bunco: Women Veterans Bunco Event. Be My Galentine.",
       "date": "2027-01-23",
@@ -3136,6 +3291,19 @@
       "lng": -121.89981,
       "summary": "3rd recurring event. Together, the Santa Clara County Veterans Services Office, the VA Palo Alto Health Care System Women Veterans Program, and the Santa Clara County Veterans Commission invite you to join us for an afternoon of fun, socializing, and resource sharing, created…",
       "url": "https://discover.va.gov/events/operation-bunco-women-veterans-bunco-event-be-my-galentine/"
+    },
+    {
+      "id": "va-gov-93884-2027-01-24",
+      "title": "CNMI (Saipan) Community Call Outreach Event",
+      "date": "2027-01-24",
+      "time": "8:00 AM – 4:00 PM ChT",
+      "venue": "Saipan VA Clinic",
+      "street": "Marina Heights Business Park - Garapan, Medical Associates of the Pacific, MH-II Building Suite 100 and 206",
+      "city": "Saipan",
+      "state": "MP",
+      "zip": "96950",
+      "summary": "Healthcare Enrollment, Health Screenings, Vaccinations, VA ID Cards,",
+      "url": "https://www.va.gov/pacific-islands-health-care/events/93884"
     },
     {
       "id": "va-gov-88497-2027-01-25",
@@ -3151,6 +3319,21 @@
       "lng": -94.04,
       "summary": "In-person Yoga - no experience needed",
       "url": "https://www.va.gov/fayetteville-arkansas-health-care/events/88497"
+    },
+    {
+      "id": "va-gov-76222-2027-01-25",
+      "title": "Legal Clinic to assist Veterans with civil legal issues and questions",
+      "date": "2027-01-25",
+      "time": "8:30 AM – 10:30 AM ET",
+      "venue": "Dayton VA Medical Center, Building 409, 1st Floor (Homeless Programs Office)",
+      "street": "4100 West Third Street",
+      "city": "Dayton",
+      "state": "OH",
+      "zip": "45428",
+      "lat": 39.74,
+      "lng": -84.26,
+      "summary": "The University of Dayton, School of Law, will provide a legal clinic to assist Veterans with civil legal issues and questions. Walk-ins are welcome on a first come, first served basis.",
+      "url": "https://www.va.gov/dayton-health-care/events/76222"
     },
     {
       "id": "va-gov-67872-2027-01-25",
@@ -3393,6 +3576,20 @@
       "url": "https://www.va.gov/wilmington-health-care/events/93548"
     },
     {
+      "id": "va-gov-93900-2027-01-27",
+      "title": "Wednesday Veteran Weekly Produce Giveaway",
+      "date": "2027-01-27",
+      "time": "12:00 PM – 1:00 PM PT",
+      "venue": "West Los Angeles VA Medical Center, Wadsworth Theater",
+      "street": "11301 Wilshire Boulevard",
+      "city": "Los Angeles",
+      "state": "CA",
+      "zip": "90073",
+      "lat": 34.06,
+      "lng": -118.46,
+      "url": "https://www.va.gov/greater-los-angeles-health-care/events/93900"
+    },
+    {
       "id": "va-gov-93677-2027-01-27",
       "title": "Women Veterans Resource Day (Quartzsite)",
       "date": "2027-01-27",
@@ -3547,6 +3744,21 @@
       "url": "https://discover.va.gov/events/dodge-city-winter-expo/"
     },
     {
+      "id": "va-4531",
+      "title": "End of Life Planning, PACT ACT and Enrollment Fair",
+      "date": "2027-01-29",
+      "time": "11:00 AM – 4:00 PM MT",
+      "venue": "Ysleta Del Sur Pueblo Community Health Clinic",
+      "street": "9473 Socorro Road",
+      "city": "El Paso",
+      "state": "TX",
+      "zip": "79907",
+      "lat": 31.68242,
+      "lng": -106.3187,
+      "summary": "Veterans and their families will be able to register for VA health benefits, submit and or follow up on a PACT ACT Claim, meet with El Paso VA and Veteran organizations to address any questions.",
+      "url": "https://discover.va.gov/events/end-of-life-planning-pact-act-and-enrollment-fair/"
+    },
+    {
       "id": "va-gov-85364-2027-01-29",
       "title": "Free Legal Clinic for Veterans & Family Members",
       "date": "2027-01-29",
@@ -3559,6 +3771,20 @@
       "lat": 29.71,
       "lng": -95.4,
       "url": "https://www.va.gov/houston-health-care/events/85364"
+    },
+    {
+      "id": "va-gov-93899-2027-01-29",
+      "title": "Friday Veteran Produce Giveaway",
+      "date": "2027-01-29",
+      "time": "11:00 AM – 1:00 PM PT",
+      "venue": "West Los Angeles VA Medical Center, Wadsworth Theater",
+      "street": "11301 Wilshire Boulevard",
+      "city": "Los Angeles",
+      "state": "CA",
+      "zip": "90073",
+      "lat": 34.06,
+      "lng": -118.46,
+      "url": "https://www.va.gov/greater-los-angeles-health-care/events/93899"
     },
     {
       "id": "va-gov-60751-2027-01-29",
@@ -4271,6 +4497,21 @@
       "city": "Mansfield",
       "state": "OH",
       "url": "https://www.va.gov/central-ohio-health-care/events/93807"
+    },
+    {
+      "id": "va-gov-93879-2027-02-10",
+      "title": "Introduction to Whole Health",
+      "date": "2027-02-10",
+      "time": "1:00 PM – 3:00 PM ET",
+      "venue": "Coatesville VA Medical Center, Building 4, Room B03",
+      "street": "1400 Black Horse Hill Road",
+      "city": "Coatesville",
+      "state": "PA",
+      "zip": "19320",
+      "lat": 39.96,
+      "lng": -75.83,
+      "summary": "Looking for a different way to approach your health care?",
+      "url": "https://www.va.gov/coatesville-health-care/events/93879"
     },
     {
       "id": "va-gov-46638-2027-02-10",
@@ -5519,19 +5760,19 @@
       "url": "https://www.va.gov/southern-nevada-health-care/events/60751"
     },
     {
-      "id": "va-gov-93779-2027-02-26",
+      "id": "va-4528",
       "title": "VA Connect: Your Next Mission",
       "date": "2027-02-26",
       "time": "10:00 AM – 12:00 PM PT",
-      "venue": "North Las Vegas VA Medical Center, Auditorium",
+      "venue": "North Las Vegas VA Medical Center",
       "street": "6900 North Pecos Road",
       "city": "North Las Vegas",
       "state": "NV",
       "zip": "89086",
-      "lat": 36.28,
-      "lng": -115.11,
-      "summary": "Join us for an informational session and resources for transitioning service members and Veterans considering the VA for healthcare.",
-      "url": "https://www.va.gov/southern-nevada-health-care/events/93779"
+      "lat": 36.28549,
+      "lng": -115.09388,
+      "summary": "VA Southern Nevada Healthcare System hosts quarterly education seminars featuring different services available for Veterans. The events are hosted online and in-person. This quarter’s theme is healthcare transition and will feature an educational briefing from the…",
+      "url": "https://discover.va.gov/events/va-connect-your-next-mission/"
     },
     {
       "id": "va-gov-56659-2027-02-26",
@@ -5599,6 +5840,20 @@
       "lng": -97.07951,
       "summary": "Oklahoma City VA hosts Ponca City, OK community engagement event WHAT: The VA Oklahoma City Health Care System will host a PACT Act Community Engagement event to inform Veterans about the VA benefits they earned through their service. VA staff will be available to discuss…",
       "url": "https://discover.va.gov/events/ponca-city-ok-community-engagement-event/"
+    },
+    {
+      "id": "va-4529",
+      "title": "Welcome Home Vietnam Veterans",
+      "date": "2027-03-24",
+      "time": "1:30 PM – 3:00 PM CT",
+      "street": "11002 West Park Place",
+      "city": "Milwaukee",
+      "state": "WI",
+      "zip": "53224",
+      "lat": 43.1507,
+      "lng": -88.0506,
+      "summary": "Honoring character, courage, and never forgetting. Please join Horizon Home Care and Hospice in saying thank you to our Vietnam Veterans. Wednesday March 24th from 1:30 PM/CST – 3:00 PM/CST. Please RSVP by Wednesday March 10th using the QR code or call 1-414-586-8383. See QR…",
+      "url": "https://discover.va.gov/events/welcome-home-vietnam-veterans-2/"
     },
     {
       "id": "va-4472",
@@ -5704,7 +5959,7 @@
       "url": "https://discover.va.gov/events/va-providence-summer-vetconnect/"
     }
   ],
-  "vaEventsUpdatedAt": "2026-12-29T13:27:19.216Z",
+  "vaEventsUpdatedAt": "2026-12-30T12:44:03.192Z",
   "vaEventsSource": "https://discover.va.gov/events/wp-json/wp/v2/events",
   "vaEventsSources": [
     "https://discover.va.gov/events/wp-json/wp/v2/events",
