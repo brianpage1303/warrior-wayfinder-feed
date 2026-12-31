@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-30T12:44:03.192Z",
+  "generatedAt": "2026-12-31T12:58:58.349Z",
   "events": [
     {
       "id": "vhv-cal-10000338-2026-12-31",
@@ -1049,87 +1049,6 @@
     }
   ],
   "vaEvents": [
-    {
-      "id": "va-gov-89835-2026-12-30",
-      "title": "Emotional Resilience Group",
-      "date": "2026-12-30",
-      "time": "1:00 PM – 2:00 PM ET",
-      "venue": "James H. Quillen Department of Veterans Affairs Medical Center, Building 160, Room N304",
-      "street": "Corner of Lamont Street and Veterans Way",
-      "city": "Mountain Home",
-      "state": "TN",
-      "zip": "37684",
-      "lat": 36.45,
-      "lng": -81.82,
-      "summary": "A four-week program designed to strengthen one's ability to recover and remain steady during emotionally challenging circumstances. Topics include Distress Tolerance, Thought Patterns, and Forgiveness & Compassion.",
-      "url": "https://www.va.gov/mountain-home-health-care/events/89835"
-    },
-    {
-      "id": "va-gov-93671-2026-12-30",
-      "title": "Focus Groups for Women Veterans",
-      "date": "2026-12-30",
-      "time": "11:00 AM – 12:00 PM ET",
-      "venue": "Chalmers P. Wylie Veterans Outpatient Clinic, All sessions are virtual",
-      "street": "420 North James Road",
-      "city": "Columbus",
-      "state": "OH",
-      "zip": "43219",
-      "lat": 40.01,
-      "lng": -82.92,
-      "url": "https://www.va.gov/central-ohio-health-care/events/93671"
-    },
-    {
-      "id": "va-gov-88717-2026-12-30",
-      "title": "Honest Open Proud",
-      "date": "2026-12-30",
-      "time": "11:00 AM – 12:00 PM PT",
-      "venue": "Valor Crossing",
-      "street": "7500 St Patrick Way Apt# 225",
-      "city": "Dublin",
-      "state": "CA",
-      "summary": "Peer Support Specialist \"HOP\" group in partnership with suicide prevention",
-      "url": "https://www.va.gov/palo-alto-health-care/events/88717"
-    },
-    {
-      "id": "va-gov-80764-2026-12-30",
-      "title": "Mobile medical outreach for Veterans - Santa Cruz",
-      "date": "2026-12-30",
-      "time": "9:30 AM – 2:30 PM PT",
-      "venue": "Santa Cruz Veterans Memorial Building",
-      "street": "846 Front St",
-      "city": "Santa Cruz",
-      "state": "CA",
-      "url": "https://www.va.gov/palo-alto-health-care/events/80764"
-    },
-    {
-      "id": "va-gov-92445-2026-12-30",
-      "title": "My HealtheVet Pop Up Event",
-      "date": "2026-12-30",
-      "time": "9:00 AM – 1:30 PM ET",
-      "venue": "Indian River VA Clinic",
-      "street": "777 37th Street, Building A, suite 101; Building B, suite 104; Building C, suite 105",
-      "city": "Vero Beach",
-      "state": "FL",
-      "zip": "32960",
-      "lat": 27.64,
-      "lng": -80.4,
-      "url": "https://www.va.gov/west-palm-beach-health-care/events/92445"
-    },
-    {
-      "id": "va-gov-48451-2026-12-30",
-      "title": "Relax and Paint",
-      "date": "2026-12-30",
-      "time": "2:00 PM – 3:00 PM CT",
-      "venue": "Tuscaloosa VA Medical Center, BLDG 63, RM 6 (Resource Center)",
-      "street": "3701 Loop Road East",
-      "city": "Tuscaloosa",
-      "state": "AL",
-      "zip": "35404",
-      "lat": 33.22,
-      "lng": -87.48,
-      "summary": "Decompress and get a painting lesson!",
-      "url": "https://www.va.gov/tuscaloosa-health-care/events/48451"
-    },
     {
       "id": "va-gov-86303-2026-12-31",
       "title": "Breastfeeding Support “Baby Café” (Floyd Lindstrom)",
@@ -5812,6 +5731,21 @@
       "url": "https://www.va.gov/erie-health-care/events/93667"
     },
     {
+      "id": "va-gov-88497-2027-03-01",
+      "title": "In-Person Veteran Yoga Class",
+      "date": "2027-03-01",
+      "time": "10:00 AM – 11:30 AM CT",
+      "venue": "Fayetteville VA Medical Center, Mental Health Building 44, Room 245",
+      "street": "1100 North College Avenue",
+      "city": "Fayetteville",
+      "state": "AR",
+      "zip": "72703",
+      "lat": 36.12,
+      "lng": -94.04,
+      "summary": "In-person Yoga - no experience needed",
+      "url": "https://www.va.gov/fayetteville-arkansas-health-care/events/88497"
+    },
+    {
       "id": "va-4340",
       "title": "Middletown VA Clinic VetConnect",
       "date": "2027-03-17",
@@ -5959,7 +5893,7 @@
       "url": "https://discover.va.gov/events/va-providence-summer-vetconnect/"
     }
   ],
-  "vaEventsUpdatedAt": "2026-12-30T12:44:03.192Z",
+  "vaEventsUpdatedAt": "2026-12-31T12:58:58.349Z",
   "vaEventsSource": "https://discover.va.gov/events/wp-json/wp/v2/events",
   "vaEventsSources": [
     "https://discover.va.gov/events/wp-json/wp/v2/events",
