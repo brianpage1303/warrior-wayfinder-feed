@@ -1,22 +1,7 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-31T12:58:58.349Z",
+  "generatedAt": "2027-01-01T13:32:29.270Z",
   "events": [
-    {
-      "id": "vhv-cal-10000338-2026-12-31",
-      "title": "Vets Helping Vets — Weekly Meeting",
-      "orgId": "vets-helping-vets",
-      "orgName": "Vets Helping Vets Greenville",
-      "date": "2026-12-31",
-      "time": "10:00 AM – 11:30 AM",
-      "location": "Elks Lodge, Greenville, 7700 Pelham Rd, Greenville, SC 29615",
-      "description": "You are welcome to join us this Thursday morning, 10:00 am, at the Elks Lodge in Greenville. Thank you for considering us and helping us do great things within our local veteran community. Add to calendar Google Calendar iCalendar Outlook 365 Outlook Live",
-      "url": "https://vhvsc.org/event/weekly-meeting-3/2026-12-31/",
-      "region": "greenville",
-      "lat": 34.86,
-      "lng": -82.3,
-      "isRecurring": true
-    },
     {
       "id": "clemson-cal-27258-2027-01-05",
       "title": "Military Onboarding Spring 2027",
@@ -281,6 +266,21 @@
       "location": "Elks Lodge, Greenville, 7700 Pelham Rd, Greenville, SC 29615",
       "description": "You are welcome to join us this Thursday morning, 10:00 am, at the Elks Lodge in Greenville. Thank you for considering us and helping us do great things within our local veteran community. Add to calendar Google Calendar iCalendar Outlook 365 Outlook Live",
       "url": "https://vhvsc.org/event/weekly-meeting-2/2027-03-25/",
+      "region": "greenville",
+      "lat": 34.86,
+      "lng": -82.3,
+      "isRecurring": true
+    },
+    {
+      "id": "vhv-cal-10000384-2027-04-01",
+      "title": "Vets Helping Vets — Weekly Meeting",
+      "orgId": "vets-helping-vets",
+      "orgName": "Vets Helping Vets Greenville",
+      "date": "2027-04-01",
+      "time": "10:00 AM – 11:30 AM",
+      "location": "Elks Lodge, Greenville, 7700 Pelham Rd, Greenville, SC 29615",
+      "description": "You are welcome to join us this Thursday morning, 10:00 am, at the Elks Lodge in Greenville. Thank you for considering us and helping us do great things within our local veteran community. Add to calendar Google Calendar iCalendar Outlook 365 Outlook Live",
+      "url": "https://vhvsc.org/event/weekly-meeting-4/2027-04-01/",
       "region": "greenville",
       "lat": 34.86,
       "lng": -82.3,
@@ -1050,91 +1050,6 @@
   ],
   "vaEvents": [
     {
-      "id": "va-gov-86303-2026-12-31",
-      "title": "Breastfeeding Support “Baby Café” (Floyd Lindstrom)",
-      "date": "2026-12-31",
-      "time": "11:00 AM – 12:00 PM MT",
-      "venue": "PFC Floyd K. Lindstrom Department of Veterans Affairs Clinic",
-      "street": "3141 Centennial Boulevard",
-      "city": "Colorado Springs",
-      "state": "CO",
-      "zip": "80907",
-      "lat": 38.88,
-      "lng": -104.82,
-      "url": "https://www.va.gov/eastern-colorado-health-care/events/86303"
-    },
-    {
-      "id": "va-gov-86396-2026-12-31",
-      "title": "CalFresh Enrollment Clinic",
-      "date": "2026-12-31",
-      "time": "7:00 AM – 3:30 PM PT",
-      "venue": "West Los Angeles VA Medical Center, Bldg. 500, Room 1613",
-      "street": "11301 Wilshire Boulevard",
-      "city": "Los Angeles",
-      "state": "CA",
-      "zip": "90073",
-      "lat": 34.06,
-      "lng": -118.46,
-      "url": "https://www.va.gov/greater-los-angeles-health-care/events/86396"
-    },
-    {
-      "id": "va-gov-90483-2026-12-31",
-      "title": "Cancer Seminar Series",
-      "date": "2026-12-31",
-      "time": "11:00 AM – 12:00 PM ET",
-      "venue": "Franklin R. Sousley Campus, Bldg. 17, Rm 107",
-      "street": "2250 Leestown Road",
-      "city": "Lexington",
-      "state": "KY",
-      "zip": "40511",
-      "lat": 38.14,
-      "lng": -84.46,
-      "summary": "Cancer Seminar",
-      "url": "https://www.va.gov/lexington-health-care/events/90483"
-    },
-    {
-      "id": "va-gov-85973-2026-12-31",
-      "title": "My Wellness Project – Cheyenne",
-      "date": "2026-12-31",
-      "time": "9:15 AM – 10:15 AM MT",
-      "venue": "Laramie County Library",
-      "street": "2200 Pioneer Ave",
-      "city": "Cheyenne",
-      "state": "WY",
-      "summary": "Peer-led in-person meeting for Veterans who want to improve their health and daily habits",
-      "url": "https://www.va.gov/cheyenne-health-care/events/85973"
-    },
-    {
-      "id": "va-gov-48521-2026-12-31",
-      "title": "Tai Chi",
-      "date": "2026-12-31",
-      "time": "3:00 PM – 4:00 PM CT",
-      "venue": "Tuscaloosa VA Medical Center, BLDG 63 RM 6 (Resource Center)",
-      "street": "3701 Loop Road East",
-      "city": "Tuscaloosa",
-      "state": "AL",
-      "zip": "35404",
-      "lat": 33.22,
-      "lng": -87.48,
-      "summary": "TVAMC Tai Chi Veteran exercise",
-      "url": "https://www.va.gov/tuscaloosa-health-care/events/48521"
-    },
-    {
-      "id": "va-gov-52601-2026-12-31",
-      "title": "Thursday Yoga Class Schedule",
-      "date": "2026-12-31",
-      "time": "1:00 PM – 2:00 PM CT",
-      "venue": "Tuscaloosa VA Medical Center, TVAMC Sports Atrium, Building 137",
-      "street": "3701 Loop Road East",
-      "city": "Tuscaloosa",
-      "state": "AL",
-      "zip": "35404",
-      "lat": 33.22,
-      "lng": -87.48,
-      "summary": "Veteran yoga class",
-      "url": "https://www.va.gov/tuscaloosa-health-care/events/52601"
-    },
-    {
       "id": "va-gov-53791-2027-01-01",
       "title": "Disabled American Veterans (DAV) Chapter 84 Veterans Meeting Event",
       "date": "2027-01-01",
@@ -1247,6 +1162,20 @@
       "lng": -94.04,
       "summary": "In-person Yoga - no experience needed",
       "url": "https://www.va.gov/fayetteville-arkansas-health-care/events/88497"
+    },
+    {
+      "id": "va-gov-93912-2027-01-04",
+      "title": "Resilience Techniques",
+      "date": "2027-01-04",
+      "time": "1:00 PM – 2:00 PM ET",
+      "venue": "Battle Creek VA Medical Center, Building 7, Room 204",
+      "street": "5500 Armstrong Road",
+      "city": "Battle Creek",
+      "state": "MI",
+      "zip": "49037",
+      "lat": 42.33,
+      "lng": -85.25,
+      "url": "https://www.va.gov/battle-creek-health-care/events/93912"
     },
     {
       "id": "va-gov-93617-2027-01-04",
@@ -1415,6 +1344,20 @@
       "url": "https://www.va.gov/wilmington-health-care/events/93542"
     },
     {
+      "id": "va-gov-93910-2027-01-05",
+      "title": "Whole Health Guided Meditation",
+      "date": "2027-01-05",
+      "time": "3:00 PM – 4:00 PM ET",
+      "venue": "Battle Creek VA Medical Center, Building 138 Theatre",
+      "street": "5500 Armstrong Road",
+      "city": "Battle Creek",
+      "state": "MI",
+      "zip": "49037",
+      "lat": 42.33,
+      "lng": -85.25,
+      "url": "https://www.va.gov/battle-creek-health-care/events/93910"
+    },
+    {
       "id": "va-gov-93807-2027-01-06",
       "title": "Adaptive Sports Connection - Veterans Winter Sports",
       "date": "2027-01-06",
@@ -1438,6 +1381,17 @@
       "lng": -106.70416,
       "summary": "We invite all Veterans, their families and caregivers to learn more about VA Health Care, Veterans Benefits, other VA Resources, and sign Veterans to our healthcare system.",
       "url": "https://discover.va.gov/events/bosque-farms-community-center-veteran-outreach-7/"
+    },
+    {
+      "id": "va-gov-80764-2027-01-06",
+      "title": "Mobile medical outreach for Veterans - Santa Cruz",
+      "date": "2027-01-06",
+      "time": "9:30 AM – 2:30 PM PT",
+      "venue": "Santa Cruz Veterans Memorial Building",
+      "street": "846 Front Street",
+      "city": "Santa Cruz",
+      "state": "CA",
+      "url": "https://www.va.gov/palo-alto-health-care/events/80764"
     },
     {
       "id": "va-gov-93900-2027-01-06",
@@ -1794,6 +1748,31 @@
       "url": "https://www.va.gov/fayetteville-arkansas-health-care/events/88497"
     },
     {
+      "id": "va-gov-93925-2027-01-11",
+      "title": "Mobile Medical Outreach for Veterans - San Carlos",
+      "date": "2027-01-11",
+      "time": "9:30 AM – 2:30 PM PT",
+      "venue": "Extended Stay America Suites",
+      "street": "3 Circle Star Way",
+      "city": "San Carlos",
+      "state": "CA",
+      "url": "https://www.va.gov/palo-alto-health-care/events/93925"
+    },
+    {
+      "id": "va-gov-93912-2027-01-11",
+      "title": "Resilience Techniques",
+      "date": "2027-01-11",
+      "time": "1:00 PM – 2:00 PM ET",
+      "venue": "Battle Creek VA Medical Center, Building 7, Room 204",
+      "street": "5500 Armstrong Road",
+      "city": "Battle Creek",
+      "state": "MI",
+      "zip": "49037",
+      "lat": 42.33,
+      "lng": -85.25,
+      "url": "https://www.va.gov/battle-creek-health-care/events/93912"
+    },
+    {
       "id": "va-gov-93554-2027-01-11",
       "title": "VETERAN INFORMATION SESSION",
       "date": "2027-01-11",
@@ -1974,6 +1953,17 @@
       "url": "https://www.va.gov/southern-arizona-health-care/events/93655"
     },
     {
+      "id": "va-gov-88957-2027-01-12",
+      "title": "Mobile Medical Outreach for Veterans - Watsonville",
+      "date": "2027-01-12",
+      "time": "9:30 AM – 2:30 PM PT",
+      "venue": "Watsonville Veterans Memorial Building",
+      "street": "215 E Beach Street",
+      "city": "Watsonville",
+      "state": "CA",
+      "url": "https://www.va.gov/palo-alto-health-care/events/88957"
+    },
+    {
       "id": "va-gov-93481-2027-01-12",
       "title": "New Year, WHOLE You - Colorado Springs",
       "date": "2027-01-12",
@@ -2031,6 +2021,20 @@
       "url": "https://www.va.gov/washington-dc-health-care/events/74301"
     },
     {
+      "id": "va-gov-93910-2027-01-12",
+      "title": "Whole Health Guided Meditation",
+      "date": "2027-01-12",
+      "time": "3:00 PM – 4:00 PM ET",
+      "venue": "Battle Creek VA Medical Center, Building 138 Theatre",
+      "street": "5500 Armstrong Road",
+      "city": "Battle Creek",
+      "state": "MI",
+      "zip": "49037",
+      "lat": 42.33,
+      "lng": -85.25,
+      "url": "https://www.va.gov/battle-creek-health-care/events/93910"
+    },
+    {
       "id": "va-gov-93807-2027-01-13",
       "title": "Adaptive Sports Connection - Veterans Winter Sports",
       "date": "2027-01-13",
@@ -2084,6 +2088,17 @@
       "lng": -94.53,
       "summary": "The Linwood Mobile Food Pantry will take place on the second Wednesday of the month, from 1 p.m. to 3 p.m. Please drive to the west side of the COVID tent (South of the main hospital) & follow directions from the volunteers.",
       "url": "https://www.va.gov/kansas-city-health-care/events/46638"
+    },
+    {
+      "id": "va-gov-80764-2027-01-13",
+      "title": "Mobile medical outreach for Veterans - Santa Cruz",
+      "date": "2027-01-13",
+      "time": "9:30 AM – 2:30 PM PT",
+      "venue": "Santa Cruz Veterans Memorial Building",
+      "street": "846 Front Street",
+      "city": "Santa Cruz",
+      "state": "CA",
+      "url": "https://www.va.gov/palo-alto-health-care/events/80764"
     },
     {
       "id": "va-gov-93703-2027-01-13",
@@ -2471,6 +2486,17 @@
       "url": "https://www.va.gov/greater-los-angeles-health-care/events/93896"
     },
     {
+      "id": "va-gov-88960-2027-01-15",
+      "title": "Mobile Medical Outreach for Veterans - Gilroy",
+      "date": "2027-01-15",
+      "time": "9:30 AM – 2:30 PM PT",
+      "venue": "Gilroy Veterans Memorial Building",
+      "street": "74 W 6th Street",
+      "city": "Gilroy",
+      "state": "CA",
+      "url": "https://www.va.gov/palo-alto-health-care/events/88960"
+    },
+    {
       "id": "va-gov-89430-2027-01-15",
       "title": "Veteran Connection Cafe Rochester",
       "date": "2027-01-15",
@@ -2539,6 +2565,20 @@
       "lng": -94.04,
       "summary": "In-person Yoga - no experience needed",
       "url": "https://www.va.gov/fayetteville-arkansas-health-care/events/88497"
+    },
+    {
+      "id": "va-gov-93912-2027-01-18",
+      "title": "Resilience Techniques",
+      "date": "2027-01-18",
+      "time": "1:00 PM – 2:00 PM ET",
+      "venue": "Battle Creek VA Medical Center, Building 7, Room 204",
+      "street": "5500 Armstrong Road",
+      "city": "Battle Creek",
+      "state": "MI",
+      "zip": "49037",
+      "lat": 42.33,
+      "lng": -85.25,
+      "url": "https://www.va.gov/battle-creek-health-care/events/93912"
     },
     {
       "id": "va-gov-90743-2027-01-19",
@@ -2667,6 +2707,20 @@
       "url": "https://www.va.gov/houston-health-care/events/85363"
     },
     {
+      "id": "va-gov-93919-2027-01-19",
+      "title": "Living Better With Tinnitus",
+      "date": "2027-01-19",
+      "time": "11:00 AM – 12:00 PM ET",
+      "venue": "Wyoming VA Clinic, Audiology",
+      "street": "5838 Metro Way Southwest",
+      "city": "Wyoming",
+      "state": "MI",
+      "zip": "49519",
+      "lat": 42.9,
+      "lng": -85.72,
+      "url": "https://www.va.gov/battle-creek-health-care/events/93919"
+    },
+    {
       "id": "va-gov-93428-2027-01-19",
       "title": "Mugs and Muffins for the Soul - Quarterly Women Veterans Group",
       "date": "2027-01-19",
@@ -2735,6 +2789,20 @@
       "url": "https://www.va.gov/wilmington-health-care/events/93540"
     },
     {
+      "id": "va-gov-93910-2027-01-19",
+      "title": "Whole Health Guided Meditation",
+      "date": "2027-01-19",
+      "time": "3:00 PM – 4:00 PM ET",
+      "venue": "Battle Creek VA Medical Center, Building 138 Theatre",
+      "street": "5500 Armstrong Road",
+      "city": "Battle Creek",
+      "state": "MI",
+      "zip": "49037",
+      "lat": 42.33,
+      "lng": -85.25,
+      "url": "https://www.va.gov/battle-creek-health-care/events/93910"
+    },
+    {
       "id": "va-gov-93807-2027-01-20",
       "title": "Adaptive Sports Connection - Veterans Winter Sports",
       "date": "2027-01-20",
@@ -2744,6 +2812,17 @@
       "city": "Mansfield",
       "state": "OH",
       "url": "https://www.va.gov/central-ohio-health-care/events/93807"
+    },
+    {
+      "id": "va-gov-80764-2027-01-20",
+      "title": "Mobile medical outreach for Veterans - Santa Cruz",
+      "date": "2027-01-20",
+      "time": "9:30 AM – 2:30 PM PT",
+      "venue": "Santa Cruz Veterans Memorial Building",
+      "street": "846 Front Street",
+      "city": "Santa Cruz",
+      "state": "CA",
+      "url": "https://www.va.gov/palo-alto-health-care/events/80764"
     },
     {
       "id": "va-gov-93483-2027-01-20",
@@ -3217,7 +3296,7 @@
       "date": "2027-01-24",
       "time": "8:00 AM – 4:00 PM ChT",
       "venue": "Saipan VA Clinic",
-      "street": "Marina Heights Business Park - Garapan, Medical Associates of the Pacific, MH-II Building Suite 100 and 206",
+      "street": "Marina Heights Business Park - Garapan, Medical Associates of the Pacific, MH-II Building Suite 100",
       "city": "Saipan",
       "state": "MP",
       "zip": "96950",
@@ -3253,6 +3332,31 @@
       "lng": -84.26,
       "summary": "The University of Dayton, School of Law, will provide a legal clinic to assist Veterans with civil legal issues and questions. Walk-ins are welcome on a first come, first served basis.",
       "url": "https://www.va.gov/dayton-health-care/events/76222"
+    },
+    {
+      "id": "va-gov-93926-2027-01-25",
+      "title": "Mobile Medical Outreach for Veterans - San Carlos",
+      "date": "2027-01-25",
+      "time": "9:30 AM – 2:30 PM PT",
+      "venue": "Extended Stay America Suites",
+      "street": "3 Circle Star Way",
+      "city": "San Carlos",
+      "state": "CA",
+      "url": "https://www.va.gov/palo-alto-health-care/events/93926"
+    },
+    {
+      "id": "va-gov-93912-2027-01-25",
+      "title": "Resilience Techniques",
+      "date": "2027-01-25",
+      "time": "1:00 PM – 2:00 PM ET",
+      "venue": "Battle Creek VA Medical Center, Building 7, Room 204",
+      "street": "5500 Armstrong Road",
+      "city": "Battle Creek",
+      "state": "MI",
+      "zip": "49037",
+      "lat": 42.33,
+      "lng": -85.25,
+      "url": "https://www.va.gov/battle-creek-health-care/events/93912"
     },
     {
       "id": "va-gov-67872-2027-01-25",
@@ -3425,6 +3529,20 @@
       "url": "https://www.va.gov/tuscaloosa-health-care/events/52583"
     },
     {
+      "id": "va-gov-93910-2027-01-26",
+      "title": "Whole Health Guided Meditation",
+      "date": "2027-01-26",
+      "time": "3:00 PM – 4:00 PM ET",
+      "venue": "Battle Creek VA Medical Center, Building 138 Theatre",
+      "street": "5500 Armstrong Road",
+      "city": "Battle Creek",
+      "state": "MI",
+      "zip": "49037",
+      "lat": 42.33,
+      "lng": -85.25,
+      "url": "https://www.va.gov/battle-creek-health-care/events/93910"
+    },
+    {
       "id": "va-gov-93807-2027-01-27",
       "title": "Adaptive Sports Connection - Veterans Winter Sports",
       "date": "2027-01-27",
@@ -3434,6 +3552,17 @@
       "city": "Mansfield",
       "state": "OH",
       "url": "https://www.va.gov/central-ohio-health-care/events/93807"
+    },
+    {
+      "id": "va-gov-80764-2027-01-27",
+      "title": "Mobile medical outreach for Veterans - Santa Cruz",
+      "date": "2027-01-27",
+      "time": "9:30 AM – 2:30 PM PT",
+      "venue": "Santa Cruz Veterans Memorial Building",
+      "street": "846 Front Street",
+      "city": "Santa Cruz",
+      "state": "CA",
+      "url": "https://www.va.gov/palo-alto-health-care/events/80764"
     },
     {
       "id": "va-gov-48451-2027-01-27",
@@ -3936,6 +4065,17 @@
       "lng": -81.82,
       "summary": "Instructions to complete the hands-on skills training on the Voice Assisted Manikin CPR Carts.",
       "url": "https://www.va.gov/mountain-home-health-care/events/80774"
+    },
+    {
+      "id": "va-gov-80764-2027-02-03",
+      "title": "Mobile medical outreach for Veterans - Santa Cruz",
+      "date": "2027-02-03",
+      "time": "9:30 AM – 2:30 PM PT",
+      "venue": "Santa Cruz Veterans Memorial Building",
+      "street": "846 Front Street",
+      "city": "Santa Cruz",
+      "state": "CA",
+      "url": "https://www.va.gov/palo-alto-health-care/events/80764"
     },
     {
       "id": "va-gov-84730-2027-02-03",
@@ -4462,6 +4602,17 @@
       "url": "https://www.va.gov/houston-health-care/events/93659"
     },
     {
+      "id": "va-gov-80764-2027-02-10",
+      "title": "Mobile medical outreach for Veterans - Santa Cruz",
+      "date": "2027-02-10",
+      "time": "9:30 AM – 2:30 PM PT",
+      "venue": "Santa Cruz Veterans Memorial Building",
+      "street": "846 Front Street",
+      "city": "Santa Cruz",
+      "state": "CA",
+      "url": "https://www.va.gov/palo-alto-health-care/events/80764"
+    },
+    {
       "id": "va-gov-93703-2027-02-10",
       "title": "Monthly Resource Fair",
       "date": "2027-02-10",
@@ -4905,6 +5056,20 @@
       "url": "https://www.va.gov/houston-health-care/events/85363"
     },
     {
+      "id": "va-gov-93919-2027-02-16",
+      "title": "Living Better With Tinnitus",
+      "date": "2027-02-16",
+      "time": "11:00 AM – 12:00 PM ET",
+      "venue": "Wyoming VA Clinic, Audiology",
+      "street": "5838 Metro Way Southwest",
+      "city": "Wyoming",
+      "state": "MI",
+      "zip": "49519",
+      "lat": 42.9,
+      "lng": -85.72,
+      "url": "https://www.va.gov/battle-creek-health-care/events/93919"
+    },
+    {
       "id": "va-gov-93504-2027-02-16",
       "title": "Perry County \"Let's Talk\"",
       "date": "2027-02-16",
@@ -4979,6 +5144,17 @@
       "lng": -98.67545,
       "summary": "Oklahoma City VA hosts Alva, OK community engagement event WHAT: The VA Oklahoma City Health Care System will host a PACT Act Community Engagement event to inform Veterans about the VA benefits they earned through their service. VA staff will be available to discuss Veterans’…",
       "url": "https://discover.va.gov/events/alva-ok-community-engagement-event/"
+    },
+    {
+      "id": "va-gov-80764-2027-02-17",
+      "title": "Mobile medical outreach for Veterans - Santa Cruz",
+      "date": "2027-02-17",
+      "time": "9:30 AM – 2:30 PM PT",
+      "venue": "Santa Cruz Veterans Memorial Building",
+      "street": "846 Front Street",
+      "city": "Santa Cruz",
+      "state": "CA",
+      "url": "https://www.va.gov/palo-alto-health-care/events/80764"
     },
     {
       "id": "va-gov-90738-2027-02-17",
@@ -5404,6 +5580,17 @@
       "url": "https://www.va.gov/central-ohio-health-care/events/93807"
     },
     {
+      "id": "va-gov-80764-2027-02-24",
+      "title": "Mobile medical outreach for Veterans - Santa Cruz",
+      "date": "2027-02-24",
+      "time": "9:30 AM – 2:30 PM PT",
+      "venue": "Santa Cruz Veterans Memorial Building",
+      "street": "846 Front Street",
+      "city": "Santa Cruz",
+      "state": "CA",
+      "url": "https://www.va.gov/palo-alto-health-care/events/80764"
+    },
+    {
       "id": "va-gov-92784-2027-02-24",
       "title": "National Veterans Creative Arts Competition",
       "date": "2027-02-24",
@@ -5746,6 +5933,90 @@
       "url": "https://www.va.gov/fayetteville-arkansas-health-care/events/88497"
     },
     {
+      "id": "va-gov-59443-2027-03-02",
+      "title": "Connect the Vets - 1st Tuesday",
+      "date": "2027-03-02",
+      "time": "9:00 AM – 11:00 AM PT",
+      "venue": "Jennifer Moreno Department of Veterans Affairs Medical Center, Room 1525, First Floor",
+      "street": "3350 La Jolla Village Drive",
+      "city": "San Diego",
+      "state": "CA",
+      "zip": "92161",
+      "lat": 32.87,
+      "lng": -117.23,
+      "summary": "You're not alone - We've got your back!",
+      "url": "https://www.va.gov/san-diego-health-care/events/59443"
+    },
+    {
+      "id": "va-gov-93740-2027-03-02",
+      "title": "Conway VetTogether: Veteran Coffee Social",
+      "date": "2027-03-02",
+      "time": "10:00 AM – 11:15 AM ET",
+      "venue": "Gibson Center",
+      "street": "14 Grove St.",
+      "city": "Conway",
+      "state": "NH",
+      "summary": "Come for the coffee, stay for the connections!",
+      "url": "https://www.va.gov/manchester-health-care/events/93740"
+    },
+    {
+      "id": "va-gov-77152-2027-03-02",
+      "title": "Diabetes Self-Management Education and Support (DSMES)",
+      "date": "2027-03-02",
+      "time": "10:00 AM – 12:00 PM ET",
+      "venue": "James H. Quillen Department of Veterans Affairs Medical Center, Building 160, Second Floor, Room N234",
+      "street": "Corner of Lamont Street and Veterans Way",
+      "city": "Mountain Home",
+      "state": "TN",
+      "zip": "37684",
+      "lat": 36.45,
+      "lng": -81.82,
+      "summary": "This group class is offered most Tuesday mornings at Mountain Home. Ask your primary care provider for a referral to the diabetes team!",
+      "url": "https://www.va.gov/mountain-home-health-care/events/77152"
+    },
+    {
+      "id": "va-gov-85363-2027-03-02",
+      "title": "Legal Assistance for Veterans and Dependents",
+      "date": "2027-03-02",
+      "time": "8:00 AM – 2:00 PM CT",
+      "venue": "Michael E. DeBakey Department of Veterans Affairs Medical Center, Building 108A, first floor",
+      "street": "2002 Holcombe Boulevard",
+      "city": "Houston",
+      "state": "TX",
+      "zip": "77030",
+      "lat": 29.71,
+      "lng": -95.4,
+      "url": "https://www.va.gov/houston-health-care/events/85363"
+    },
+    {
+      "id": "va-gov-92773-2027-03-02",
+      "title": "Song Ministry",
+      "date": "2027-03-02",
+      "time": "12:00 PM – 12:30 PM ET",
+      "venue": "Joseph Maxwell Cleland Atlanta VA Medical Center, Chapel",
+      "street": "1670 Clairmont Road",
+      "city": "Decatur",
+      "state": "GA",
+      "zip": "30033",
+      "lat": 33.81,
+      "lng": -84.28,
+      "url": "https://www.va.gov/atlanta-health-care/events/92773"
+    },
+    {
+      "id": "va-gov-52583-2027-03-02",
+      "title": "Tuesday Yoga Class Schedule",
+      "date": "2027-03-02",
+      "time": "11:00 AM – 12:00 PM CT",
+      "venue": "Tuscaloosa VA Medical Center, TVAMC Sports Atrium, Building 137",
+      "street": "3701 Loop Road East",
+      "city": "Tuscaloosa",
+      "state": "AL",
+      "zip": "35404",
+      "lat": 33.22,
+      "lng": -87.48,
+      "url": "https://www.va.gov/tuscaloosa-health-care/events/52583"
+    },
+    {
       "id": "va-4340",
       "title": "Middletown VA Clinic VetConnect",
       "date": "2027-03-17",
@@ -5893,7 +6164,7 @@
       "url": "https://discover.va.gov/events/va-providence-summer-vetconnect/"
     }
   ],
-  "vaEventsUpdatedAt": "2026-12-31T12:58:58.349Z",
+  "vaEventsUpdatedAt": "2027-01-01T13:32:29.270Z",
   "vaEventsSource": "https://discover.va.gov/events/wp-json/wp/v2/events",
   "vaEventsSources": [
     "https://discover.va.gov/events/wp-json/wp/v2/events",
