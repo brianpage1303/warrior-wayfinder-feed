@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2027-01-01T13:32:29.270Z",
+  "generatedAt": "2027-01-02T12:05:04.645Z",
   "events": [
     {
       "id": "clemson-cal-27258-2027-01-05",
@@ -1049,105 +1049,6 @@
     }
   ],
   "vaEvents": [
-    {
-      "id": "va-gov-53791-2027-01-01",
-      "title": "Disabled American Veterans (DAV) Chapter 84 Veterans Meeting Event",
-      "date": "2027-01-01",
-      "time": "5:30 PM – 8:30 PM CT",
-      "venue": "Chicago South Elks Club",
-      "street": "4428 W. Midlothian Turnpike",
-      "city": "Crestwood",
-      "state": "IL",
-      "url": "https://www.va.gov/chicago-health-care/events/53791"
-    },
-    {
-      "id": "va-gov-62367-2027-01-01",
-      "title": "Disabled American Veterans (DAV) Chapter 84 Veterans Meeting Event",
-      "date": "2027-01-01",
-      "time": "5:30 PM – 8:30 PM CT",
-      "venue": "Chicago South Elks Club",
-      "street": "4428 W. Midlothian Turnpike",
-      "city": "Crestwood",
-      "state": "IL",
-      "url": "https://www.va.gov/outreach-and-events/events/62367"
-    },
-    {
-      "id": "va-gov-47603-2027-01-01",
-      "title": "Free legal advice for low income U.S. Vets and their spouses",
-      "date": "2027-01-01",
-      "time": "1:30 PM – 3:30 PM CT",
-      "venue": "Dallas VA Medical Center, Dallas VA Medical Center Room 101, Learning Center, Building 74 Spinal Cord Injury Center",
-      "street": "4500 South Lancaster Road",
-      "city": "Dallas",
-      "state": "TX",
-      "zip": "75216",
-      "lat": 32.71,
-      "lng": -96.78,
-      "url": "https://www.va.gov/north-texas-health-care/events/47603"
-    },
-    {
-      "id": "va-gov-85364-2027-01-01",
-      "title": "Free Legal Clinic for Veterans & Family Members",
-      "date": "2027-01-01",
-      "time": "1:00 PM – 3:30 PM CT",
-      "venue": "Michael E. DeBakey Department of Veterans Affairs Medical Center, Building 108A – Steps from the main medical center entrance",
-      "street": "2002 Holcombe Boulevard",
-      "city": "Houston",
-      "state": "TX",
-      "zip": "77030",
-      "lat": 29.71,
-      "lng": -95.4,
-      "url": "https://www.va.gov/houston-health-care/events/85364"
-    },
-    {
-      "id": "va-gov-60751-2027-01-01",
-      "title": "Grief Group years 55 and over",
-      "date": "2027-01-01",
-      "time": "9:30 AM – 10:30 AM PT",
-      "venue": "North Las Vegas VA Medical Center, Mental Health Building",
-      "street": "6900 North Pecos Road",
-      "city": "North Las Vegas",
-      "state": "NV",
-      "zip": "89086",
-      "lat": 36.28,
-      "lng": -115.11,
-      "summary": "Grief Group for grieving Veterans ages 55 and over, Mental Health, VA Southern Nevada Healthcare System",
-      "url": "https://www.va.gov/southern-nevada-health-care/events/60751"
-    },
-    {
-      "id": "va-4514",
-      "title": "Join the VA for the Annual Coney Island Polar Bear Plunge!",
-      "date": "2027-01-01",
-      "time": "11:30 AM – 1:00 PM ET",
-      "city": "New York",
-      "state": "NY",
-      "zip": "11224",
-      "lat": 40.72357,
-      "lng": -73.72679,
-      "summary": "Join the VA for the Annual Coney Island Polar Bear Plunge! Start the new year with a splash! Veterans, staff, families, and supporters are invited to join the VA at the Polar Bear Plunge in Coney Island on January 1st. 📍 Location: Coney Island Beach 🕚 Meet-Up Time: 11:30 AM…",
-      "url": "https://discover.va.gov/events/join-the-va-for-the-annual-coney-island-polar-bear-plunge/"
-    },
-    {
-      "id": "va-gov-93601-2027-01-01",
-      "title": "Polar Bear Plunge",
-      "date": "2027-01-01",
-      "time": "12:00 PM – 1:00 PM ET",
-      "street": "200 Mclean Ave",
-      "city": "Staten Island",
-      "state": "NY",
-      "url": "https://www.va.gov/new-york-harbor-health-care/events/93601"
-    },
-    {
-      "id": "va-gov-56659-2027-01-01",
-      "title": "Veterans Coffee Break with Southside Strong",
-      "date": "2027-01-01",
-      "time": "9:00 AM – 11:00 AM CT",
-      "venue": "Blue Door Neighborhood Center (Pullman Location)",
-      "street": "756 E 111 St.",
-      "city": "Chicago",
-      "state": "IL",
-      "url": "https://www.va.gov/chicago-health-care/events/56659"
-    },
     {
       "id": "va-gov-88497-2027-01-04",
       "title": "In-Person Veteran Yoga Class",
@@ -6017,6 +5918,28 @@
       "url": "https://www.va.gov/tuscaloosa-health-care/events/52583"
     },
     {
+      "id": "va-gov-93807-2027-03-03",
+      "title": "Adaptive Sports Connection - Veterans Winter Sports",
+      "date": "2027-03-03",
+      "time": "10:00 AM – 12:00 PM ET",
+      "venue": "Snow Trails",
+      "street": "3100 Possum Run Road",
+      "city": "Mansfield",
+      "state": "OH",
+      "url": "https://www.va.gov/central-ohio-health-care/events/93807"
+    },
+    {
+      "id": "va-gov-80764-2027-03-03",
+      "title": "Mobile medical outreach for Veterans - Santa Cruz",
+      "date": "2027-03-03",
+      "time": "9:30 AM – 2:30 PM PT",
+      "venue": "Santa Cruz Veterans Memorial Building",
+      "street": "846 Front Street",
+      "city": "Santa Cruz",
+      "state": "CA",
+      "url": "https://www.va.gov/palo-alto-health-care/events/80764"
+    },
+    {
       "id": "va-4340",
       "title": "Middletown VA Clinic VetConnect",
       "date": "2027-03-17",
@@ -6164,7 +6087,7 @@
       "url": "https://discover.va.gov/events/va-providence-summer-vetconnect/"
     }
   ],
-  "vaEventsUpdatedAt": "2027-01-01T13:32:29.270Z",
+  "vaEventsUpdatedAt": "2027-01-02T12:05:04.645Z",
   "vaEventsSource": "https://discover.va.gov/events/wp-json/wp/v2/events",
   "vaEventsSources": [
     "https://discover.va.gov/events/wp-json/wp/v2/events",
